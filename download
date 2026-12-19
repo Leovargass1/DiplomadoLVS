@@ -1,4 +1,0 @@
-# La base de datos se regenera con: python cargar_datos.py
-ventas.db
-
-__pycache__/

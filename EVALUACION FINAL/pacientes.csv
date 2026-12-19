@@ -1,0 +1,3201 @@
+﻿id_paciente,fecha_nacimiento,sexo,comuna,edad,hipertension,diabetes,asma
+PK-00001,2011-10-12,M,Pedro Aguirre Cerda,14,False,True,False
+PK-00002,2020-07-15,F,Pedro Aguirre Cerda,4,False,False,False
+PK-00003,1956-06-16,F,San Joaquín,68,False,False,False
+PK-00004,1984-05-23,F,San Joaquín,40,False,False,False
+PK-00005,2009-08-01,F,San Joaquín,15,False,False,False
+PK-00006,1964-01-26,F,San Joaquín,60,True,False,False
+PK-00007,1949-10-08,F,Providencia,75,False,False,False
+PK-00008,1885-10-19,F,Providencia,140,False,False,False
+PK-00009,1990-04-15,M,San Joaquín,34,False,False,False
+PK-00010,1991-09-28,F,Providencia,33 años,False,False,False
+PK-00011,1993-05-28,M,Pedro Aguirre Cerda,31,False,False,False
+PK-00012,1997-02-28,M,Pedro Aguirre Cerda,28,False,False,False
+PK-00013,1987-01-14,F,Ñuñoa,38,False,True,False
+PK-00014,1986-11-14,M,Providencia,38,False,False,False
+PK-00015,1992-05-15,M,Macul,33,True,False,False
+PK-00016,1958-11-18,M,San Joaquín,66,False,False,False
+PK-00017,2017-09-25,F,Ñuñoa,8,False,False,False
+PK-00018,2015-05-02,M,Pedro Aguirre Cerda,10,False,False,False
+PK-00019,2024-04-03,F,Pedro Aguirre Cerda,1,False,False,False
+PK-00020,1944-12-01,M,Cerrillos,,False,False,False
+PK-00021,1993-02-11,F,Providencia,32,False,False,False
+PK-00022,1989-03-23,F,Providencia,36,False,False,False
+PK-00023,1963-02-06,F,Macul,61,False,False,False
+PK-00024,2022-08-15,M,San Joaquín,3,True,False,False
+PK-00025,2016-09-13,M,Macul,9,False,False,False
+PK-00026,2013-07-25,M,Cerrillos,11,False,False,False
+PK-00027,2003-05-07,M,Pedro Aguirre Cerda,22,False,False,False
+PK-00028,1998-06-06,F,Pedro Aguirre Cerda,26,False,False,False
+PK-00029,1973-12-27,F,Pedro Aguirre Cerda,52,True,False,False
+PK-00030,1957-10-24,M,Macul,68,False,True,False
+PK-00031,1986-07-17,F,Ñuñoa,39,True,False,False
+PK-00032,1960-10-23,F,Macul,64,False,False,False
+PK-00033,2010-02-02,F,Ñuñoa,15,False,False,False
+PK-00034,1935-12-07,M,Ñuñoa,89,False,False,True
+PK-00035,2008-11-22,M,Cerrillos,17,False,False,False
+PK-00036,1972-09-21,F,La Reina,53,False,False,False
+PK-00037,2008-07-26,M,Pedro Aguirre Cerda,16,True,False,False
+PK-00038,1995-10-17,M,Cerrillos,30,False,False,False
+PK-00039,2003-05-03,F,Ñuñoa,22,False,False,False
+PK-00040,1990-08-23,M,San Joaquín,,False,False,False
+PK-00041,1970-05-26,M,Providencia,55 años,True,False,False
+PK-00042,2014-12-25,M,Pedro Aguirre Cerda,10,False,True,False
+PK-00043,1964-05-06,F,Cerrillos,60,True,False,False
+PK-00044,2014-09-12,F,Pedro Aguirre Cerda,11,False,False,False
+PK-00045,1960-09-10,M,Macul,65,False,False,False
+PK-00046,1986-11-10,M,Pedro Aguirre Cerda,38,False,False,False
+PK-00047,2006-02-12,F,San Joaquín,19,False,False,False
+PK-00048,2023-09-23,M,Ñuñoa,1,False,False,False
+PK-00049,1967-01-26,F,Macul,57,False,False,False
+PK-00050,1989-07-09,M,La Reina,35,True,False,False
+PK-00051,1941-03-12,M,Cerrillos,84,False,False,False
+PK-00052,2005-01-03,M,Ñuñoa,19,False,False,False
+PK-00053,1952-10-27,F,La Reina,72,False,False,False
+PK-00054,1968-01-01,M,Pedro Aguirre Cerda,56,False,False,True
+PK-00055,1991-09-21,M,Cerrillos,34,True,False,False
+PK-00056,1973-01-09,M,Macul,51,False,False,True
+PK-00057,2004-11-06,F,Providencia,21,False,False,False
+PK-00058,2018-04-08,F,Macul,7,False,False,False
+PK-00059,1997-06-26,M,La Reina,27,False,False,False
+PK-00060,1978-05-03,M,Cerrillos,47,False,False,False
+PK-00061,2001-01-22,F,Macul,24,False,True,False
+PK-00062,1937-06-10,F,San Joaquín,88,False,False,False
+PK-00063,1979-05-03,M,Ñuñoa,45,False,False,False
+PK-00064,1984-12-18,M,San Joaquín,41,False,False,False
+PK-00065,1978-06-02,F,Macul,46,False,False,False
+PK-00066,1967-06-17,F,Providencia,58,False,False,False
+PK-00067,1993-08-12,M,Ñuñoa,32,False,False,False
+PK-00068,1983-06-13,F,San Joaquín,41,False,False,False
+PK-00069,1960-06-02,F,San Joaquín,65,False,True,False
+PK-00070,1964-05-05,F,Cerrillos,61,False,False,False
+PK-00071,2014-10-05,F,San Joaquín,11,False,False,False
+PK-00072,1988-06-07,M,Ñuñoa,36,False,False,False
+PK-00073,2006-10-12,M,Pedro Aguirre Cerda,,False,False,False
+PK-00074,1950-05-10,M,Macul,75,False,False,False
+PK-00075,1975-06-08,F,Macul,50,False,False,False
+PK-00076,1998-08-13,F,Providencia,27,False,False,False
+PK-00077,2010-04-04,M,Providencia,14,False,False,False
+PK-00078,1995-03-25,F,Cerrillos,30,False,False,False
+PK-00079,1970-04-17,F,Macul,54,False,False,False
+PK-00080,1999-01-18,M,Pedro Aguirre Cerda,25,False,False,False
+PK-00081,2024-10-17,F,Providencia,0,False,False,False
+PK-00082,2000-03-07,M,Macul,24,False,False,False
+PK-00083,2006-03-12,M,Cerrillos,18,False,False,False
+PK-00084,1986-10-24,M,Pedro Aguirre Cerda,38,False,False,False
+PK-00085,1976-01-23,M,Pedro Aguirre Cerda,49,False,False,False
+PK-00086,1972-11-03,M,San Joaquín,52 años,False,False,False
+PK-00087,1970-01-09,M,Pedro Aguirre Cerda,55,False,False,False
+PK-00088,1985-08-12,F,La Reina,40,False,False,False
+PK-00089,2004-01-11,F,Providencia,21,False,True,False
+PK-00090,2015-11-10,M,San Joaquín,10,False,False,False
+PK-00091,2021-01-22,M,Providencia,3,False,False,False
+PK-00092,1989-12-04,F,La Reina,36,False,False,False
+PK-00093,1964-08-27,F,Providencia,61,False,False,False
+PK-00094,2020-01-02,F,San Joaquín,4,False,False,False
+PK-00095,1971-09-10,M,Cerrillos,53,False,False,False
+PK-00096,1961-08-03,M,Pedro Aguirre Cerda,63,False,True,False
+PK-00097,2017-07-24,M,Macul,8,False,False,False
+PK-00098,1991-07-24,F,San Joaquín,34,False,False,False
+PK-00099,1963-05-04,F,Ñuñoa,61,True,False,False
+PK-00100,2019-07-25,F,Providencia,6,False,False,False
+PK-00101,1994-05-03,F,Macul,30,True,False,False
+PK-00102,1993-02-07,F,Providencia,32,False,False,False
+PK-00103,2003-04-17,M,Ñuñoa,22,False,False,True
+PK-00104,1980-10-28,F,Providencia,44,False,False,False
+PK-00105,1995-04-28,M,Providencia,30,True,False,False
+PK-00106,1961-05-27,M,Ñuñoa,63,False,False,False
+PK-00107,1942-09-17,F,Pedro Aguirre Cerda,83,False,False,False
+PK-00108,1944-11-27,F,La Reina,80,False,False,False
+PK-00109,1940-06-15,F,Pedro Aguirre Cerda,84,False,False,False
+PK-00110,1956-02-03,F,San Joaquín,69,False,False,False
+PK-00111,1995-05-23,F,San Joaquín,30,False,False,False
+PK-00112,1986-12-27,F,San Joaquín,39,False,False,False
+PK-00113,1990-10-07,F,Pedro Aguirre Cerda,34,False,False,False
+PK-00114,1968-11-20,F,San Joaquín,56,False,False,False
+PK-00115,2023-12-16,M,San Joaquín,2,True,False,False
+PK-00116,1982-10-16,F,Pedro Aguirre Cerda,43,False,False,False
+PK-00117,1982-03-01,M,La Reina,42,False,False,False
+PK-00118,1986-07-13,F,Macul,38,True,False,False
+PK-00119,1969-03-01,F,Macul,55,False,False,False
+PK-00120,1999-12-09,M,Ñuñoa,25,False,False,False
+PK-00121,1991-01-14,M,Macul,34,True,True,False
+PK-00122,1969-04-04,M,Providencia,56,True,True,False
+PK-00123,2000-11-13,F,La Reina,24,False,False,False
+PK-00124,1977-11-09,F,Ñuñoa,47,False,False,False
+PK-00125,1962-03-14,F,Cerrillos,63,False,True,False
+PK-00126,1952-09-04,M,San Joaquín,72,False,False,False
+PK-00127,1988-02-17,F,San Joaquín,36,False,False,False
+PK-00128,2009-06-02,M,Pedro Aguirre Cerda,16,False,False,False
+PK-00129,1995-09-04,M,Macul,30,False,True,True
+PK-00130,1971-03-22,F,Pedro Aguirre Cerda,54,False,False,False
+PK-00131,2013-10-25,M,San Joaquín,12,False,False,False
+PK-00132,1999-02-04,M,Providencia,26,False,False,False
+PK-00133,2004-03-09,M,Cerrillos,20,True,False,False
+PK-00134,1989-10-26,M,Pedro Aguirre Cerda,35,False,False,False
+PK-00135,1967-12-05,F,La Reina,57,False,False,False
+PK-00136,1985-12-07,M,Providencia,39,False,True,False
+PK-00137,1961-12-09,M,Cerrillos,64,False,True,False
+PK-00138,2019-01-08,M,Pedro Aguirre Cerda,6,False,False,False
+PK-00139,2001-09-01,F,La Reina,24,False,False,False
+PK-00140,1983-12-03,M,San Joaquín,41,False,False,False
+PK-00141,1969-11-25,F,San Joaquín,56,False,False,False
+PK-00142,2010-07-07,M,San Joaquín,15,False,False,False
+PK-00143,2024-04-08,F,Pedro Aguirre Cerda,0,False,False,False
+PK-00144,1948-03-16,F,La Reina,76,False,False,False
+PK-00145,2006-07-18,F,Pedro Aguirre Cerda,19,False,False,False
+PK-00146,1951-02-08,F,Providencia,73,False,False,False
+PK-00147,2010-10-21,F,San Joaquín,15,False,False,False
+PK-00148,2003-02-26,M,Providencia,21,False,False,False
+PK-00149,1969-01-05,F,Cerrillos,55,False,False,False
+PK-00150,1967-06-10,F,Pedro Aguirre Cerda,58,False,False,True
+PK-00151,1977-11-26,M,Cerrillos,48,False,False,False
+PK-00152,1989-12-09,F,Providencia,36,False,False,False
+PK-00153,1964-11-13,M,San Joaquín,61,False,False,False
+PK-00154,2000-08-07,F,La Reina,25,False,False,False
+PK-00155,2018-12-02,M,San Joaquín,7,False,False,False
+PK-00156,1941-12-27,F,Providencia,84,False,False,True
+PK-00157,1985-07-02,F,Pedro Aguirre Cerda,39,False,False,False
+PK-00158,2022-07-26,F,San Joaquín,2,False,False,False
+PK-00159,1992-08-03,F,San Joaquín,33,False,False,False
+PK-00160,1934-01-20,M,Cerrillos,90,False,False,False
+PK-00161,1969-01-19,M,Cerrillos,55,False,True,True
+PK-00162,1996-11-05,M,La Reina,29,False,False,False
+PK-00163,2009-09-18,M,Cerrillos,16,False,False,False
+PK-00164,2016-08-19,F,Cerrillos,9,False,False,False
+PK-00165,2001-12-28,M,Pedro Aguirre Cerda,24,False,True,False
+PK-00166,1968-01-01,M,Macul,56,False,False,False
+PK-00167,1936-11-02,F,La Reina,88,True,False,False
+PK-00168,2013-08-21,M,Macul,12,False,False,False
+PK-00169,1994-04-22,M,San Joaquín,31,False,False,False
+PK-00170,1994-10-14,M,ÑUÑOA,30,False,False,False
+PK-00171,1938-01-25,M,Ñuñoa,86,False,True,False
+PK-00172,1953-09-08,M,Ñuñoa,72,False,False,False
+PK-00173,1953-07-23,M,Macul,,False,False,False
+PK-00174,1938-05-13,F,Cerrillos,86,False,False,False
+PK-00175,1988-05-25,M,Ñuñoa,37,False,True,False
+PK-00176,1986-04-14,F,La Reina,39,False,False,False
+PK-00177,1965-02-20,M,La Reina,60,False,False,False
+PK-00178,1989-12-25,M,San Joaquín,36,False,False,False
+PK-00179,1995-12-10,M,Macul,29,False,False,False
+PK-00180,1962-02-22,M,Cerrillos,63 años,False,False,True
+PK-00181,1981-11-24,M,San Joaquín,43,False,False,False
+PK-00182,2007-05-25,M,La Reina,17,False,False,False
+PK-00183,1951-10-19,M,La Reina,73,False,True,False
+PK-00184,1941-04-09,M,La Reina,83,False,False,False
+PK-00185,2008-09-10,F,San Joaquín,17 años,True,False,False
+PK-00186,1964-09-07,F,Providencia,61,False,False,False
+PK-00187,1968-10-20,F,Ñuñoa,56,False,False,False
+PK-00188,1974-08-23,M,Macul,51,False,False,False
+PK-00189,1963-10-22,M,La Reina,61,False,False,True
+PK-00190,1973-03-14,F,Ñuñoa,52,True,False,False
+PK-00191,1985-11-10,M,Ñuñoa,40,False,False,False
+PK-00192,1963-10-28,F,Cerrillos,62,False,False,False
+PK-00193,1954-04-06,F,Macul,70,True,False,False
+PK-00194,2002-04-11,F,La Reina,23,True,False,False
+PK-00195,1995-05-27,F,Cerrillos,30,False,True,False
+PK-00196,1965-12-10,F,San Joaquín,59,True,True,False
+PK-00197,2007-05-06,F,Pedro Aguirre Cerda,17,False,False,False
+PK-00198,1939-09-06,M,Cerrillos,86,False,False,False
+PK-00199,1977-12-20,F,San Joaquín, 47 ,False,False,False
+PK-00200,1986-12-05,F,Ñuñoa,,False,True,False
+PK-00201,1986-03-08,M,Pedro Aguirre Cerda,39,False,False,False
+PK-00202,2008-11-20,F,San Joaquín,16,False,False,False
+PK-00203,1997-08-21,M,Pedro Aguirre Cerda,28,False,False,False
+PK-00204,1976-12-26,M,San Joaquín,48,False,False,False
+PK-00205,1970-04-09,F,Macul,54,True,False,False
+PK-00206,1981-11-22,F,Providencia,44,False,False,False
+PK-00207,1936-12-14,M,La Reina,89,True,False,False
+PK-00208,2017-01-08,M,Cerrillos,8,False,False,False
+PK-00209,2004-11-08,M,Macul,21,False,False,False
+PK-00210,2008-03-07,M,La Reina,17,False,False,False
+PK-00211,1948-11-08,M,Cerrillos,76,False,False,True
+PK-00212,1991-03-28,M,Cerrillos,33,True,False,False
+PK-00213,2023-01-19,M,La Reina,1,False,False,False
+PK-00214,1945-05-14,F,Providencia,79,False,True,False
+PK-00215,1984-07-16,F,San Joaquín,40,True,False,False
+PK-00216,2011-05-13,M,Pedro Aguirre Cerda,14,False,False,False
+PK-00217,1991-05-06,F,Ñuñoa,33,False,False,False
+PK-00218,1966-12-15,F,Macul,58,True,False,False
+PK-00219,1966-11-15,M,San Joaquín,59,False,True,False
+PK-00220,1998-08-05,M,Ñuñoa,26,False,False,False
+PK-00221,2006-01-02,F,La Reina,18 años,True,False,False
+PK-00222,1995-07-08,F,Providencia,29,False,False,False
+PK-00223,2018-08-01,F,Cerrillos,7,False,False,False
+PK-00224,1960-09-02,F,San Joaquín,64,False,False,False
+PK-00225,2002-03-10,F,La Reina,23,False,False,False
+PK-00226,1975-10-25,M,Ñuñoa,50,False,False,False
+PK-00227,1987-02-27,F,San Joaquín,37,False,False,False
+PK-00228,2008-01-23,F,Providencia,17,False,False,False
+PK-00229,1942-09-15,F,Cerrillos,82,False,False,False
+PK-00230,2003-01-05,F,Pedro Aguirre Cerda,21,False,False,False
+PK-00231,1972-10-06,M,San Joaquín,53,False,False,False
+PK-00232,1943-11-28,M,Pedro Aguirre Cerda,82,False,False,False
+PK-00233,1973-02-19,M,Macul,51,True,False,False
+PK-00234,1983-09-07,F,Ñuñoa,42,False,False,False
+PK-00235,1989-11-08,F,Cerrillos,35,True,False,False
+PK-00236,1979-05-20,M,Pedro Aguirre Cerda,45,False,False,False
+PK-00237,1960-10-02,M,San Joaquín,64,False,False,False
+PK-00238,1972-10-05,F,ÑUÑOA,52,True,False,False
+PK-00239,1942-09-05,M,Pedro Aguirre Cerda,82,False,False,False
+PK-00240,1952-11-07,F,Pedro Aguirre Cerda,73,True,False,False
+PK-00241,1955-09-03,F,La Reina,,True,False,False
+PK-00242,1979-04-18,F,Pedro Aguirre Cerda,45,False,False,False
+PK-00243,2003-05-17,M,Cerrillos,21,False,False,False
+PK-00244,1938-01-09,F,Providencia,87,False,False,False
+PK-00245,1942-01-05,F,San Joaquín,82,False,False,False
+PK-00246,1966-04-10,M,Providencia,59,True,False,False
+PK-00247,2001-02-23,F,La Reina,24,False,False,False
+PK-00248,2004-11-24,F,Macul,21,True,False,False
+PK-00249,1965-10-13,M,Cerrillos,59,True,False,False
+PK-00250,2003-10-16,F,San Joaquín,21,False,False,False
+PK-00251,1974-08-23,M,Macul,50,True,False,False
+PK-00252,1990-02-27,M,Pedro Aguirre Cerda,35,False,False,False
+PK-00253,1971-03-11,F,Cerrillos,54,False,False,False
+PK-00254,1971-07-18,M,San Joaquín,53,False,False,False
+PK-00255,1999-07-09,F,Macul,26,False,False,False
+PK-00256,1980-12-28,M,Cerrillos,44,False,False,False
+PK-00257,2011-01-26,M,La Reina,14,False,False,False
+PK-00258,2010-12-08,F,San Joaquín,15,False,False,False
+PK-00259,1977-11-04,F,Ñuñoa,48,True,False,False
+PK-00260,1997-06-17,M,La Reina,28,True,False,False
+PK-00261,2005-09-10,M,Cerrillos,20,True,False,False
+PK-00262,1970-05-13,M,Macul,54,False,True,False
+PK-00263,2003-02-10,F,Cerrillos,21,False,False,False
+PK-00264,1995-10-17,F,La Reina,30,False,True,False
+PK-00265,2014-10-03,M,San Joaquín,10,True,False,False
+PK-00266,1960-11-10,F,Pedro Aguirre Cerda,64,False,False,False
+PK-00267,1960-11-07,M,Macul,64,False,False,False
+PK-00268,1965-03-16,M,Ñuñoa,59,False,False,False
+PK-00269,1971-06-28,F,Cerrillos,54,True,False,False
+PK-00270,2013-09-07,M,La Reina,11,False,False,False
+PK-00271,1984-06-08,M,Providencia,40,True,False,False
+PK-00272,1972-06-13,M,Cerrillos,53,False,False,False
+PK-00273,1973-10-14,F,Providencia,52,True,False,False
+PK-00274,1988-08-09,M,La Reina,37,False,False,False
+PK-00275,1942-05-03,F,Cerrillos,83,False,False,False
+PK-00276,1991-12-27,M,La Reina,33,True,False,False
+PK-00277,1985-09-25,M,San Joaquín,40,False,False,False
+PK-00278,1991-11-24,M,Pedro Aguirre Cerda,33,False,False,False
+PK-00279,2000-04-06,M,Cerrillos,24,False,False,False
+PK-00280,1973-11-22,M,La Reina,51,False,False,False
+PK-00281,1982-04-27,F,Ñuñoa,42,False,False,False
+PK-00282,2012-10-16,M,Ñuñoa,12,False,False,False
+PK-00283,2020-07-22,M,Macul,5,True,False,False
+PK-00284,1994-03-16,F,Ñuñoa,30,False,False,False
+PK-00285,2004-07-15,M,Pedro Aguirre Cerda,21,False,False,False
+PK-00286,2005-10-02,M,Pedro Aguirre Cerda,"20,",False,False,False
+PK-00287,2020-07-11,F,Ñuñoa,4,False,False,False
+PK-00288,1993-01-17,M,La Reina,32,False,False,False
+PK-00289,1998-10-13,M,San Joaquín,26,True,False,False
+PK-00290,2010-07-02,M,San Joaquín,14,False,False,False
+PK-00291,2014-05-09,M,Providencia,11,False,False,False
+PK-00292,1944-04-13,F,Providencia,80,False,False,False
+PK-00293,2005-04-18,M,Cerrillos,20,False,False,False
+PK-00294,1962-11-01,M,San Joaquín,62,True,False,True
+PK-00295,1969-05-21,F,Providencia,55,False,False,False
+PK-00296,1944-02-14,F,La Reina,81,True,False,False
+PK-00297,1962-10-19,F,Cerrillos,62,False,False,False
+PK-00298,2015-06-11,F,Cerrillos,9,False,False,False
+PK-00299,1996-12-01,F,Providencia,29,False,False,False
+PK-00300,1999-04-18,M,La Reina,26,False,False,False
+PK-00301,2010-05-01,F,Pedro Aguirre Cerda,15 años,False,False,False
+PK-00302,1947-08-06,F,Providencia,77,False,False,False
+PK-00303,2021-06-14,M,Cerrillos,,True,False,False
+PK-00304,1961-02-20,F,Macul,64,False,False,False
+PK-00305,1944-08-08,M,La Reina,81,False,False,False
+PK-00306,1972-06-11,M,La Reina,52,True,True,False
+PK-00307,1984-11-19,F,Macul,40,False,False,False
+PK-00308,1983-05-18,M,Cerrillos,41,False,False,False
+PK-00309,1995-10-20,M,La Reina,30,False,False,False
+PK-00310,1979-09-26,F,La Reina,45,False,False,False
+PK-00311,1985-09-07,M,Cerrillos,39,False,False,False
+PK-00312,1972-01-09,F,Pedro Aguirre Cerda,53,False,False,True
+PK-00313,1973-04-16,M,Pedro Aguirre Cerda, 52 ,False,False,False
+PK-00314,1955-10-22,F,San Joaquín,70,False,False,False
+PK-00315,2007-09-22,M,Cerrillos,17,False,False,False
+PK-00316,2018-09-12,M,La Reina,7,False,False,False
+PK-00317,1980-09-26,M,Ñuñoa,45,False,False,False
+PK-00318,1951-02-12,M,Providencia,73,True,False,False
+PK-00319,1962-05-27,M,La Reina,63,False,False,False
+PK-00320,2018-08-09,F,Pedro Aguirre Cerda,6,True,False,False
+PK-00321,2004-08-08,F,San Joaquín,21,False,False,False
+PK-00322,1978-03-28,M,Macul,46,False,False,False
+PK-00323,1967-03-16,F,Cerrillos,58,False,False,False
+PK-00324,1986-01-19,M,La Reina,39,False,False,False
+PK-00325,1946-08-25,M,Providencia,78,True,False,False
+PK-00326,1960-02-17,M,Cerrillos,65,False,False,False
+PK-00327,1948-02-27,F,Providencia,76,False,False,False
+PK-00328,2007-06-05,F,Pedro Aguirre Cerda,17,False,False,False
+PK-00329,1976-01-08,F,Macul,48,False,False,False
+PK-00330,2014-03-24,M,Providencia,10,False,False,False
+PK-00331,1965-05-15,M,San Joaquín,"59,",False,False,False
+PK-00332,1983-03-26,M,Pedro Aguirre Cerda,,False,False,False
+PK-00333,1952-09-27,M,La Reina,73,False,False,False
+PK-00334,1990-03-21,F,La Reina,35,False,False,False
+PK-00335,1990-12-21,F,Pedro Aguirre Cerda,34,False,False,False
+PK-00336,1984-07-23,M,San Joaquín,41,False,False,False
+PK-00337,2012-03-20,F,Providencia,13,False,False,False
+PK-00338,1964-07-27,F,Macul,61 años,False,False,False
+PK-00339,1958-02-06,F,Providencia,67,False,True,False
+PK-00340,2017-01-26,F,Macul,8,True,False,False
+PK-00341,2025-05-20,M,Macul,0,False,False,False
+PK-00342,1970-12-15,M,San Joaquín,54,False,False,False
+PK-00343,2010-09-14,F,Ñuñoa,15,False,False,False
+PK-00344,2002-01-07,M,Ñuñoa,23,False,False,False
+PK-00345,1979-08-14,F,Cerrillos,46,False,False,False
+PK-00346,2019-07-16,M,La Reina,6,True,False,False
+PK-00347,1972-09-21,M,La Reina,52,False,False,False
+PK-00348,1968-03-13,M,Cerrillos,57,False,False,False
+PK-00349,1942-11-10,F,San Joaquín,83,False,False,False
+PK-00350,1934-03-22,M,Pedro Aguirre Cerda,90,False,False,False
+PK-00351,1976-09-19,M,Cerrillos,49,False,True,False
+PK-00352,1971-10-15,F,Macul,54,False,False,False
+PK-00353,1992-09-13,F,Cerrillos,33,False,False,False
+PK-00354,1983-04-08,F,Providencia,42,False,True,False
+PK-00355,1967-04-16,F,San Joaquín,57,False,False,False
+PK-00356,1988-06-14,M,Providencia,36,False,False,False
+PK-00357,1953-04-08,F,San Joaquín,72,False,False,False
+PK-00358,1938-05-20,M,Cerrillos,87,False,False,False
+PK-00359,2011-09-27,M,Cerrillos,13,False,False,False
+PK-00360,2015-01-09,M,Ñuñoa,10,False,False,False
+PK-00361,1985-12-20,M,Macul,39,False,False,False
+PK-00362,2009-05-09,M,San Joaquín,15,False,False,True
+PK-00363,1973-12-04,F,San Joaquín,52,False,False,False
+PK-00364,1979-02-11,F,Ñuñoa,46,False,True,False
+PK-00365,1983-03-19,F,San Joaquín,41,False,False,True
+PK-00366,2020-07-19,M,San Joaquín,5,False,False,False
+PK-00367,1942-09-03,M,Providencia,82,False,False,False
+PK-00368,1980-08-11,F,San Joaquín,44,True,False,False
+PK-00369,1983-10-21,F,Cerrillos,41,True,False,False
+PK-00370,2025-11-15,F,Macul,0,False,False,False
+PK-00371,1965-08-18,M,San Joaquín,60,False,False,False
+PK-00372,2008-04-18,F,Macul,17,True,False,False
+PK-00373,1995-05-13,M,Ñuñoa,30,False,False,True
+PK-00374,2016-06-15,M,Providencia,8,False,True,False
+PK-00375,2015-03-09,M,Cerrillos,9,True,False,False
+PK-00376,1987-12-22,M,Pedro Aguirre Cerda,38,False,False,False
+PK-00377,1938-06-24,F,Macul,86,False,False,False
+PK-00378,2001-12-07,M,Pedro Aguirre Cerda,23,False,False,False
+PK-00379,1935-04-11,M,Providencia,89,False,False,False
+PK-00380,1981-11-19,F,La Reina,44,False,False,False
+PK-00381,2004-06-13,F,Cerrillos,20,False,False,False
+PK-00382,1964-07-21,M,Pedro Aguirre Cerda,60,True,False,False
+PK-00383,1982-04-08,M,San Joaquín,43,True,False,False
+PK-00384,1953-12-11,F,Providencia,72,False,False,False
+PK-00385,1936-06-11,M,Providencia,89,False,False,False
+PK-00386,1997-06-21,F,Ñuñoa,27,False,False,False
+PK-00387,1995-09-06,M,San Joaquín,30,False,False,False
+PK-00388,1991-10-19,F,La Reina,34,False,False,False
+PK-00389,1968-03-09,F,Pedro Aguirre Cerda,56,False,False,False
+PK-00390,1999-10-11,M,La Reina,26,False,False,False
+PK-00391,2022-01-06,F,Macul,2,False,False,False
+PK-00392,1999-09-26,F,Macul,,False,False,False
+PK-00393,1984-12-27,F,Providencia,40,False,False,False
+PK-00394,1971-05-01,M,San Joaquín,53,False,False,False
+PK-00395,2001-02-12,M,San Joaquín,24,False,False,False
+PK-00396,2012-06-01,F,Ñuñoa,12,False,False,False
+PK-00397,1946-03-28,F,Cerrillos,78,False,False,True
+PK-00398,2015-11-09,F,La Reina,10,False,False,False
+PK-00399,2022-08-11,F,San Joaquín,2,True,False,True
+PK-00400,1964-11-25,F,La Reina,60,False,True,False
+PK-00401,2000-03-24,M,Cerrillos,24,True,True,False
+PK-00402,1993-05-27,F,Pedro Aguirre Cerda,31,False,False,False
+PK-00403,1971-08-10,F,San Joaquín,53 años,False,False,False
+PK-00404,2012-01-09,M,Cerrillos,13,False,False,False
+PK-00405,1981-05-03,F,San Joaquín,44,False,True,True
+PK-00406,1974-03-19,F,San Joaquín,50,False,False,False
+PK-00407,2017-11-23,M,Pedro Aguirre Cerda,7,False,False,False
+PK-00408,2017-01-06,M,La Reina,7,False,False,False
+PK-00409,2019-02-28,M,Providencia,"5,",False,False,True
+PK-00410,1979-06-25,F,Macul,46,False,False,False
+PK-00411,1979-04-05,M,Cerrillos,45,False,False,False
+PK-00412,2011-01-18,M,Cerrillos,13,False,False,True
+PK-00413,2012-02-01,F,Cerrillos,12,False,False,False
+PK-00414,1986-05-15,F,Cerrillos,"39,",True,False,False
+PK-00415,1963-06-14,F,La Reina,62,False,False,False
+PK-00416,1949-04-06,M,Ñuñoa,75,False,False,False
+PK-00417,1946-09-13,F,San Joaquín,79,True,False,False
+PK-00418,1973-04-20,F,La Reina,51,False,False,False
+PK-00419,1961-07-21,F,San Joaquín,63,False,False,True
+PK-00420,1955-11-26,F,Ñuñoa,70,False,False,False
+PK-00421,2011-10-03,F,San Joaquín,14,False,False,False
+PK-00422,2001-04-20,F,Pedro Aguirre Cerda,23,False,False,False
+PK-00423,2014-09-24,F,Macul,10,False,False,False
+PK-00424,1993-01-17,M,La Reina,31,False,False,False
+PK-00425,2008-06-26,M,San Joaquín,16,True,True,False
+PK-00426,1985-03-11,M,San Joaquín,39,False,False,False
+PK-00427,2006-12-28,M,Pedro Aguirre Cerda,19,False,False,False
+PK-00428,1979-01-17,F,Macul,46,False,False,False
+PK-00429,1994-01-07,F,Pedro Aguirre Cerda,,False,False,False
+PK-00430,1998-04-19,F,Pedro Aguirre Cerda,26,False,False,False
+PK-00431,1971-02-10,M,Providencia,53,False,False,False
+PK-00432,1978-01-09,M,Ñuñoa,47,False,False,False
+PK-00433,1975-10-27,F,Macul,49,False,True,False
+PK-00434,1964-02-22,F,San Joaquín,60,False,False,False
+PK-00435,1983-12-05,M,Cerrillos,42,False,False,False
+PK-00436,1993-04-19,M,Ñuñoa,31,False,False,False
+PK-00437,1934-05-04,F,Providencia,90,False,False,False
+PK-00438,2023-05-28,M,Ñuñoa,1,True,False,False
+PK-00439,1960-09-11,M,Providencia,64,False,False,False
+PK-00440,1968-01-21,M,Providencia,57,True,False,False
+PK-00441,2007-09-11,F,Ñuñoa,17,False,False,False
+PK-00442,1998-01-06,F,Cerrillos,27,False,False,False
+PK-00443,1987-01-28,M,San Joaquín,38,True,True,False
+PK-00444,1942-12-09,F,La Reina,83,True,False,False
+PK-00445,2001-01-15,M,Pedro Aguirre Cerda,23,False,False,False
+PK-00446,1977-03-06,F,Cerrillos,47,False,False,False
+PK-00447,1951-06-18,F,Providencia,74,False,False,False
+PK-00448,1997-05-28,F,Macul,27,False,False,False
+PK-00449,1965-07-04,M,Cerrillos,60,False,False,False
+PK-00450,1968-11-11,F,Cerrillos,56,False,False,False
+PK-00451,2008-05-06,M,Pedro Aguirre Cerda,17,False,False,False
+PK-00452,1989-06-28,M,Providencia,36,False,False,False
+PK-00453,1988-04-12,F,Macul,37,True,False,False
+PK-00454,2005-09-10,F,Pedro Aguirre Cerda,20,False,False,False
+PK-00455,2001-01-12,M,Providencia,23,False,False,False
+PK-00456,1948-08-17,F,San Joaquín,76,True,False,True
+PK-00457,1980-10-04,F,Cerrillos,45,False,False,False
+PK-00458,1973-02-03,M,San Joaquín,51,False,True,True
+PK-00459,2019-09-16,M,La Reina,5,False,False,False
+PK-00460,1968-10-06,F,Providencia,56,False,False,False
+PK-00461,1981-03-28,M,Cerrillos,43,False,False,False
+PK-00462,1975-09-21,F,Macul,49,True,False,False
+PK-00463,1972-05-03,F,Ñuñoa,52,False,False,False
+PK-00464,1994-08-03,M,Nunoa,30,False,False,False
+PK-00465,1945-12-25,M,Pedro Aguirre Cerda,79,False,False,False
+PK-00466,2014-03-12,M,Cerrillos,10,False,False,False
+PK-00467,1990-10-06,F,Providencia,35,False,False,False
+PK-00468,2009-08-22,M,Providencia,15,True,False,False
+PK-00469,1940-05-25,F,La Reina,85,True,False,False
+PK-00470,1994-01-01,M,Cerrillos,31,False,False,False
+PK-00471,1946-10-20,M,La Reina,78,False,False,False
+PK-00472,1978-01-17,M,Ñuñoa,47,False,False,False
+PK-00473,1986-05-11,F,San Joaquín,39,False,False,False
+PK-00474,1944-09-24,F,San Joaquín,80,False,False,True
+PK-00475,1975-09-13,M,Macul,49,False,False,False
+PK-00476,1960-03-11,F,Pedro Aguirre Cerda,65,True,False,False
+PK-00477,2016-06-13,M,Cerrillos,8,True,False,False
+PK-00478,2003-09-14,F,Cerrillos,22,False,True,False
+PK-00479,2006-10-28,F,Providencia,19,False,False,False
+PK-00480,1939-12-02,M,nuñoa,85,False,True,False
+PK-00481,1979-07-04,M,Ñuñoa,46,False,False,False
+PK-00482,2010-06-04,F,Ñuñoa,15,True,False,False
+PK-00483,1974-07-15,F,Providencia,51,True,False,False
+PK-00484,2006-04-16,M,San Joaquín,19,False,False,False
+PK-00485,1987-12-01,M,Nunoa,38,False,False,False
+PK-00486,2006-09-26,M,Cerrillos,19,False,False,True
+PK-00487,1942-07-11,M,Pedro Aguirre Cerda,83,False,False,False
+PK-00488,1949-04-07,M,San Joaquín,75,False,False,False
+PK-00489,2006-02-08,F,Cerrillos,18,False,False,False
+PK-00490,1993-01-22,F,Macul,31,False,True,False
+PK-00491,1989-03-19,M,Pedro Aguirre Cerda,35,False,False,False
+PK-00492,1997-08-13,M,La Reina,27,False,False,False
+PK-00493,1994-09-08,F,Ñuñoa,30,False,False,False
+PK-00494,2023-04-01,M,Pedro Aguirre Cerda,2,False,False,False
+PK-00495,1975-07-21,M,Pedro Aguirre Cerda,49,False,False,False
+PK-00496,2013-08-11,M,Cerrillos,12,True,True,False
+PK-00497,1979-06-09,F,Ñuñoa,46,False,False,False
+PK-00498,1977-01-19,F,Providencia,47,True,False,False
+PK-00499,2011-02-19,F,La Reina,13,False,False,False
+PK-00500,1957-09-06,M,San Joaquín,67,False,False,False
+PK-00501,1974-10-16,F,Providencia,50,False,False,True
+PK-00502,2007-03-20,F,San Joaquín,17,False,False,False
+PK-00503,2001-01-02,M,Providencia,23,True,False,False
+PK-00504,1966-10-28,F,La Reina,,False,False,False
+PK-00505,1992-06-05,F,Providencia,33,False,False,False
+PK-00506,1992-03-17,F,San Joaquín,33,False,False,False
+PK-00507,1972-07-17,M,San Joaquín,52,False,True,False
+PK-00508,1993-02-10,F,Macul,32,False,False,False
+PK-00509,1966-05-19,F,Providencia,,True,False,True
+PK-00510,1980-12-13,F,La Reina,45,False,False,False
+PK-00511,1939-11-03,F,Cerrillos,85,False,False,False
+PK-00512,2011-03-06,M,La Reina,13,False,False,False
+PK-00513,1967-09-28,F,Macul,58,False,False,True
+PK-00514,1988-08-08,F,La Reina,37,False,False,True
+PK-00515,1987-08-14,F,Pedro Aguirre Cerda,37,False,False,False
+PK-00516,1998-08-16,M,Cerrillos,26,False,False,False
+PK-00517,2020-02-02,F,San Joaquín,4,False,False,False
+PK-00518,2025-01-08,M,La Reina,0,False,False,False
+PK-00519,1965-12-16,F,Macul,60,False,False,False
+PK-00520,1991-03-22,M,Macul,34,True,False,False
+PK-00521,1980-07-17,F,Providencia,44,False,False,False
+PK-00522,1978-11-01,F,Providencia,46,True,False,False
+PK-00523,1990-03-04,M,Macul,35,False,False,False
+PK-00524,1986-02-07,M,Providencia,39,False,False,False
+PK-00525,1957-10-06,F,Cerrillos,67,True,False,False
+PK-00526,1965-09-21,F,Ñuñoa,60,False,False,False
+PK-00527,2006-04-28,F,Cerrillos,18,True,False,False
+PK-00528,2018-07-09,M,Pedro Aguirre Cerda,6,False,False,False
+PK-00529,1978-07-07,M,La Reina,46,False,False,False
+PK-00530,1978-02-10,M,Ñuñoa,47,False,False,False
+PK-00531,2005-04-10,F,Ñuñoa, 20 ,True,True,False
+PK-00532,1978-05-16,F,Macul,47,False,False,False
+PK-00533,2012-12-02,M,La Reina,12,True,True,False
+PK-00534,2009-06-10,F,Macul,15,False,False,False
+PK-00535,2016-06-26,F,San Joaquín,8,False,False,False
+PK-00536,1980-08-13,F,Ñuñoa,45,False,False,False
+PK-00537,1974-11-17,F,La Reina,51,False,True,False
+PK-00538,1968-09-19,F,La Reina,57,False,False,True
+PK-00539,1976-12-15,F,Macul,48,False,False,False
+PK-00540,1964-08-06,M,Cerrillos,61,False,False,False
+PK-00541,1970-04-28,F,Pedro Aguirre Cerda,55,False,False,False
+PK-00542,1986-07-04,F,Ñuñoa,38,False,True,False
+PK-00543,1970-04-20,F,Cerrillos,54,False,False,False
+PK-00544,1994-08-17,M,ÑUÑOA,31,False,False,False
+PK-00545,1996-08-28,M,Ñuñoa,28,False,False,False
+PK-00546,2001-01-04,M,Cerrillos,23,False,False,False
+PK-00547,2020-02-24,M,Pedro Aguirre Cerda,4,False,False,False
+PK-00548,1968-01-05,F,Macul,56,False,False,True
+PK-00549,1996-01-05,F,Pedro Aguirre Cerda, 28 ,True,False,False
+PK-00550,2005-06-25,M,Cerrillos,19,False,False,False
+PK-00551,2021-05-18,M,Ñuñoa,3,True,False,False
+PK-00552,1981-04-12,F,Pedro Aguirre Cerda,43,False,False,False
+PK-00553,1984-11-13,F,Ñuñoa,40,False,False,False
+PK-00554,1944-10-08,M,Cerrillos,81,False,False,False
+PK-00555,1951-12-18,M,Providencia,74,False,False,False
+PK-00556,1989-06-23,F,La Reina,36,True,False,False
+PK-00557,1961-11-27,M,San Joaquín,64,True,False,False
+PK-00558,1943-08-07,M,Macul,81,False,False,False
+PK-00559,1983-05-03,M,Macul,41,False,False,False
+PK-00560,1936-10-28,F,Providencia,89,False,False,False
+PK-00561,2014-01-18,F,Macul,11,False,False,False
+PK-00562,1976-12-13,F,San Joaquín,48,False,False,False
+PK-00563,1981-07-18,F,Pedro Aguirre Cerda,44,True,False,False
+PK-00564,1995-01-26,M,Providencia,29,False,True,False
+PK-00565,1992-05-14,F,La Reina,32,False,True,False
+PK-00566,2012-07-20,F,Providencia,12,False,False,False
+PK-00567,1970-05-08,M,Pedro Aguirre Cerda,55,False,False,False
+PK-00568,2003-10-25,M,San Joaquín,"22,",True,False,False
+PK-00569,1963-05-23,F,Pedro Aguirre Cerda,61,False,False,False
+PK-00570,1962-05-13,F,Pedro Aguirre Cerda,62,False,False,False
+PK-00571,1938-09-10,F,La Reina,86,False,False,False
+PK-00572,1989-03-24,F,Providencia,35,False,False,False
+PK-00573,1969-01-23,M,San Joaquín,56,False,False,False
+PK-00574,1979-12-17,F,La Reina,45,False,False,False
+PK-00575,1991-06-10,F,Macul,33,False,False,False
+PK-00576,1983-02-22,F,Providencia,41,False,False,False
+PK-00577,1979-01-02,F,Ñuñoa,45,False,False,False
+PK-00578,1960-01-25,M,San Joaquín,64,False,False,False
+PK-00579,2019-01-09,M,Providencia,5,False,False,False
+PK-00580,2004-02-01,M,Pedro Aguirre Cerda,21,True,False,False
+PK-00581,2000-01-13,M,Macul,25,True,False,False
+PK-00582,1947-03-20,F,Cerrillos,78,True,False,False
+PK-00583,2013-10-09,M,Cerrillos,11,True,False,False
+PK-00584,1972-05-14,M,Pedro Aguirre Cerda,52,False,True,False
+PK-00585,1977-01-28,M,Cerrillos,48,True,False,False
+PK-00586,2009-01-08,M,Ñuñoa,16,False,False,False
+PK-00587,1976-11-25,M,La Reina,48,False,False,False
+PK-00588,1991-07-24,F,Macul,34,False,False,False
+PK-00589,1986-03-25,F,San Joaquín,39,False,True,False
+PK-00590,2021-07-03,F,La Reina,,False,False,False
+PK-00591,2008-01-28,M,Cerrillos,16,False,False,False
+PK-00592,1986-04-19,M,Cerrillos,38,False,False,False
+PK-00593,1978-07-18,F,Macul,47,False,False,False
+PK-00594,2002-05-25,M,Pedro Aguirre Cerda,22,True,False,False
+PK-00595,1961-04-11,M,Pedro Aguirre Cerda,64,True,False,False
+PK-00596,2019-04-25,M,Macul,5,False,False,False
+PK-00597,1971-12-17,F,Cerrillos,53,False,False,False
+PK-00598,1968-10-05,F,La Reina,56,False,False,False
+PK-00599,1984-09-03,M,La Reina,41,False,False,False
+PK-00600,2020-06-01,M,La Reina,4,False,False,False
+PK-00601,1996-04-04,M,Cerrillos,28 años,False,False,False
+PK-00602,2024-01-01,F,Ñuñoa,1,False,False,False
+PK-00603,1993-07-23,M,Macul,31,False,False,False
+PK-00604,1976-04-22,M,La Reina,49,False,False,False
+PK-00605,1935-07-27,F,La Reina,90,False,False,False
+PK-00606,1981-11-28,F,Providencia,44,False,False,False
+PK-00607,2015-09-16,M,San Joaquín,10,False,False,False
+PK-00608,1940-08-21,F,Providencia,84,False,False,False
+PK-00609,1953-10-07,M,Cerrillos,71,False,False,False
+PK-00610,1989-12-04,F,San Joaquín,36,False,False,False
+PK-00611,1960-09-03,F,Providencia,64,False,False,False
+PK-00612,1970-05-24,M,Providencia,54,False,False,False
+PK-00613,1939-03-14,M,Cerrillos,85,False,False,False
+PK-00614,1961-11-09,F,La Reina,63,False,False,False
+PK-00615,1996-06-22,F,Ñuñoa,28,False,False,False
+PK-00616,1980-03-20,M,La Reina,44,False,False,False
+PK-00617,1945-01-25,F,Cerrillos,79,False,False,False
+PK-00618,2007-07-19,M,Pedro Aguirre Cerda,18,False,False,False
+PK-00619,2004-04-18,F,Cerrillos,21,True,False,False
+PK-00620,2005-04-05,M,San Joaquín,20,False,False,False
+PK-00621,2000-07-19,F,Providencia,24,False,True,False
+PK-00622,2002-06-14,F,Cerrillos,23,False,False,False
+PK-00623,1950-09-05,M,Macul,74,False,False,False
+PK-00624,2018-06-01,F,Ñuñoa,6,False,False,False
+PK-00625,1964-04-03,M,Cerrillos,60,False,False,False
+PK-00626,1983-02-27,F,Providencia,41,False,False,False
+PK-00627,2017-05-09,F,nuñoa,7,False,False,False
+PK-00628,1975-08-25,M,La Reina, 50 ,False,False,False
+PK-00629,1999-10-23,M,La Reina,25,False,False,False
+PK-00630,2005-04-14,F,Macul,19,False,True,False
+PK-00631,1940-03-13,F,Providencia,84,False,False,False
+PK-00632,2016-02-02,M,Pedro Aguirre Cerda,8,False,True,False
+PK-00633,2007-11-23,M,Ñuñoa,17,False,False,False
+PK-00634,1998-04-18,F,Macul,27,False,False,False
+PK-00635,1965-06-01,M,Providencia,59,False,False,False
+PK-00636,1967-04-21,M,Ñuñoa,58,False,False,False
+PK-00637,1952-08-22,F,Macul,73,False,False,False
+PK-00638,1977-10-18,F,Providencia,47,False,True,False
+PK-00639,1985-08-11,F,San Joaquín,39,False,True,False
+PK-00640,1937-09-28,F,Pedro Aguirre Cerda,88,False,False,False
+PK-00641,2008-04-07,F,Providencia,16,False,False,False
+PK-00642,1972-05-03,M,La Reina,53,True,False,False
+PK-00643,1934-01-06,M,La Reina,90,False,False,False
+PK-00644,2023-02-24,M,Ñuñoa,1,False,False,False
+PK-00645,1948-02-28,F,San Joaquín,76,False,False,False
+PK-00646,1978-06-19,F,Ñuñoa,47,False,False,False
+PK-00647,1976-08-20,M,San Joaquín,49,False,False,False
+PK-00648,2003-12-25,M,Ñuñoa,22,True,False,False
+PK-00649,2001-03-14,M,San Joaquín,24,False,False,False
+PK-00650,2005-02-22,M,Cerrillos,19,False,False,False
+PK-00651,1992-05-23,F,Ñuñoa,32,False,True,False
+PK-00652,1959-02-19,F,Providencia,65,False,False,False
+PK-00653,1966-04-18,M,Pedro Aguirre Cerda,59,False,False,False
+PK-00654,1984-09-23,M,San Joaquín,41,False,False,False
+PK-00655,2015-09-23,M,Pedro Aguirre Cerda,9,True,False,False
+PK-00656,2002-03-12,F,San Joaquín,22,True,False,False
+PK-00657,1967-02-12,M,Nunoa,57,False,False,False
+PK-00658,1973-06-14,F,San Joaquín,51,False,False,False
+PK-00659,1969-03-25,F,Ñuñoa,56,False,True,False
+PK-00660,2025-10-11,F,Pedro Aguirre Cerda,0,False,False,False
+PK-00661,1962-08-06,M,Pedro Aguirre Cerda,63,False,False,False
+PK-00662,1997-07-24,F,Ñuñoa,28,False,False,False
+PK-00663,1939-08-05,M,Providencia,85,False,False,False
+PK-00664,1984-01-23,M,Ñuñoa,40,False,False,False
+PK-00665,2008-09-28,M,La Reina,16,True,False,False
+PK-00666,1978-05-10,M,Providencia,47,True,False,False
+PK-00667,1996-01-27,M,San Joaquín,28,False,False,False
+PK-00668,2018-10-05,F,San Joaquín,7,False,False,False
+PK-00669,1973-01-26,M,San Joaquín,52,False,False,False
+PK-00670,2017-04-03,F,Pedro Aguirre Cerda,8,False,False,False
+PK-00671,2000-01-10,M,Cerrillos,24,False,False,False
+PK-00672,1954-01-02,F,Providencia,71,False,False,False
+PK-00673,1994-05-09,F,Pedro Aguirre Cerda,31,False,False,False
+PK-00674,2005-04-06,F,Macul,20,False,False,False
+PK-00675,1962-07-22,F,Providencia,62,False,False,False
+PK-00676,1997-03-01,M,Macul,27,False,False,False
+PK-00677,1941-11-03,M,Providencia,83,False,False,False
+PK-00678,2007-08-26,M,Providencia,17,False,False,False
+PK-00679,1977-12-27,M,Providencia,48,False,False,False
+PK-00680,2023-03-26,M,San Joaquín,2,False,True,False
+PK-00681,1991-10-07,M,Macul,,False,False,False
+PK-00682,2014-06-07,F,Cerrillos,10,False,False,False
+PK-00683,1972-11-02,F,Cerrillos,52,True,False,False
+PK-00684,1941-08-25,M,Providencia,83,False,False,False
+PK-00685,1937-10-07,M,La Reina,87,True,False,False
+PK-00686,1986-07-08,M,Providencia,38,False,True,False
+PK-00687,1974-01-04,F,Cerrillos,51,False,False,False
+PK-00688,1956-11-11,M,Cerrillos,68,False,False,False
+PK-00689,1973-07-02,M,La Reina,51,False,False,False
+PK-00690,2006-12-21,F,Pedro Aguirre Cerda,18,False,False,False
+PK-00691,1993-08-07,F,Pedro Aguirre Cerda,32,True,False,False
+PK-00692,1955-06-10,F,La Reina,70,True,False,False
+PK-00693,1961-03-02,M,San Joaquín,64,False,True,False
+PK-00694,1965-10-09,F,Macul,59,True,False,False
+PK-00695,1983-07-16,M,Ñuñoa,41,False,False,False
+PK-00696,1950-12-01,F,Macul,75,False,False,False
+PK-00697,2007-09-13,M,Ñuñoa,17,False,False,False
+PK-00698,1995-02-03,M,Pedro Aguirre Cerda,30,False,False,False
+PK-00699,1979-03-06,M,Ñuñoa,45,False,False,True
+PK-00700,1981-02-23,F,Cerrillos,44,False,False,False
+PK-00701,2000-06-25,F,Providencia,25,False,True,False
+PK-00702,1964-06-24,M,Cerrillos,61,False,False,False
+PK-00703,1976-12-17,M,Macul,49,False,False,False
+PK-00704,1974-04-06,M,Providencia,50,False,False,False
+PK-00705,1985-04-17,F,San Joaquín,39,True,True,False
+PK-00706,1961-02-22,F,Ñuñoa,64,False,False,False
+PK-00707,1975-11-11,F,San Joaquín,50,False,False,False
+PK-00708,1950-01-03,F,Providencia,75,True,False,True
+PK-00709,1968-12-21,M,La Reina,57,True,False,False
+PK-00710,1975-08-04,F,Cerrillos,50,False,False,True
+PK-00711,2005-02-04,F,Macul,19,False,False,False
+PK-00712,2005-03-02,F,Providencia,20,False,False,False
+PK-00713,1980-09-18,M,Providencia,44,False,True,False
+PK-00714,2024-11-26,F,Ñuñoa,0,False,False,False
+PK-00715,1983-07-08,F,Macul,41,False,False,False
+PK-00716,1996-10-13,F,Macul,28,False,False,False
+PK-00717,2015-02-14,M,Pedro Aguirre Cerda,9,False,False,False
+PK-00718,2013-04-21,F,Pedro Aguirre Cerda,12,False,True,False
+PK-00719,1986-05-02,M,San Joaquín,39,False,False,False
+PK-00720,1999-07-24,F,Ñuñoa,25,False,False,False
+PK-00721,2004-01-09,F,Pedro Aguirre Cerda,21,False,False,False
+PK-00722,1987-04-04,F,Ñuñoa,38,False,False,False
+PK-00723,1982-05-07,F,Cerrillos,42,True,False,False
+PK-00724,1987-04-04,F,La Reina,37,False,False,False
+PK-00725,2005-09-16,F,La Reina,20,False,False,False
+PK-00726,2013-01-05,M,Providencia,12,False,False,False
+PK-00727,1978-07-24,M,Pedro Aguirre Cerda,47,False,False,True
+PK-00728,1971-07-26,F,Pedro Aguirre Cerda,54,False,False,False
+PK-00729,1990-01-07,M,Pedro Aguirre Cerda,35,True,False,False
+PK-00730,1937-03-04,F,Ñuñoa,87 años,False,False,False
+PK-00731,1967-03-23,M,Cerrillos,58,True,False,False
+PK-00732,2004-08-01,M,Cerrillos,20,False,False,False
+PK-00733,1995-08-07,F,San Joaquín,29,True,False,True
+PK-00734,1982-12-03,F,Cerrillos,42,False,False,False
+PK-00735,1986-01-20,F,Providencia,39,True,False,False
+PK-00736,1993-07-26,F,Providencia,32,False,False,False
+PK-00737,1940-04-18,F,Pedro Aguirre Cerda,84,False,True,False
+PK-00738,1966-05-17,M,Macul,58,False,False,False
+PK-00739,2024-09-21,M,Pedro Aguirre Cerda,1,False,False,False
+PK-00740,1990-02-25,F,Providencia,34,False,False,False
+PK-00741,1938-04-24,M,Ñuñoa,86,False,False,False
+PK-00742,1969-09-10,F,San Joaquín,55,False,False,False
+PK-00743,2006-07-14,F,Ñuñoa,19,False,False,False
+PK-00744,2004-06-25,F,Pedro Aguirre Cerda,21,True,False,False
+PK-00745,1961-08-08,M,Pedro Aguirre Cerda,63,False,False,False
+PK-00746,1997-08-16,M,Ñuñoa,28,False,False,False
+PK-00747,1977-05-09,F,Cerrillos,48,False,False,False
+PK-00748,1967-08-21,F,Providencia,58,False,False,False
+PK-00749,2014-02-17,F,Pedro Aguirre Cerda,11,False,False,False
+PK-00750,1968-01-05,F,Cerrillos,57,False,False,False
+PK-00751,1954-04-28,F,Pedro Aguirre Cerda,71,True,False,False
+PK-00752,1939-08-12,F,San Joaquín,86,True,False,False
+PK-00753,1941-04-04,M,Cerrillos,83,False,False,False
+PK-00754,1995-05-27,M,San Joaquín,29,False,False,False
+PK-00755,1961-05-28,F,Cerrillos,64,True,False,False
+PK-00756,2011-06-15,F,Cerrillos,14,False,False,False
+PK-00757,2023-04-06,F,Providencia,,False,False,True
+PK-00758,1986-10-26,M,Providencia,38,False,False,False
+PK-00759,1964-02-21,M,La Reina, 60 ,False,False,False
+PK-00760,1998-03-04,M,Cerrillos,26,False,False,False
+PK-00761,1969-09-16,F,Pedro Aguirre Cerda,55,False,False,False
+PK-00762,2004-05-21,M,Providencia,20,False,False,False
+PK-00763,2002-10-13,F,Providencia,22,True,False,False
+PK-00764,2016-02-19,M,Pedro Aguirre Cerda,8,False,False,True
+PK-00765,1970-08-02,F,Macul,54,False,False,True
+PK-00766,1952-11-12,F,Ñuñoa,73,True,False,False
+PK-00767,1989-10-07,M,Pedro Aguirre Cerda,35,False,False,False
+PK-00768,1968-09-14,M,Providencia,56,False,False,False
+PK-00769,1999-03-21,M,La Reina,25,True,False,False
+PK-00770,1934-05-25,F,Macul,90,True,False,True
+PK-00771,1978-05-21,F,La Reina,46,False,False,False
+PK-00772,2013-10-21,F,Providencia,11,False,False,False
+PK-00773,1983-11-04,M,Pedro Aguirre Cerda,41,False,False,False
+PK-00774,1977-12-05,M,San Joaquín,47,False,False,False
+PK-00775,1968-05-17,F,Ñuñoa,57,False,False,False
+PK-00776,1961-06-19,M,Pedro Aguirre Cerda,64,False,False,False
+PK-00777,1985-05-15,F,Macul,40,False,False,False
+PK-00778,1970-01-13,M,Ñuñoa,55,True,True,False
+PK-00779,1995-03-01,M,Providencia,29,False,False,False
+PK-00780,1992-04-11,M,Providencia,32,False,True,False
+PK-00781,1963-09-13,M,Ñuñoa,62,False,False,False
+PK-00782,2000-07-16,M,La Reina,24,False,False,False
+PK-00783,1995-10-24,F,Macul,30,False,False,False
+PK-00784,1949-12-18,F,Macul,75,False,False,False
+PK-00785,1968-03-23,F,Providencia,56,False,False,False
+PK-00786,1980-07-28,F,San Joaquín,44,False,False,False
+PK-00787,1990-07-06,M,Cerrillos,34,False,False,False
+PK-00788,1959-11-01,F,Macul,65,True,False,False
+PK-00789,1967-09-12,M,Ñuñoa,57,False,False,False
+PK-00790,1966-03-19,F,Ñuñoa,59,False,False,True
+PK-00791,2009-03-20,F,Pedro Aguirre Cerda,16,False,False,False
+PK-00792,1991-04-28,M,Macul,33,False,False,False
+PK-00793,1977-12-25,F,Macul,48,False,False,False
+PK-00794,1960-10-11,F,Macul,64,True,False,False
+PK-00795,1994-03-02,F,La Reina,30,False,False,False
+PK-00796,2003-07-04,M,Providencia,21,False,True,False
+PK-00797,1946-02-06,F,Cerrillos,78,False,False,False
+PK-00798,1960-11-22,F,Pedro Aguirre Cerda,64,True,True,False
+PK-00799,1970-12-11,F,La Reina,54,False,True,False
+PK-00800,1961-12-17,F,La Reina,63,False,False,False
+PK-00801,1953-02-11,F,La Reina,,False,False,False
+PK-00802,1990-01-05,F,Cerrillos,35,False,False,False
+PK-00803,1979-05-02,M,Ñuñoa,45,False,False,False
+PK-00804,1984-07-23,M,Providencia,40,False,False,False
+PK-00805,2002-09-15,M,Ñuñoa,22,False,False,False
+PK-00806,1942-03-23,M,Pedro Aguirre Cerda,82,False,False,False
+PK-00807,1958-11-15,M,Providencia,67,False,False,False
+PK-00808,1995-04-11,M,Macul,30,False,False,False
+PK-00809,1979-10-09,F,Macul,46,True,True,False
+PK-00810,1978-01-19,M,Ñuñoa,46,False,False,False
+PK-00811,1939-01-28,M,Ñuñoa,85,False,False,False
+PK-00812,1948-04-20,M,San Joaquín,77,True,False,False
+PK-00813,1985-03-02,F,La Reina,39,False,False,False
+PK-00814,1974-06-03,M,Pedro Aguirre Cerda,51,True,False,False
+PK-00815,1946-03-09,M,San Joaquín,79,False,False,False
+PK-00816,1988-01-19,M,Pedro Aguirre Cerda,37,False,False,False
+PK-00817,1982-03-02,F,La Reina,43,False,False,True
+PK-00818,2006-12-04,F,Cerrillos,19,False,False,True
+PK-00819,1970-04-26,M,Cerrillos,54 años,False,False,False
+PK-00820,2023-02-21,M,Cerrillos,1,False,False,False
+PK-00821,2002-11-06,F,Macul,22,False,False,False
+PK-00822,1975-07-02,F,Ñuñoa,49,False,False,False
+PK-00823,1992-06-24,M,Providencia,33,False,False,False
+PK-00824,2014-05-13,F,Cerrillos,11,False,False,False
+PK-00825,1948-07-14,M,La Reina,76,False,False,False
+PK-00826,1999-11-17,M,Ñuñoa,25,False,False,False
+PK-00827,1995-07-20,F,Ñuñoa,29,True,True,False
+PK-00828,1968-11-28,F,Cerrillos,57,False,False,False
+PK-00829,2005-10-03,F,Cerrillos,20,True,False,False
+PK-00830,1994-03-04,F,Macul,31,False,False,False
+PK-00831,1980-06-04,M,Macul,45,False,False,False
+PK-00832,2010-08-22,F,San Joaquín,15,False,False,False
+PK-00833,1985-06-23,M,La Reina,39,True,False,False
+PK-00834,1994-04-16,M,Ñuñoa,31,False,False,False
+PK-00835,1996-03-16,F,Providencia,28,False,False,False
+PK-00836,1990-04-07,F,Cerrillos,34,False,False,False
+PK-00837,1970-04-21,M,Pedro Aguirre Cerda,54,False,False,False
+PK-00838,2010-06-16,F,San Joaquín,15,False,False,False
+PK-00839,2014-03-19,M,ÑUÑOA,10,False,False,False
+PK-00840,1996-04-24,F,San Joaquín,29,False,False,False
+PK-00841,2000-12-12,F,San Joaquín,25,True,False,False
+PK-00842,1969-05-17,F,Ñuñoa,55,False,False,False
+PK-00843,2000-10-09,F,Pedro Aguirre Cerda,25,False,False,False
+PK-00844,1962-03-24,M,Pedro Aguirre Cerda,62,False,False,False
+PK-00845,1981-02-06,M,Pedro Aguirre Cerda,43,False,False,False
+PK-00846,1949-12-21,M,Ñuñoa,76,False,False,False
+PK-00847,1964-11-19,M,Providencia,61,False,False,False
+PK-00848,1951-11-23,M,Macul,74,False,False,False
+PK-00849,2013-02-26,F,Providencia,11,True,False,False
+PK-00850,1970-03-16,F,Ñuñoa,55,False,True,False
+PK-00851,1965-07-24,F,San Joaquín,59,False,False,True
+PK-00852,2013-04-11,F,Providencia,12,True,False,False
+PK-00853,2011-01-28,M,Cerrillos,13,False,False,False
+PK-00854,1982-08-05,M,San Joaquín,43,False,True,False
+PK-00855,2013-09-09,F,Providencia,12,False,True,False
+PK-00856,1996-02-21,F,Ñuñoa,29,False,False,False
+PK-00857,2001-03-21,F,Providencia,24,False,False,False
+PK-00858,1983-06-08,M,Pedro Aguirre Cerda,42,False,False,False
+PK-00859,2001-03-23,F,Cerrillos,24,False,False,False
+PK-00860,1974-04-27,M,Pedro Aguirre Cerda,51,False,False,False
+PK-00861,1980-12-11,M,Cerrillos,44,False,False,False
+PK-00862,1962-06-10,F,Macul,63,False,False,False
+PK-00863,1973-05-16,M,La Reina,52,False,False,False
+PK-00864,2023-12-15,M,Pedro Aguirre Cerda,2,False,False,False
+PK-00865,1998-05-03,F,Macul,27,False,True,False
+PK-00866,1963-04-24,M,La Reina,62,False,False,False
+PK-00867,1983-10-24,F,San Joaquín,42,True,False,False
+PK-00868,1988-10-12,F,La Reina,36,True,False,False
+PK-00869,1986-05-28,M,Providencia,39,False,False,False
+PK-00870,2009-12-09,M,Pedro Aguirre Cerda,15,False,False,False
+PK-00871,2016-11-28,M,Ñuñoa,9,False,False,False
+PK-00872,2007-12-24,F,Cerrillos,18,False,False,False
+PK-00873,1946-11-25,M,Ñuñoa,79,False,False,False
+PK-00874,1961-01-25,F,Pedro Aguirre Cerda,63,True,False,False
+PK-00875,1978-08-25,F,Providencia,,False,False,False
+PK-00876,1990-11-05,F,San Joaquín,35,False,False,False
+PK-00877,2016-09-24,F,Providencia,8,False,False,False
+PK-00878,2005-01-03,F,Providencia,19,False,False,False
+PK-00879,1999-12-25,F,Pedro Aguirre Cerda,26,False,False,False
+PK-00880,1974-04-24,F,La Reina,50,False,False,False
+PK-00881,1981-07-22,M,San Joaquín,43,False,False,False
+PK-00882,2002-10-02,F,La Reina,23,False,False,False
+PK-00883,1974-10-16,F,Macul,51,True,False,False
+PK-00884,2010-11-15,F,Cerrillos,14,True,True,False
+PK-00885,1989-08-24,M,Cerrillos,35,True,False,False
+PK-00886,1985-02-04,F,Ñuñoa,39,False,False,False
+PK-00887,1962-05-02,F,La Reina,62,False,False,False
+PK-00888,1980-10-03,M,Ñuñoa,44,False,False,True
+PK-00889,1998-04-27,F,La Reina,26,False,False,True
+PK-00890,2014-05-23,M,Ñuñoa,11,False,False,False
+PK-00891,2008-01-04,M,Cerrillos,17,True,False,False
+PK-00892,1967-08-17,F,San Joaquín,58,False,True,False
+PK-00893,2010-07-24,M,Pedro Aguirre Cerda,15,False,False,False
+PK-00894,2018-03-03,M,Ñuñoa,6,False,False,False
+PK-00895,2021-11-26,F,Macul,3,False,False,False
+PK-00896,1991-03-23,F,Pedro Aguirre Cerda,34,False,False,False
+PK-00897,2020-12-03,M,Cerrillos,,False,False,False
+PK-00898,1940-02-16,F,San Joaquín,85,True,False,False
+PK-00899,1947-09-03,M,Cerrillos,77,False,False,False
+PK-00900,1953-05-21,F,La Reina,72,False,False,False
+PK-00901,1999-11-14,F,Pedro Aguirre Cerda,26,False,False,False
+PK-00902,1975-07-23,F,Macul,50,False,False,False
+PK-00903,1987-06-02,M,Macul,38,True,False,False
+PK-00904,2005-10-23,F,Cerrillos,20,False,False,False
+PK-00905,1988-07-03,F,San Joaquín,37,False,False,False
+PK-00906,2003-02-07,M,La Reina,21,False,False,False
+PK-00907,1950-09-25,M,Pedro Aguirre Cerda,75,False,False,False
+PK-00908,2020-11-24,F,Providencia,4,False,False,False
+PK-00909,1970-12-16,F,Pedro Aguirre Cerda,54,False,False,False
+PK-00910,2003-06-09,F,Macul,22,False,True,False
+PK-00911,1976-05-16,F,La Reina,48,False,False,False
+PK-00912,1974-04-07,F,Macul,50,False,False,False
+PK-00913,1976-11-20,F,Macul,49 años,False,True,False
+PK-00914,1979-12-28,F,La Reina,46,False,False,False
+PK-00915,2018-12-20,F,Providencia,6,False,False,False
+PK-00916,1965-12-17,F,Macul,59,False,False,True
+PK-00917,1947-02-07,F,Cerrillos,78,False,False,False
+PK-00918,1990-09-26,M,Cerrillos,35,False,False,False
+PK-00919,2005-07-21,F,Pedro Aguirre Cerda,20,False,False,False
+PK-00920,1957-01-18,F,Macul,67,False,False,False
+PK-00921,2021-11-06,F,San Joaquín,4,False,False,False
+PK-00922,2009-01-10,F,San Joaquín,15,False,False,False
+PK-00923,2007-08-08,M,Providencia,18,True,False,False
+PK-00924,1980-09-04,F,Providencia,45,False,False,False
+PK-00925,1980-02-15,F,Pedro Aguirre Cerda,44,True,False,False
+PK-00926,2004-03-21,M,Cerrillos,21,False,False,False
+PK-00927,1988-01-12,F,La Reina,37,False,False,False
+PK-00928,1998-10-01,F,Macul,26,True,False,True
+PK-00929,1964-06-23,F,San Joaquín,61,False,False,False
+PK-00930,1971-04-24,F,Providencia,54,False,False,False
+PK-00931,1990-09-13,F,Pedro Aguirre Cerda,34,False,False,False
+PK-00932,2016-10-20,F,Macul,9,False,True,False
+PK-00933,1954-08-28,M,Cerrillos,71,False,False,True
+PK-00934,2002-07-01,F,Macul,22,False,False,False
+PK-00935,1961-11-14,M,Cerrillos,63,False,False,False
+PK-00936,1988-04-06,M,Ñuñoa,36,False,False,False
+PK-00937,1962-02-01,M,Cerrillos,62,True,False,False
+PK-00938,1966-08-26,M,La Reina,59,False,False,False
+PK-00939,1947-07-25,F,Pedro Aguirre Cerda,78,False,True,False
+PK-00940,1989-04-10,M,Cerrillos,35,False,False,False
+PK-00941,1983-11-27,M,Pedro Aguirre Cerda,42,False,False,False
+PK-00942,1968-06-06,M,San Joaquín,56,False,False,False
+PK-00943,2025-06-22,F,Macul,0,True,False,False
+PK-00944,1949-11-17,M,Macul,75,False,False,False
+PK-00945,1998-07-08,M,Providencia,,True,False,False
+PK-00946,1989-04-10,M,La Reina,36,False,False,True
+PK-00947,1978-07-04,M,La Reina,46,False,False,True
+PK-00948,1985-03-20,F,La Reina,40,False,False,False
+PK-00949,1969-12-27,F,Macul,55,True,False,False
+PK-00950,1976-06-06,M,San Joaquín,48 años,False,True,False
+PK-00951,1986-01-08,M,Providencia,38,False,True,False
+PK-00952,1983-07-03,F,Cerrillos,42,True,False,False
+PK-00953,1947-03-05,F,San Joaquín,77,False,False,False
+PK-00954,1988-04-06,F,nuñoa,37,False,False,True
+PK-00955,1994-08-03,F,San Joaquín,30,False,False,False
+PK-00956,2007-05-25,F,Macul,17,False,True,False
+PK-00957,2021-04-12,F,Pedro Aguirre Cerda,4,False,False,False
+PK-00958,1965-04-22,F,San Joaquín,59,False,False,False
+PK-00959,1935-08-06,F,Pedro Aguirre Cerda,90,False,False,True
+PK-00960,1965-01-02,F,Cerrillos,59,True,False,True
+PK-00961,2010-07-27,M,Cerrillos,14,False,False,False
+PK-00962,1987-02-15,M,Providencia,37,True,False,False
+PK-00963,2000-05-04,F,Macul,25,False,False,False
+PK-00964,2003-03-06,M,La Reina,21,True,False,False
+PK-00965,1998-12-15,M,Ñuñoa,27,False,False,False
+PK-00966,1989-11-18,M,Cerrillos,35,False,False,False
+PK-00967,1973-10-28,M,Pedro Aguirre Cerda,51,True,True,False
+PK-00968,2015-02-04,F,San Joaquín,9,True,False,False
+PK-00969,1974-09-17,M,Providencia,51,False,False,False
+PK-00970,1965-12-01,M,Providencia,60,True,False,False
+PK-00971,1972-05-01,M,Ñuñoa,53,True,False,False
+PK-00972,1996-12-25,M,San Joaquín, 29 ,False,False,False
+PK-00973,1979-11-17,F,La Reina,46,False,False,False
+PK-00974,1973-11-10,M,La Reina,52,False,True,False
+PK-00975,2001-02-01,F,Cerrillos,23 años,False,False,False
+PK-00976,2008-01-02,F,San Joaquín,16,False,False,False
+PK-00977,1957-04-21,M,San Joaquín,68,False,False,False
+PK-00978,2014-05-26,M,San Joaquín,11,False,False,False
+PK-00979,1960-06-12,M,San Joaquín,64,False,False,False
+PK-00980,1960-09-02,M,Ñuñoa,64,False,False,False
+PK-00981,1973-07-18,F,Ñuñoa,51,False,False,True
+PK-00982,1955-10-12,F,Cerrillos,70,False,False,False
+PK-00983,1997-08-04,M,Ñuñoa,28,False,False,False
+PK-00984,2003-10-06,M,Ñuñoa,21,False,False,False
+PK-00985,1999-10-05,M,San Joaquín,26,False,False,False
+PK-00986,1988-04-21,M,Providencia,37,False,False,False
+PK-00987,1958-02-26,M,Ñuñoa,66,True,False,False
+PK-00988,2014-07-02,F,La Reina,10,False,False,True
+PK-00989,1982-04-10,M,Cerrillos,42,True,False,True
+PK-00990,1979-01-13,F,Pedro Aguirre Cerda,46,False,False,False
+PK-00991,1938-10-06,F,Macul,87,False,False,False
+PK-00992,1977-12-26,M,La Reina,48,True,False,False
+PK-00993,1941-10-16,F,Ñuñoa,83,True,False,False
+PK-00994,2010-04-15,F,Macul,14,True,False,False
+PK-00995,1953-05-06,M,Providencia,72,False,False,False
+PK-00996,1972-07-10,F,Cerrillos,52,False,False,False
+PK-00997,1994-11-26,F,San Joaquín,30,False,False,False
+PK-00998,2018-06-02,M,Ñuñoa,6,False,False,False
+PK-00999,2011-01-06,F,Providencia,13,True,False,False
+PK-01000,1991-08-10,M,Cerrillos,34,False,True,False
+PK-01001,1946-08-25,F,San Joaquín,78,False,False,False
+PK-01002,1960-09-05,M,Cerrillos,65,False,True,False
+PK-01003,1973-09-07,M,San Joaquín,,False,False,False
+PK-01004,1989-08-01,F,Cerrillos,,False,True,False
+PK-01005,1962-07-01,M,Providencia,63,False,False,False
+PK-01006,1989-04-04,M,Providencia,35,False,False,False
+PK-01007,2012-10-20,F,Pedro Aguirre Cerda,13,False,False,False
+PK-01008,1993-08-27,F,Cerrillos,32,True,False,False
+PK-01009,1938-10-25,M,Macul,86,False,False,False
+PK-01010,2000-05-05,M,San Joaquín,24,False,False,False
+PK-01011,1956-06-03,F,Macul,69,False,False,False
+PK-01012,1980-11-22,M,Cerrillos,45,False,False,False
+PK-01013,1984-10-03,F,Providencia,41,True,False,False
+PK-01014,1978-10-25,F,San Joaquín,46,False,False,False
+PK-01015,1980-12-04,M,Macul,44,False,False,False
+PK-01016,2023-08-23,M,San Joaquín,2,False,False,False
+PK-01017,2017-05-12,F,Pedro Aguirre Cerda,7,True,False,False
+PK-01018,1941-05-27,M,Pedro Aguirre Cerda,,False,False,False
+PK-01019,1958-12-07,F,Providencia,67,False,False,False
+PK-01020,2000-11-27,M,Pedro Aguirre Cerda,25,False,False,False
+PK-01021,1936-06-20,F,Ñuñoa,89,True,True,False
+PK-01022,1974-06-15,F,Providencia,51,False,False,False
+PK-01023,2009-11-27,F,Pedro Aguirre Cerda,15,True,False,False
+PK-01024,1944-01-05,F,Pedro Aguirre Cerda,80,True,False,False
+PK-01025,1939-04-03,M,San Joaquín,85,False,False,False
+PK-01026,2000-04-24,F,Ñuñoa,24,False,False,False
+PK-01027,1975-12-19,M,La Reina,49,False,False,False
+PK-01028,2013-08-08,F,Cerrillos,12,False,True,False
+PK-01029,1991-11-16,M,La Reina,33,False,True,False
+PK-01030,2000-04-02,F,San Joaquín,24,False,False,False
+PK-01031,1942-09-16,F,Pedro Aguirre Cerda,82,True,False,False
+PK-01032,1961-01-11,F,Ñuñoa,64,False,False,True
+PK-01033,1944-02-20,F,Providencia,81,True,True,False
+PK-01034,1979-04-08,F,La Reina,46,False,False,False
+PK-01035,1978-04-04,F,San Joaquín,47,False,False,False
+PK-01036,1979-02-24,M,Ñuñoa,45,False,False,False
+PK-01037,1984-05-01,M,La Reina,40,False,False,False
+PK-01038,1981-08-21,M,Ñuñoa,43,False,False,False
+PK-01039,1989-04-08,F,Cerrillos,,False,False,True
+PK-01040,1988-08-09,F,Macul,36,False,False,False
+PK-01041,1946-01-06,F,Ñuñoa,79,False,False,True
+PK-01042,1994-08-24,F,Pedro Aguirre Cerda,30,False,True,False
+PK-01043,1973-03-20,F,Pedro Aguirre Cerda,52,False,True,False
+PK-01044,2017-09-16,F,Providencia,7,False,False,False
+PK-01045,1965-05-11,F,Providencia,60,True,False,False
+PK-01046,1968-06-03,F,Macul,56,False,False,False
+PK-01047,1941-05-13,F,Providencia,83,True,False,True
+PK-01048,2009-02-06,F,Cerrillos,15,False,False,False
+PK-01049,2007-09-08,M,Ñuñoa,17,False,False,False
+PK-01050,1984-12-04,M,San Joaquín,40,False,False,False
+PK-01051,1961-01-03,F,Providencia,64,False,False,False
+PK-01052,1956-12-23,F,Ñuñoa,69,False,True,False
+PK-01053,1981-03-27,M,Macul,43,False,False,False
+PK-01054,1946-07-06,F,Ñuñoa,79,False,False,True
+PK-01055,2024-04-06,F,Ñuñoa,1,False,True,False
+PK-01056,1971-06-23,M,San Joaquín,54,False,False,False
+PK-01057,1995-03-22,F,San Joaquín,30,False,False,True
+PK-01058,1950-04-09,F,San Joaquín,74,False,False,False
+PK-01059,1961-12-12,F,Ñuñoa,63,False,False,False
+PK-01060,1964-09-18,F,La Reina,61,False,False,False
+PK-01061,2000-04-01,F,Ñuñoa,25,True,False,False
+PK-01062,2000-01-18,M,San Joaquín,24,True,False,True
+PK-01063,1975-11-15,F,Macul,50,False,False,False
+PK-01064,2017-11-12,F,Ñuñoa,8,False,False,False
+PK-01065,2013-07-18,F,Ñuñoa,12,False,False,False
+PK-01066,1934-10-08,F,Macul,90,False,False,False
+PK-01067,1976-08-17,F,Macul,48,False,False,False
+PK-01068,2015-04-13,F,San Joaquín,,False,False,False
+PK-01069,1981-03-07,F,San Joaquín, 44 ,True,False,False
+PK-01070,1985-03-19,M,Macul,40,True,False,True
+PK-01071,1971-01-04,F,Cerrillos,53,False,False,False
+PK-01072,2002-12-09,M,Pedro Aguirre Cerda,22,False,False,False
+PK-01073,1996-09-06,F,Pedro Aguirre Cerda,29,True,False,False
+PK-01074,1970-08-27,M,Pedro Aguirre Cerda,54,False,False,False
+PK-01075,1993-02-25,M,Macul,31,False,False,False
+PK-01076,1961-08-12,M,Macul,64,False,False,True
+PK-01077,1967-02-08,M,Providencia,57,True,False,False
+PK-01078,2009-12-08,M,Cerrillos, 16 ,False,False,False
+PK-01079,1978-03-28,F,Providencia,47,False,False,False
+PK-01080,2022-09-01,M,Ñuñoa,2,False,False,False
+PK-01081,1959-03-12,M,Providencia,66,True,False,False
+PK-01082,2000-06-05,M,San Joaquín,24,False,False,False
+PK-01083,1946-04-21,M,Cerrillos,78,True,False,False
+PK-01084,1991-01-01,F,San Joaquín,33,False,False,False
+PK-01085,2011-02-22,F,Providencia,13,False,False,False
+PK-01086,1982-08-03,F,Providencia,43,False,False,False
+PK-01087,1982-06-24,M,La Reina,43,False,False,True
+PK-01088,2004-07-28,M,Macul,20,False,False,False
+PK-01089,1958-04-17,F,Cerrillos,,False,False,False
+PK-01090,1983-03-19,M,La Reina,42,False,False,False
+PK-01091,1983-04-02,F,La Reina,41,False,False,False
+PK-01092,1964-06-15,F,Pedro Aguirre Cerda,60,False,False,False
+PK-01093,2014-10-25,M,Providencia,11,False,False,False
+PK-01094,1990-01-11,F,Macul,35,False,True,False
+PK-01095,1968-06-25,F,Macul,56,True,False,False
+PK-01096,1963-05-05,F,San Joaquín,61,False,False,False
+PK-01097,1989-07-14,M,ÑUÑOA,35,False,True,False
+PK-01098,1942-07-06,M,Pedro Aguirre Cerda,82,False,False,False
+PK-01099,1955-12-21,M,San Joaquín,69,False,False,False
+PK-01100,2005-02-14,F,Pedro Aguirre Cerda,19,False,False,False
+PK-01101,1990-09-21,F,La Reina,35,False,True,False
+PK-01102,1949-02-10,F,Macul,75,False,False,False
+PK-01103,1936-09-23,M,Cerrillos,88,False,False,False
+PK-01104,2007-01-14,M,Pedro Aguirre Cerda,18,False,False,False
+PK-01105,1987-04-28,M,Providencia,38,False,False,False
+PK-01106,1989-09-14,M,Pedro Aguirre Cerda,36,True,True,False
+PK-01107,1986-12-10,M,San Joaquín,38,True,False,False
+PK-01108,1988-11-08,F,Providencia,36,False,False,False
+PK-01109,1937-12-20,M,Pedro Aguirre Cerda,88,True,False,False
+PK-01110,2007-06-19,F,Providencia,17,False,False,False
+PK-01111,2020-03-10,M,La Reina,4,False,False,False
+PK-01112,1951-11-08,F,Ñuñoa,73,False,False,False
+PK-01113,1999-11-19,M,La Reina,26,True,False,False
+PK-01114,1967-04-23,M,Ñuñoa,58,False,False,False
+PK-01115,1937-09-19,F,Ñuñoa,88,False,False,False
+PK-01116,2023-07-11,F,La Reina,2,False,False,False
+PK-01117,1996-09-12,M,Ñuñoa,28,False,False,False
+PK-01118,2002-07-11,M,La Reina,22,False,False,False
+PK-01119,1957-01-26,M,Macul,67,False,False,False
+PK-01120,1985-09-04,M,Pedro Aguirre Cerda,40,True,False,False
+PK-01121,1943-06-21,F,San Joaquín,81,False,False,False
+PK-01122,2005-01-02,M,Cerrillos,20,False,False,False
+PK-01123,1989-04-11,F,Cerrillos,36,False,False,False
+PK-01124,2025-11-13,F,Ñuñoa,0,True,False,False
+PK-01125,1940-05-19,M,Ñuñoa,84,False,False,False
+PK-01126,1994-01-09,M,Providencia,,True,False,False
+PK-01127,1981-04-27,M,Pedro Aguirre Cerda,,False,False,False
+PK-01128,2007-03-07,M,San Joaquín,18,False,False,True
+PK-01129,2015-05-11,F,Pedro Aguirre Cerda,9,True,False,False
+PK-01130,1992-08-03,F,Ñuñoa,33,False,False,False
+PK-01131,1964-11-03,F,La Reina,60,False,True,False
+PK-01132,2010-02-17,M,Cerrillos,15,False,False,False
+PK-01133,1988-06-01,F,Cerrillos,36,False,False,False
+PK-01134,2005-07-04,M,La Reina,20,True,False,False
+PK-01135,2003-09-21,F,La Reina,22,True,False,False
+PK-01136,1951-11-08,F,Pedro Aguirre Cerda,74,False,False,False
+PK-01137,2007-01-25,M,Providencia,17,False,False,False
+PK-01138,1969-01-08,F,Ñuñoa,55,False,False,False
+PK-01139,1966-09-14,F,Pedro Aguirre Cerda,59,False,False,False
+PK-01140,2007-04-13,F,Cerrillos,18,False,False,False
+PK-01141,1997-06-15,F,Macul,27,True,True,False
+PK-01142,2021-08-08,M,Ñuñoa,3,False,False,True
+PK-01143,1938-06-09,F,Cerrillos,86,False,True,False
+PK-01144,1988-08-03,F,Ñuñoa,36,False,False,False
+PK-01145,1958-02-08,M,Macul,67,False,False,False
+PK-01146,1991-01-06,F,Cerrillos,34,False,False,False
+PK-01147,1950-04-19,F,Providencia,74,False,False,False
+PK-01148,1965-12-07,M,Ñuñoa,60,False,False,False
+PK-01149,2024-11-08,M,Pedro Aguirre Cerda,0,False,True,False
+PK-01150,1971-12-20,F,Providencia,54,False,False,False
+PK-01151,1982-12-16,M,Macul,42,False,False,False
+PK-01152,1986-01-25,F,Cerrillos,38,True,False,False
+PK-01153,1990-10-16,M,Providencia,35,False,True,False
+PK-01154,1973-08-23,F,La Reina,52,False,False,False
+PK-01155,1977-05-11,F,Pedro Aguirre Cerda,47,False,False,False
+PK-01156,1970-09-25,F,Cerrillos,54,False,False,True
+PK-01157,2009-10-14,M,Providencia,16,False,False,False
+PK-01158,1977-02-18,F,San Joaquín,47,False,False,False
+PK-01159,2014-06-23,M,Macul,11,False,False,False
+PK-01160,2007-07-05,M,San Joaquín,18,False,False,False
+PK-01161,1958-09-04,M,Cerrillos,66,False,False,False
+PK-01162,1970-11-04,M,La Reina,54,False,False,False
+PK-01163,1972-11-26,F,Macul,52,True,False,False
+PK-01164,2020-10-02,M,Macul,5,True,True,True
+PK-01165,1979-10-20,M,Macul,45,False,False,False
+PK-01166,2011-03-20,M,Cerrillos,13,False,False,False
+PK-01167,1938-05-03,F,La Reina,86,False,False,False
+PK-01168,1964-06-11,M,Pedro Aguirre Cerda,61,True,False,False
+PK-01169,1979-01-19,M,Nunoa,45,False,False,False
+PK-01170,1962-12-05,F,Macul,63,False,False,False
+PK-01171,2006-10-06,F,San Joaquín,19,False,False,False
+PK-01172,1939-04-07,M,San Joaquín,86,False,False,False
+PK-01173,1968-01-20,M,Macul,57,True,False,False
+PK-01174,1982-07-06,F,Providencia,,False,False,True
+PK-01175,1981-11-18,M,Macul,43,False,False,True
+PK-01176,1981-03-06,M,La Reina,44,True,False,False
+PK-01177,1993-09-22,F,Providencia,31,False,False,False
+PK-01178,1987-12-17,M,Ñuñoa,37,True,False,False
+PK-01179,1976-04-26,F,Providencia,49,False,False,False
+PK-01180,2022-03-01,M,Pedro Aguirre Cerda,3,False,False,False
+PK-01181,1968-11-04,M,Cerrillos,56,True,False,False
+PK-01182,1936-01-28,F,Cerrillos,88,False,False,False
+PK-01183,1944-08-21,F,San Joaquín,80,False,False,False
+PK-01184,1991-05-15,M,La Reina,33,True,False,False
+PK-01185,2009-09-21,F,Providencia,15,False,False,False
+PK-01186,1964-03-17,F,Pedro Aguirre Cerda,60,False,False,False
+PK-01187,1967-10-18,M,La Reina, 57 ,False,False,False
+PK-01188,1993-11-19,F,San Joaquín,31,False,False,False
+PK-01189,1947-09-01,F,Ñuñoa,78,False,False,False
+PK-01190,1971-03-08,F,Cerrillos,53,False,False,False
+PK-01191,1961-03-12,M,San Joaquín,63,False,True,False
+PK-01192,2004-07-06,F,Macul,21,False,False,False
+PK-01193,2015-09-26,F,Cerrillos,10,False,False,False
+PK-01194,1993-04-25,F,Macul,32,False,False,False
+PK-01195,1993-11-14,F,Ñuñoa,31,False,False,False
+PK-01196,1942-06-08,M,San Joaquín,,False,False,False
+PK-01197,1991-02-01,F,Cerrillos,34,False,False,False
+PK-01198,2022-06-14,M,San Joaquín,3,True,False,False
+PK-01199,1977-02-20,F,Ñuñoa,47,False,False,False
+PK-01200,2004-07-11,F,Cerrillos,20,False,False,False
+PK-01201,1958-08-05,F,Providencia,66,False,False,False
+PK-01202,1954-01-23,M,Macul,71,True,False,False
+PK-01203,1995-08-06,M,San Joaquín,30,False,False,False
+PK-01204,1973-03-01,F,La Reina,51,False,False,True
+PK-01205,2007-02-24,M,Providencia,17,False,False,False
+PK-01206,2005-01-21,M,Cerrillos,20,False,False,False
+PK-01207,2019-10-27,F,Pedro Aguirre Cerda,5,False,False,False
+PK-01208,1935-05-14,M,Cerrillos,89,False,False,False
+PK-01209,2007-01-08,M,La Reina,18,False,False,False
+PK-01210,1992-06-26,F,San Joaquín,32,False,False,False
+PK-01211,2003-05-02,F,Cerrillos,22,False,False,False
+PK-01212,2019-06-18,M,San Joaquín,5,False,True,False
+PK-01213,1977-04-12,F,Providencia,48,False,False,False
+PK-01214,2003-07-15,M,Ñuñoa,22,False,False,False
+PK-01215,1963-08-18,M,Cerrillos,62,False,False,True
+PK-01216,2001-05-20,F,Providencia,24,False,False,False
+PK-01217,1988-07-07,F,Providencia,"37,",False,True,False
+PK-01218,1942-04-16,F,Cerrillos,83,False,False,False
+PK-01219,1972-04-25,M,La Reina,,False,False,False
+PK-01220,1986-07-24,M,Cerrillos,39,False,False,False
+PK-01221,1961-09-07,F,San Joaquín,64,False,False,False
+PK-01222,1996-11-22,M,Providencia,29,False,False,False
+PK-01223,2016-06-28,M,Macul,8,False,False,False
+PK-01224,2002-09-12,F,La Reina,23,False,False,False
+PK-01225,1936-01-08,F,San Joaquín,89,False,False,False
+PK-01226,1991-03-07,M,Cerrillos,33,False,False,False
+PK-01227,1997-01-26,M,Pedro Aguirre Cerda,28,False,False,False
+PK-01228,2004-03-11,F,San Joaquín,20,True,False,False
+PK-01229,1981-05-16,F,Macul,43,False,False,False
+PK-01230,1986-01-27,F,Cerrillos,39,False,False,False
+PK-01231,1955-02-18,F,San Joaquín,70,False,True,True
+PK-01232,1970-09-02,F,Macul,54,False,False,False
+PK-01233,2017-11-25,M,Pedro Aguirre Cerda,7,True,False,False
+PK-01234,1982-05-24,M,Providencia,43,True,False,True
+PK-01235,1967-01-06,F,Macul,57,False,False,False
+PK-01236,1965-05-10,F,Providencia,60,False,False,False
+PK-01237,1990-09-22,M,San Joaquín,34,False,False,False
+PK-01238,1992-07-06,M,Pedro Aguirre Cerda,33,False,False,False
+PK-01239,2004-09-06,M,San Joaquín,21,False,False,False
+PK-01240,2003-12-22,F,Macul,21,True,False,False
+PK-01241,1975-01-06,F,San Joaquín,50,True,False,False
+PK-01242,1961-04-08,F,Providencia,63,False,False,False
+PK-01243,1984-12-28,M,Ñuñoa,41,True,False,False
+PK-01244,1992-11-07,F,Pedro Aguirre Cerda,33,False,False,False
+PK-01245,1966-07-04,M,Ñuñoa,"59,",False,False,False
+PK-01246,1935-11-20,F,San Joaquín,90,True,False,False
+PK-01247,1978-08-05,M,Ñuñoa,46,False,False,False
+PK-01248,2012-05-25,F,Ñuñoa,13,False,False,False
+PK-01249,1956-11-13,M,La Reina,69,False,False,True
+PK-01250,1986-06-25,M,San Joaquín,39,False,False,False
+PK-01251,1998-09-10,M,Macul,27,False,False,False
+PK-01252,2013-08-20,M,Providencia,12,False,False,False
+PK-01253,1978-07-22,F,Macul,46,True,False,False
+PK-01254,1942-06-27,M,La Reina,83,False,False,False
+PK-01255,1987-06-21,F,San Joaquín,37,False,False,False
+PK-01256,1967-03-07,F,La Reina,58,False,False,False
+PK-01257,1975-06-20,F,Pedro Aguirre Cerda,49,True,False,False
+PK-01258,1975-09-18,F,Providencia,49,True,False,False
+PK-01259,2004-07-09,M,Providencia,21,False,False,False
+PK-01260,1975-04-25,F,San Joaquín,50,True,False,False
+PK-01261,1989-01-22,M,Providencia,36,False,False,False
+PK-01262,2017-03-23,F,Ñuñoa,7,False,False,False
+PK-01263,1960-11-25,F,Providencia,64,False,False,False
+PK-01264,2008-12-18,M,Ñuñoa,17,False,False,False
+PK-01265,2011-03-17,M,Ñuñoa,14,False,False,False
+PK-01266,1935-06-26,M,Cerrillos,89,False,False,False
+PK-01267,1999-02-19,M,Cerrillos,"25,",False,True,False
+PK-01268,2008-10-24,F,Providencia,"16,",False,True,False
+PK-01269,1971-10-02,F,Providencia,54,False,False,False
+PK-01270,1970-08-15,M,Providencia,55,False,False,False
+PK-01271,1935-12-15,M,Providencia,90,False,False,False
+PK-01272,2022-04-06,F,ÑUÑOA,2,False,False,True
+PK-01273,1942-01-02,F,Macul,83,False,False,False
+PK-01274,1989-04-18,M,Ñuñoa,36,False,False,False
+PK-01275,1973-12-15,F,Macul,51,False,False,False
+PK-01276,1988-10-09,M,Macul,36,False,False,True
+PK-01277,1975-04-08,F,Providencia,50,False,False,False
+PK-01278,1990-02-07,M,Pedro Aguirre Cerda,35,True,False,False
+PK-01279,1970-09-26,M,Providencia,55,False,True,True
+PK-01280,2015-03-04,M,Pedro Aguirre Cerda,10,False,False,False
+PK-01281,1943-08-08,F,Pedro Aguirre Cerda,82,False,False,True
+PK-01282,1970-06-20,F,Macul,54,False,False,False
+PK-01283,1953-09-05,M,La Reina,71,False,False,False
+PK-01284,1979-02-18,M,Providencia,45,False,False,False
+PK-01285,1971-04-09,M,Cerrillos,54,False,False,False
+PK-01286,2010-02-02,F,Providencia,14,False,False,False
+PK-01287,1976-10-13,M,Ñuñoa,48,False,False,False
+PK-01288,1983-07-22,M,Ñuñoa,42,False,False,False
+PK-01289,2019-07-16,M,Pedro Aguirre Cerda,5,False,False,False
+PK-01290,1997-12-07,F,Pedro Aguirre Cerda,28,False,False,False
+PK-01291,1962-01-19,M,Cerrillos,63,False,False,False
+PK-01292,2008-02-05,F,Providencia,16,False,False,False
+PK-01293,2008-10-26,F,Cerrillos,17,False,False,False
+PK-01294,1961-11-09,M,Ñuñoa,63,True,False,False
+PK-01295,2003-03-25,M,La Reina,22,False,False,False
+PK-01296,2008-01-19,F,Cerrillos,16,True,False,False
+PK-01297,1974-10-01,F,Macul,50,False,False,True
+PK-01298,1984-10-13,M,San Joaquín,40,False,False,False
+PK-01299,1983-02-23,M,San Joaquín,42,False,False,False
+PK-01300,1996-08-02,F,Cerrillos,29,True,False,False
+PK-01301,1967-05-16,M,Cerrillos,58,False,False,True
+PK-01302,1967-01-05,F,Ñuñoa,58,False,True,False
+PK-01303,1974-08-26,M,Macul,50,True,False,False
+PK-01304,2015-03-07,M,Pedro Aguirre Cerda,9,False,False,False
+PK-01305,1977-09-06,M,La Reina,48,False,False,False
+PK-01306,1986-12-25,F,Providencia,38,False,True,False
+PK-01307,1977-08-05,F,Macul,47,False,False,False
+PK-01308,1973-07-23,M,Providencia,51,False,False,False
+PK-01309,1989-09-05,F,Macul,36,True,False,False
+PK-01310,1965-04-09,M,Macul,59,False,False,False
+PK-01311,1985-03-20,M,Pedro Aguirre Cerda,40,False,False,True
+PK-01312,1992-11-09,M,Pedro Aguirre Cerda,32,False,False,False
+PK-01313,2014-01-27,M,Ñuñoa,10,False,False,False
+PK-01314,1940-10-20,F,Cerrillos,84,False,False,False
+PK-01315,1994-03-04,F,La Reina,30,False,False,False
+PK-01316,1937-11-03,M,Providencia,87,False,False,False
+PK-01317,1961-04-18,F,Cerrillos,64,False,False,False
+PK-01318,1967-10-21,F,La Reina,58,False,False,False
+PK-01319,1975-02-05,F,Providencia,49,False,True,True
+PK-01320,1998-03-06,M,San Joaquín,27,False,False,False
+PK-01321,1979-06-09,M,Pedro Aguirre Cerda,46,False,False,False
+PK-01322,1969-11-15,M,Providencia,56,False,False,False
+PK-01323,1973-02-10,F,San Joaquín,52,True,False,False
+PK-01324,1973-12-04,F,Macul,52,False,False,False
+PK-01325,1954-02-24,F,Ñuñoa,71,False,False,False
+PK-01326,2003-12-05,F,Pedro Aguirre Cerda,21,True,False,False
+PK-01327,2005-09-14,F,Ñuñoa,20,True,False,True
+PK-01328,1997-03-23,M,La Reina,28,False,False,True
+PK-01329,2017-03-21,M,Ñuñoa,7,False,False,False
+PK-01330,1980-10-02,M,Cerrillos,44,False,False,False
+PK-01331,1944-12-14,M,Pedro Aguirre Cerda,80,False,False,False
+PK-01332,2010-05-19,M,La Reina,15,False,False,False
+PK-01333,1985-07-25,F,San Joaquín,40 años,False,False,False
+PK-01334,2010-08-10,M,Providencia,15,False,False,False
+PK-01335,1988-12-13,M,Providencia,37,False,False,False
+PK-01336,1964-10-09,F,Pedro Aguirre Cerda,61,False,True,False
+PK-01337,1968-08-20,F,San Joaquín,57,False,False,False
+PK-01338,1990-09-26,F,Ñuñoa,34,False,False,False
+PK-01339,2010-06-13,M,San Joaquín,14,False,False,False
+PK-01340,2021-02-23,F,Cerrillos,3,False,False,True
+PK-01341,1992-06-04,F,San Joaquín,32,True,False,False
+PK-01342,1992-07-07,F,Macul,32,False,False,False
+PK-01343,1951-01-11,M,Ñuñoa,74,False,False,False
+PK-01344,1986-10-06,F,Ñuñoa,38,True,False,False
+PK-01345,2017-06-11,M,Ñuñoa,8,False,False,False
+PK-01346,1967-03-10,F,Cerrillos,57,False,False,True
+PK-01347,2014-07-20,F,San Joaquín,11,False,False,False
+PK-01348,1962-11-10,M,La Reina,62,False,False,False
+PK-01349,2006-07-10,M,Cerrillos,18,False,False,False
+PK-01350,2005-07-01,M,Macul,20,False,False,False
+PK-01351,1963-02-26,M,San Joaquín,62,False,True,False
+PK-01352,1941-05-16,M,La Reina,84,False,True,False
+PK-01353,1994-05-23,F,Pedro Aguirre Cerda,31,False,False,False
+PK-01354,1966-06-21,M,Pedro Aguirre Cerda,58,False,False,False
+PK-01355,1979-09-11,F,Ñuñoa,46,False,False,False
+PK-01356,1998-09-12,M,San Joaquín,27 años,False,False,False
+PK-01357,1945-08-03,M,La Reina,80,False,False,False
+PK-01358,1984-03-13,F,La Reina,40,False,False,False
+PK-01359,1943-04-17,M,Macul,82,False,False,True
+PK-01360,1976-05-28,F,Macul,48,False,False,False
+PK-01361,1942-09-15,F,Ñuñoa,83,False,False,False
+PK-01362,1935-02-26,M,San Joaquín,89,True,False,False
+PK-01363,2000-02-11,M,San Joaquín,24,False,False,False
+PK-01364,2000-02-19,F,La Reina,,False,False,True
+PK-01365,1982-02-24,F,Providencia,42,False,False,False
+PK-01366,1995-12-27,M,Macul,29,False,False,True
+PK-01367,1953-06-06,F,Providencia,72,False,False,False
+PK-01368,1991-06-01,F,Cerrillos,34,False,False,False
+PK-01369,1935-01-27,M,Pedro Aguirre Cerda,89,False,False,True
+PK-01370,2005-01-09,F,Ñuñoa,19,False,False,False
+PK-01371,1990-11-08,F,Cerrillos,34,False,False,False
+PK-01372,1951-03-19,M,Pedro Aguirre Cerda,74,False,False,False
+PK-01373,1935-01-28,M,Providencia,89,False,True,False
+PK-01374,1991-05-07,F,San Joaquín,34,True,False,False
+PK-01375,1997-12-03,F,Ñuñoa,28,True,False,False
+PK-01376,1999-01-16,F,San Joaquín,25,False,False,False
+PK-01377,1975-01-12,M,Macul,49,False,False,False
+PK-01378,1948-07-07,F,Ñuñoa,77,False,True,False
+PK-01379,1948-07-08,F,Cerrillos,77,False,False,False
+PK-01380,2015-06-02,F,La Reina,9,False,False,False
+PK-01381,1949-05-15,F,Pedro Aguirre Cerda,76,False,True,False
+PK-01382,2020-05-01,F,Ñuñoa,5,False,False,False
+PK-01383,1974-06-13,M,Ñuñoa,51,True,False,False
+PK-01384,1961-10-10,F,Ñuñoa,63,True,False,False
+PK-01385,1995-02-22,M,San Joaquín,29,False,False,False
+PK-01386,1975-01-07,F,San Joaquín,49,False,False,False
+PK-01387,2020-08-24,M,Cerrillos,4 años,False,False,False
+PK-01388,2014-11-28,F,Pedro Aguirre Cerda,11,False,False,False
+PK-01389,1993-09-27,F,Pedro Aguirre Cerda,32,False,False,False
+PK-01390,2017-09-07,F,Macul,7,True,False,False
+PK-01391,1983-10-14,M,Cerrillos,42,False,False,False
+PK-01392,1954-05-11,F,La Reina,71,False,False,True
+PK-01393,2005-10-04,M,Providencia, 20 ,True,False,False
+PK-01394,1983-01-10,M,San Joaquín,41,False,False,False
+PK-01395,2000-01-02,M,La Reina,25,False,False,False
+PK-01396,1959-01-14,M,La Reina,65,False,False,False
+PK-01397,1973-05-21,F,Ñuñoa,52,False,False,False
+PK-01398,1996-03-26,M,Providencia,28,False,False,False
+PK-01399,1985-03-03,F,Cerrillos,39,False,False,False
+PK-01400,1981-12-27,M,Ñuñoa,43,True,False,False
+PK-01401,2000-04-04,F,San Joaquín,25,False,False,False
+PK-01402,1998-12-19,M,Macul,26,False,False,False
+PK-01403,1963-12-25,F,Cerrillos,62,False,False,False
+PK-01404,2021-07-08,F,nuñoa,3,False,False,False
+PK-01405,1997-05-26,M,La Reina,27,False,False,False
+PK-01406,1947-06-28,M,Pedro Aguirre Cerda,77,False,False,True
+PK-01407,1999-09-13,F,Macul,25,False,False,False
+PK-01408,1994-09-07,M,Providencia,31,False,False,False
+PK-01409,2003-02-19,M,La Reina,21,False,True,False
+PK-01410,1966-07-21,M,Cerrillos,58,False,False,False
+PK-01411,1938-01-10,F,San Joaquín,87,False,False,False
+PK-01412,1966-08-06,M,Cerrillos,58,False,False,False
+PK-01413,1969-12-04,M,Pedro Aguirre Cerda,55,False,False,False
+PK-01414,1959-08-06,F,Cerrillos,66,False,False,False
+PK-01415,1979-02-07,F,Macul,46,False,False,False
+PK-01416,1981-10-25,F,Cerrillos,44,False,True,False
+PK-01417,1983-06-11,F,Pedro Aguirre Cerda,42,False,True,False
+PK-01418,1972-07-22,F,San Joaquín,53,False,False,False
+PK-01419,2001-07-10,F,Ñuñoa,24,False,False,False
+PK-01420,1968-05-12,M,La Reina,57,False,False,False
+PK-01421,2006-10-23,M,Ñuñoa,18,True,True,False
+PK-01422,1993-10-23,F,La Reina,31,False,False,False
+PK-01423,1952-02-03,F,Providencia,72,False,False,False
+PK-01424,2023-05-15,M,La Reina,1,False,False,False
+PK-01425,1960-01-24,M,San Joaquín,65,False,True,False
+PK-01426,1979-12-19,M,Macul,46,False,False,False
+PK-01427,1962-10-18,F,Pedro Aguirre Cerda,62,False,False,False
+PK-01428,1999-03-06,M,La Reina,25,False,False,False
+PK-01429,1962-02-14,F,Cerrillos,63,True,False,False
+PK-01430,2024-04-10,F,Providencia,1,False,False,False
+PK-01431,1977-03-10,F,San Joaquín,47,False,False,False
+PK-01432,2019-07-21,M,Pedro Aguirre Cerda,5,False,False,False
+PK-01433,1953-12-26,F,Providencia,71,False,False,False
+PK-01434,2014-07-14,F,San Joaquín,10,False,False,False
+PK-01435,1944-04-05,M,San Joaquín,81,False,True,False
+PK-01436,1954-06-15,M,nuñoa,71,False,False,True
+PK-01437,1998-03-15,M,La Reina,27,False,False,True
+PK-01438,2024-03-22,F,Pedro Aguirre Cerda,1,False,False,False
+PK-01439,2005-12-07,F,Ñuñoa,19,False,False,True
+PK-01440,1997-07-06,M,Cerrillos,27,True,False,False
+PK-01441,2002-08-26,M,San Joaquín,22,False,False,False
+PK-01442,1973-02-25,F,Providencia,52,False,True,False
+PK-01443,1953-03-03,F,San Joaquín,72,False,False,False
+PK-01444,1972-09-24,M,San Joaquín,,False,False,False
+PK-01445,1984-12-02,M,San Joaquín,41,False,False,False
+PK-01446,2002-06-25,M,Cerrillos,23,False,False,False
+PK-01447,1939-05-01,F,San Joaquín,86,False,False,False
+PK-01448,2003-03-22,M,Macul,22 años,False,False,False
+PK-01449,1996-10-12,M,Providencia,28,False,False,False
+PK-01450,2012-04-13,F,La Reina,13,False,False,False
+PK-01451,1993-06-07,F,Macul,31,False,True,True
+PK-01452,1972-11-13,M,Providencia,53,False,False,False
+PK-01453,1993-03-12,F,Ñuñoa,31,True,False,False
+PK-01454,1971-09-25,M,San Joaquín,53,True,False,False
+PK-01455,1971-11-21,M,Macul,54,False,False,False
+PK-01456,2000-11-15,F,Ñuñoa,24,False,False,False
+PK-01457,2024-08-16,F,Cerrillos,1,False,False,False
+PK-01458,1935-08-04,F,Ñuñoa,90,False,False,True
+PK-01459,1944-07-01,M,Pedro Aguirre Cerda,81,False,False,False
+PK-01460,2016-08-28,M,San Joaquín,8,False,True,False
+PK-01461,1981-06-11,F,Macul,44,False,False,True
+PK-01462,1984-03-18,F,Ñuñoa,,False,False,True
+PK-01463,1937-08-26,M,nuñoa,87 años,False,False,False
+PK-01464,1986-05-09,F,La Reina, 39 ,False,False,False
+PK-01465,2007-02-05,M,San Joaquín,18,False,False,False
+PK-01466,1987-11-07,F,Providencia,38,True,False,False
+PK-01467,1942-05-05,M,La Reina,83,False,True,False
+PK-01468,1955-02-27,F,Cerrillos,70,False,False,False
+PK-01469,1960-04-28,M,Cerrillos,64,False,False,False
+PK-01470,1980-03-10,M,Providencia,45,False,False,False
+PK-01471,1986-01-08,F,Providencia,38,False,False,True
+PK-01472,1974-07-11,F,Pedro Aguirre Cerda,51,False,False,False
+PK-01473,1996-07-02,M,Ñuñoa,29,True,False,False
+PK-01474,1994-10-20,F,San Joaquín,30,False,True,False
+PK-01475,1981-02-09,F,Macul,44,False,True,False
+PK-01476,1986-02-10,M,San Joaquín,39,True,False,False
+PK-01477,1977-03-11,F,Cerrillos,48,False,False,True
+PK-01478,1984-03-11,M,La Reina,41,False,False,False
+PK-01479,1996-06-11,M,Macul,28,False,False,False
+PK-01480,2014-03-22,F,Ñuñoa,11,False,True,False
+PK-01481,1998-04-03,M,Macul,26,True,False,False
+PK-01482,1995-09-07,M,Macul,30,False,False,False
+PK-01483,1993-05-22,F,Macul,31,False,False,False
+PK-01484,1998-03-09,M,Providencia,26,False,False,False
+PK-01485,1980-12-08,M,San Joaquín,44,False,False,False
+PK-01486,2003-08-03,M,Cerrillos,21,False,False,True
+PK-01487,2010-08-01,F,Cerrillos,14,False,False,False
+PK-01488,2002-10-20,F,Providencia,23,False,False,False
+PK-01489,1970-11-01,F,Pedro Aguirre Cerda,55,True,False,False
+PK-01490,2025-05-12,F,Macul,0,True,False,False
+PK-01491,1978-01-04,F,San Joaquín,46,False,False,False
+PK-01492,2012-05-15,M,Pedro Aguirre Cerda,12,False,True,False
+PK-01493,2003-01-06,F,Pedro Aguirre Cerda,22,False,False,False
+PK-01494,1983-04-03,M,Providencia,41,False,False,False
+PK-01495,1979-03-01,M,Providencia,45,False,False,False
+PK-01496,1982-04-05,F,Cerrillos,43,False,False,False
+PK-01497,1952-04-21,M,La Reina,72,False,False,False
+PK-01498,2003-03-07,M,Providencia,22,True,False,False
+PK-01499,1957-05-03,M,San Joaquín,67,False,True,False
+PK-01500,1975-12-19,M,Macul,49,False,False,False
+PK-01501,1957-03-01,M,San Joaquín,67,False,False,False
+PK-01502,2007-10-07,M,Ñuñoa,17,False,False,False
+PK-01503,1997-05-19,F,Providencia,27,False,False,False
+PK-01504,1969-04-06,M,Cerrillos,56,True,True,False
+PK-01505,1990-06-04,F,Providencia,35,False,False,False
+PK-01506,1969-07-08,M,Macul,55,False,False,False
+PK-01507,1998-09-02,M,Macul,26,True,False,False
+PK-01508,1977-07-15,F,Cerrillos,47,False,False,False
+PK-01509,1988-06-15,M,ÑUÑOA,36,True,False,True
+PK-01510,1970-09-21,F,Macul,54,False,False,True
+PK-01511,1938-08-10,F,nuñoa,87,False,False,False
+PK-01512,1981-11-11,F,ÑUÑOA,44,False,False,False
+PK-01513,1984-10-04,M,San Joaquín,40,False,False,False
+PK-01514,1994-03-05,F,La Reina,30,False,False,False
+PK-01515,1986-03-20,F,La Reina,39,False,True,False
+PK-01516,2005-12-12,F,Cerrillos,20,True,False,False
+PK-01517,1994-12-22,M,Cerrillos,31,False,False,False
+PK-01518,1938-06-28,F,San Joaquín,86,False,False,False
+PK-01519,1946-03-26,M,Ñuñoa,79,False,True,False
+PK-01520,1995-07-14,F,San Joaquín,29,False,False,False
+PK-01521,1971-10-19,F,San Joaquín,54,False,False,False
+PK-01522,1952-02-22,M,La Reina,72,False,False,False
+PK-01523,1968-03-03,M,Cerrillos,57,True,False,False
+PK-01524,1972-03-12,M,Pedro Aguirre Cerda,53,False,False,False
+PK-01525,1995-02-02,M,Macul,30,False,False,False
+PK-01526,2020-05-08,F,San Joaquín,4,False,False,False
+PK-01527,1993-08-28,M,Macul,32,False,False,False
+PK-01528,1946-08-18,M,Pedro Aguirre Cerda,79,False,True,False
+PK-01529,1953-07-27,M,Pedro Aguirre Cerda,71,True,False,False
+PK-01530,1979-01-02,M,Providencia,45,False,False,False
+PK-01531,1996-01-15,F,Macul,28,False,False,False
+PK-01532,1999-12-09,F,Pedro Aguirre Cerda,25,False,False,False
+PK-01533,1960-09-16,M,San Joaquín,65,False,False,False
+PK-01534,1976-05-17,F,San Joaquín,49,False,False,False
+PK-01535,1937-08-04,M,Pedro Aguirre Cerda,87,False,False,False
+PK-01536,1986-11-20,M,San Joaquín,38,True,False,False
+PK-01537,2003-10-25,F,San Joaquín,21,False,False,False
+PK-01538,2019-09-02,M,Providencia,5,False,False,False
+PK-01539,1961-07-09,F,Cerrillos,64,False,False,False
+PK-01540,2014-09-27,M,San Joaquín,10,False,False,False
+PK-01541,1995-12-15,F,Providencia,"29,",False,True,False
+PK-01542,1978-11-01,F,San Joaquín,46,False,False,False
+PK-01543,1962-06-20,F,ÑUÑOA,62,False,False,False
+PK-01544,1978-10-03,F,San Joaquín,46,True,False,False
+PK-01545,1962-01-10,M,Providencia,62,False,False,False
+PK-01546,2015-09-14,M,Cerrillos,9,False,False,False
+PK-01547,1973-10-13,F,Macul,51,False,False,False
+PK-01548,1999-04-27,F,Providencia,26,False,True,False
+PK-01549,2003-06-20,M,Providencia,21,False,False,False
+PK-01550,2010-08-21,F,Nunoa,15,False,False,False
+PK-01551,1942-11-04,F,Pedro Aguirre Cerda,83,False,False,False
+PK-01552,2020-09-01,M,Macul,5,True,False,False
+PK-01553,1941-08-28,M,Macul,84,False,False,False
+PK-01554,1972-08-14,M,ÑUÑOA,53,False,False,False
+PK-01555,2024-08-04,M,La Reina,1,True,True,False
+PK-01556,1995-02-04,M,Pedro Aguirre Cerda,29,True,False,False
+PK-01557,2009-06-13,F,Providencia,15,False,False,False
+PK-01558,1988-10-28,M,San Joaquín,36,False,True,True
+PK-01559,1964-05-08,M,Cerrillos,61,False,False,True
+PK-01560,1965-12-13,M,Pedro Aguirre Cerda,60,False,False,False
+PK-01561,1940-03-23,M,Cerrillos,84,True,False,False
+PK-01562,1955-12-16,M,Macul,70,False,True,False
+PK-01563,2006-08-28,F,ÑUÑOA,19,False,False,False
+PK-01564,2019-11-27,F,Cerrillos,5,True,False,False
+PK-01565,1975-09-21,M,Macul,49,False,False,False
+PK-01566,1989-07-05,F,Pedro Aguirre Cerda,36,False,False,False
+PK-01567,1983-08-19,M,Pedro Aguirre Cerda,42,False,False,False
+PK-01568,1995-12-10,M,Ñuñoa,30,True,False,False
+PK-01569,1954-10-26,F,Macul,71,False,False,False
+PK-01570,2012-06-02,M,San Joaquín,12,False,False,False
+PK-01571,2011-04-06,F,San Joaquín,14,False,False,False
+PK-01572,2012-11-15,F,Macul,12,False,False,False
+PK-01573,1981-05-25,M,Providencia,44,False,False,False
+PK-01574,2004-04-28,F,Cerrillos,21,False,False,False
+PK-01575,2011-09-12,M,Macul,13,False,False,False
+PK-01576,1943-02-22,F,La Reina,81,True,False,False
+PK-01577,1996-04-12,F,Cerrillos,29,False,True,False
+PK-01578,2006-12-02,F,Ñuñoa,18,False,False,False
+PK-01579,2009-12-23,M,San Joaquín,15,False,False,False
+PK-01580,2009-03-17,M,Pedro Aguirre Cerda,16,False,False,False
+PK-01581,1965-12-23,F,La Reina,60,False,False,False
+PK-01582,2023-11-26,M,La Reina,1,False,False,False
+PK-01583,1991-02-01,F,Pedro Aguirre Cerda,33,True,False,False
+PK-01584,1951-02-04,M,Macul,73,False,False,False
+PK-01585,1968-12-07,F,San Joaquín,57,False,False,False
+PK-01586,1996-10-06,M,Cerrillos,29,False,False,False
+PK-01587,2009-02-17,F,La Reina,15,False,True,False
+PK-01588,2015-06-16,F,Pedro Aguirre Cerda,9,True,False,False
+PK-01589,1976-01-21,M,Ñuñoa,49,False,False,False
+PK-01590,1934-01-05,F,Providencia,90,False,False,False
+PK-01591,2024-01-28,M,Cerrillos,1,False,False,False
+PK-01592,1938-03-24,F,Providencia,86,False,False,False
+PK-01593,2017-02-10,F,Pedro Aguirre Cerda,7,False,False,False
+PK-01594,1996-11-01,M,Pedro Aguirre Cerda,29,False,False,False
+PK-01595,1975-01-13,F,Ñuñoa,49,False,False,False
+PK-01596,1993-06-24,F,Providencia,31,False,False,False
+PK-01597,1989-07-03,F,San Joaquín,36,False,True,False
+PK-01598,1942-12-02,F,La Reina,82,False,False,False
+PK-01599,1969-01-04,M,Cerrillos,55,True,True,False
+PK-01600,2025-06-24,F,Ñuñoa,0,False,False,False
+PK-01601,1968-11-26,F,San Joaquín,56,False,False,False
+PK-01602,2024-02-12,F,San Joaquín,1,True,False,False
+PK-01603,1982-11-27,F,La Reina,43,False,False,False
+PK-01604,1940-05-27,F,San Joaquín,85,False,False,False
+PK-01605,1998-06-14,F,La Reina,26,True,False,False
+PK-01606,2019-05-21,F,La Reina,5,False,False,False
+PK-01607,2006-03-21,M,La Reina,18,False,False,False
+PK-01608,1979-04-13,M,La Reina,46,False,False,False
+PK-01609,2007-11-21,F,Ñuñoa,17,False,False,False
+PK-01610,1995-08-23,F,Providencia,30,True,False,False
+PK-01611,1974-11-17,M,Ñuñoa,50,False,False,False
+PK-01612,2004-12-07,F,Pedro Aguirre Cerda,21,False,False,False
+PK-01613,1994-01-08,F,La Reina,31,False,False,False
+PK-01614,1967-10-02,M,Ñuñoa,57,False,False,False
+PK-01615,1995-10-03,M,Macul,29,True,False,False
+PK-01616,1976-07-20,F,Macul,49,True,False,False
+PK-01617,1988-03-11,F,Pedro Aguirre Cerda,37,False,False,False
+PK-01618,1967-11-02,F,Ñuñoa,58,False,True,False
+PK-01619,1977-09-27,F,La Reina,48,False,False,False
+PK-01620,1987-02-25,F,Providencia,38,False,False,False
+PK-01621,1994-09-11,F,Macul,31,False,False,False
+PK-01622,1962-05-02,F,Ñuñoa,62,False,False,False
+PK-01623,1957-07-14,M,Providencia,68,False,False,False
+PK-01624,2011-10-12,F,San Joaquín,14,False,False,False
+PK-01625,1939-03-03,F,Pedro Aguirre Cerda,85,False,False,False
+PK-01626,1949-01-03,F,Pedro Aguirre Cerda,75,False,False,False
+PK-01627,2003-12-16,F,Providencia,21,True,False,False
+PK-01628,1961-04-16,F,Cerrillos,63,False,False,False
+PK-01629,2013-12-06,M,San Joaquín,11,False,False,False
+PK-01630,1955-03-14,M,Macul,70,False,False,False
+PK-01631,2000-08-08,M,Ñuñoa,25,False,False,False
+PK-01632,2003-07-11,M,Ñuñoa,22,False,False,False
+PK-01633,1991-07-05,F,Pedro Aguirre Cerda,33,False,True,False
+PK-01634,1967-08-22,M,Ñuñoa, 58 ,False,False,False
+PK-01635,1989-05-15,F,Macul,36,False,False,False
+PK-01636,1989-12-12,F,Macul,35,True,False,False
+PK-01637,2017-08-26,M,La Reina,8,False,False,False
+PK-01638,1942-08-07,M,Ñuñoa,83,False,False,False
+PK-01639,1962-05-08,F,Providencia,62,False,False,False
+PK-01640,1947-05-19,F,Ñuñoa,77,False,False,False
+PK-01641,1992-02-06,M,Macul,32,False,False,False
+PK-01642,1959-02-03,M,Cerrillos,66,True,False,False
+PK-01643,1947-11-17,M,Cerrillos,77,False,False,False
+PK-01644,1998-05-03,F,La Reina,26,False,False,False
+PK-01645,1974-08-15,F,Macul,50,False,False,False
+PK-01646,2000-01-21,F,Macul,24,False,False,False
+PK-01647,1987-08-03,M,Ñuñoa,37,False,False,False
+PK-01648,2005-10-18,M,Ñuñoa,20,True,False,False
+PK-01649,1966-07-21,M,Ñuñoa,59,True,False,True
+PK-01650,2021-12-24,F,San Joaquín,3,True,True,False
+PK-01651,1993-12-08,M,Macul,31,False,False,False
+PK-01652,2023-07-20,M,Cerrillos,1,False,False,False
+PK-01653,2011-07-05,F,Providencia,14,False,False,False
+PK-01654,1987-06-18,F,Macul,37,False,False,True
+PK-01655,1964-07-09,M,Providencia,61,True,False,False
+PK-01656,1976-08-11,F,Pedro Aguirre Cerda,48,True,False,True
+PK-01657,1982-01-21,F,Macul,42,False,False,False
+PK-01658,2007-09-16,F,Providencia,17,False,False,False
+PK-01659,1983-03-22,M,La Reina,42,True,False,False
+PK-01660,2018-02-18,M,Ñuñoa,7,False,False,False
+PK-01661,1976-12-11,M,Providencia,49,True,False,False
+PK-01662,2009-05-24,M,La Reina,16,False,False,False
+PK-01663,2011-02-11,F,Providencia,13,False,False,False
+PK-01664,1986-03-14,M,Macul,38,True,False,False
+PK-01665,2013-04-19,M,Cerrillos,11,True,False,False
+PK-01666,2006-08-10,F,La Reina,19,False,False,False
+PK-01667,1977-02-11,F,Providencia,48,False,False,False
+PK-01668,1979-02-03,M,Macul,45,False,False,False
+PK-01669,1996-07-14,M,Cerrillos,29,False,False,False
+PK-01670,1996-04-15,M,Providencia,28,False,False,True
+PK-01671,1981-03-24,M,Ñuñoa,43,False,False,False
+PK-01672,1982-03-05,F,La Reina,42,False,False,False
+PK-01673,1963-02-08,F,Macul,62,False,False,False
+PK-01674,2005-08-08,M,Ñuñoa,20,True,False,False
+PK-01675,1976-07-06,M,Providencia,49,False,False,False
+PK-01676,1955-02-15,F,Cerrillos,69,False,True,False
+PK-01677,2023-10-11,F,Ñuñoa,2,False,False,False
+PK-01678,2005-01-27,F,Providencia,20,False,False,False
+PK-01679,1974-10-04,F,La Reina,51,False,False,False
+PK-01680,2019-02-01,F,Providencia,5,False,False,False
+PK-01681,1973-02-18,F,San Joaquín,52,False,False,False
+PK-01682,1995-11-21,F,Providencia,29,False,False,False
+PK-01683,1998-12-16,F,Macul,27,False,True,False
+PK-01684,1952-06-26,M,Pedro Aguirre Cerda,72,False,False,False
+PK-01685,1978-05-03,F,Providencia,47,False,False,False
+PK-01686,1991-11-03,M,Macul,33,True,True,False
+PK-01687,1995-06-15,M,Ñuñoa,30,False,False,True
+PK-01688,1988-05-17,M,Cerrillos,37,False,False,False
+PK-01689,1961-02-27,F,Ñuñoa,64,False,False,False
+PK-01690,2010-12-26,F,La Reina,15,False,True,False
+PK-01691,1967-05-18,F,San Joaquín,57,False,False,False
+PK-01692,1935-10-07,M,Providencia,90,True,False,False
+PK-01693,2003-09-21,F,Cerrillos,21,True,False,False
+PK-01694,1990-03-06,M,Ñuñoa,35,False,False,False
+PK-01695,1996-05-25,M,Providencia,29,False,False,False
+PK-01696,1968-01-24,M,Macul,57,False,False,False
+PK-01697,1973-09-07,M,La Reina,51,False,False,False
+PK-01698,2018-07-12,M,San Joaquín,6,False,False,False
+PK-01699,1952-10-24,F,Pedro Aguirre Cerda,72,True,False,False
+PK-01700,2023-12-27,F,Cerrillos,2,True,False,False
+PK-01701,2010-01-03,M,Cerrillos,14,False,False,False
+PK-01702,1991-06-08,F,Nunoa,34,False,False,False
+PK-01703,1992-05-14,M,San Joaquín,32,False,False,False
+PK-01704,2006-09-19,F,Macul,18,False,False,False
+PK-01705,1948-10-23,F,San Joaquín,76,False,False,False
+PK-01706,1981-03-10,M,La Reina,,True,False,False
+PK-01707,2017-04-16,M,Providencia,7,False,False,False
+PK-01708,1962-03-02,F,Cerrillos,63,True,False,False
+PK-01709,2013-11-20,F,San Joaquín,,False,False,False
+PK-01710,1943-05-27,F,San Joaquín,81,False,False,False
+PK-01711,1978-04-10,F,Nunoa,46,False,False,False
+PK-01712,1969-05-23,F,Pedro Aguirre Cerda,55,False,False,False
+PK-01713,2003-02-14,F,Pedro Aguirre Cerda,21,False,False,False
+PK-01714,1981-04-10,M,Pedro Aguirre Cerda,44,True,False,False
+PK-01715,2015-07-16,M,Macul,9,False,True,False
+PK-01716,1944-01-11,F,La Reina,80,False,False,False
+PK-01717,1973-07-17,F,Cerrillos,52,False,False,False
+PK-01718,2015-09-17,F,Cerrillos,9,True,False,False
+PK-01719,1998-09-05,M,Macul,26,False,False,False
+PK-01720,1974-12-05,M,Macul,50,False,False,False
+PK-01721,1955-09-27,F,Cerrillos,70,False,False,False
+PK-01722,1987-06-27,F,Providencia,38,True,False,False
+PK-01723,2008-08-25,F,La Reina,17,False,False,False
+PK-01724,2006-09-24,M,San Joaquín,18,False,False,False
+PK-01725,1999-02-07,F,Providencia,25,False,False,False
+PK-01726,1998-09-06,F,La Reina,27,False,False,False
+PK-01727,1982-03-05,F,Cerrillos,43,True,False,False
+PK-01728,1968-12-25,M,Providencia,57,False,False,False
+PK-01729,1976-10-14,F,Pedro Aguirre Cerda,49,False,False,False
+PK-01730,1981-06-08,F,San Joaquín,44,False,False,False
+PK-01731,1938-11-24,F,Cerrillos,86,False,False,False
+PK-01732,2009-07-28,M,Cerrillos,16,False,False,False
+PK-01733,1976-08-04,M,Pedro Aguirre Cerda,48,True,False,False
+PK-01734,1973-12-14,M,Providencia,51,False,False,False
+PK-01735,1996-11-17,M,Macul,28,False,False,False
+PK-01736,1983-01-07,M,Ñuñoa,41,False,False,False
+PK-01737,1978-07-16,M,Providencia,,True,False,False
+PK-01738,1991-02-05,F,Providencia,33,False,False,False
+PK-01739,1976-02-01,M,Ñuñoa,48,True,True,False
+PK-01740,1954-12-04,M,Pedro Aguirre Cerda,71,False,False,False
+PK-01741,1978-05-01,F,Pedro Aguirre Cerda,46,False,False,False
+PK-01742,1976-10-03,M,Pedro Aguirre Cerda,49,True,False,False
+PK-01743,1967-10-13,F,La Reina,58,True,False,False
+PK-01744,1946-02-05,F,Ñuñoa,79,False,False,False
+PK-01745,1962-04-20,M,Cerrillos,62,True,False,False
+PK-01746,1947-07-08,F,Ñuñoa,78,False,False,False
+PK-01747,1960-04-02,M,Ñuñoa,64,False,False,False
+PK-01748,1982-07-10,F,Providencia,42,False,False,False
+PK-01749,1994-07-13,F,Cerrillos,31,False,False,False
+PK-01750,1990-06-07,F,Ñuñoa,34,True,False,True
+PK-01751,2008-10-08,M,Cerrillos,16,True,False,False
+PK-01752,2000-01-01,F,La Reina,24,True,False,False
+PK-01753,2009-10-28,M,San Joaquín,16,False,True,False
+PK-01754,1998-06-19,M,Ñuñoa,27,False,False,False
+PK-01755,2003-08-23,M,Cerrillos,22,False,True,False
+PK-01756,2019-02-13,M,Pedro Aguirre Cerda,5,True,False,False
+PK-01757,1964-12-05,M,Pedro Aguirre Cerda,61,True,False,False
+PK-01758,2019-01-13,F,Pedro Aguirre Cerda,5,False,False,False
+PK-01759,2008-12-24,F,La Reina,17,False,True,False
+PK-01760,2006-05-28,F,Providencia,18,False,False,False
+PK-01761,1940-06-16,F,Pedro Aguirre Cerda,84,False,False,False
+PK-01762,2000-12-20,F,San Joaquín,25,False,False,False
+PK-01763,2008-06-10,M,San Joaquín,16,False,False,False
+PK-01764,1970-12-18,M,Providencia,55,False,False,False
+PK-01765,1948-01-08,F,La Reina,76,True,False,False
+PK-01766,2015-12-13,F,Providencia,10,False,False,False
+PK-01767,1989-02-24,F,San Joaquín,36,False,False,False
+PK-01768,2020-01-17,M,San Joaquín,5,True,False,False
+PK-01769,2012-12-25,F,Macul,12,False,False,False
+PK-01770,1987-09-06,F,Ñuñoa,38,False,False,False
+PK-01771,1996-09-04,M,La Reina,29,False,False,False
+PK-01772,1962-10-11,F,Ñuñoa,63,False,False,False
+PK-01773,1961-04-19,M,Ñuñoa,64,False,False,False
+PK-01774,1998-07-24,F,La Reina,26,False,False,False
+PK-01775,2006-09-13,M,San Joaquín,18,True,False,False
+PK-01776,2021-03-15,F,Pedro Aguirre Cerda,,False,False,False
+PK-01777,1990-07-03,M,San Joaquín, 35 ,True,False,True
+PK-01778,2019-12-03,M,Pedro Aguirre Cerda,6,False,True,False
+PK-01779,1988-07-10,M,San Joaquín, 36 ,False,False,False
+PK-01780,1969-01-10,M,La Reina,56,False,False,False
+PK-01781,1943-01-25,F,Cerrillos,81,False,False,False
+PK-01782,1997-09-01,M,Ñuñoa,28,True,True,False
+PK-01783,1974-10-15,F,Providencia,50,False,True,False
+PK-01784,1964-02-04,M,Cerrillos,61,False,False,False
+PK-01785,2017-09-21,F,Cerrillos,7,True,False,False
+PK-01786,1981-06-24,F,Pedro Aguirre Cerda,44,False,False,False
+PK-01787,1986-07-23,F,Macul,38,False,False,False
+PK-01788,1945-09-12,M,San Joaquín,80,False,False,False
+PK-01789,1968-09-12,M,Providencia,56,False,False,False
+PK-01790,1989-08-22,F,La Reina,36,False,False,False
+PK-01791,1998-10-18,F,Providencia,27,False,True,False
+PK-01792,1996-03-18,F,Providencia,28,False,False,False
+PK-01793,1956-09-26,F,Cerrillos,68,False,False,False
+PK-01794,1972-01-07,M,Providencia,52,False,False,False
+PK-01795,1979-09-18,F,La Reina,45,False,False,False
+PK-01796,2014-08-26,M,Macul,11,False,False,False
+PK-01797,2008-03-21,M,Providencia,16,True,False,False
+PK-01798,1999-10-21,F,San Joaquín,25,False,False,False
+PK-01799,1963-02-01,F,Ñuñoa,62,True,False,False
+PK-01800,1985-11-01,F,Pedro Aguirre Cerda,40,True,False,False
+PK-01801,1975-11-09,M,Providencia,49,False,False,False
+PK-01802,1969-06-27,F,Pedro Aguirre Cerda,56,False,False,True
+PK-01803,1997-08-06,F,Ñuñoa,28,True,False,False
+PK-01804,2009-09-13,F,Pedro Aguirre Cerda,16,False,False,False
+PK-01805,2009-07-09,F,San Joaquín,16,False,False,False
+PK-01806,1999-08-27,F,Macul,26 años,False,False,False
+PK-01807,2000-03-10,M,Ñuñoa,,False,False,False
+PK-01808,1995-01-27,F,Providencia,30,False,False,False
+PK-01809,2005-04-10,F,San Joaquín,20,False,False,False
+PK-01810,2011-12-19,F,La Reina,13,False,False,True
+PK-01811,1959-05-28,F,San Joaquín,66,True,False,False
+PK-01812,1961-12-10,F,Ñuñoa,64,False,False,False
+PK-01813,2004-05-10,F,Cerrillos,21,False,True,False
+PK-01814,1984-01-10,F,San Joaquín,41,False,False,False
+PK-01815,1982-05-15,F,Ñuñoa,42,False,False,False
+PK-01816,1954-03-09,M,Cerrillos,70,False,False,False
+PK-01817,1977-03-18,M,Macul,48,False,False,False
+PK-01818,1959-05-21,F,Macul,65,False,False,False
+PK-01819,1980-12-05,M,Macul,44,False,False,False
+PK-01820,1966-09-06,M,San Joaquín,59,False,False,False
+PK-01821,1977-10-28,F,Pedro Aguirre Cerda,48,False,False,False
+PK-01822,1984-04-05,M,Providencia,41,False,False,False
+PK-01823,1984-03-13,M,Cerrillos,41,False,False,False
+PK-01824,2003-03-16,M,San Joaquín,21,False,False,False
+PK-01825,1990-05-05,F,San Joaquín,35,True,False,False
+PK-01826,1956-06-09,F,Cerrillos,69,True,False,True
+PK-01827,2025-05-12,F,Cerrillos,0,True,False,False
+PK-01828,1938-01-19,M,Pedro Aguirre Cerda,87,False,False,False
+PK-01829,1999-08-11,M,Macul,26,False,False,False
+PK-01830,1993-07-07,F,La Reina,31,False,False,False
+PK-01831,1992-07-09,M,Ñuñoa,32,False,False,False
+PK-01832,1960-03-13,F,La Reina,65,True,False,False
+PK-01833,1989-09-18,F,Macul,36,False,False,False
+PK-01834,1980-10-21,F,Macul,44,False,False,False
+PK-01835,1987-01-08,F,Providencia,38,False,False,False
+PK-01836,1976-02-27,F,San Joaquín,49,False,False,False
+PK-01837,1975-12-12,F,Cerrillos, 49 ,True,False,False
+PK-01838,1966-10-11,M,Pedro Aguirre Cerda,58,False,False,False
+PK-01839,1979-11-16,M,Ñuñoa,46,True,False,False
+PK-01840,1972-04-08,M,Pedro Aguirre Cerda,53,False,True,False
+PK-01841,1985-12-23,M,Nunoa,40,False,False,False
+PK-01842,2014-04-11,M,Cerrillos,10,True,False,False
+PK-01843,1999-12-18,M,Providencia,26,False,False,False
+PK-01844,1944-12-09,F,Providencia,81,False,False,False
+PK-01845,1969-06-06,M,Ñuñoa,55,False,False,True
+PK-01846,1966-03-12,F,Ñuñoa,59,True,False,False
+PK-01847,1978-06-24,M,San Joaquín,46,True,False,False
+PK-01848,1994-02-11,M,Cerrillos,30,False,False,False
+PK-01849,1940-03-20,M,Cerrillos,85,False,False,False
+PK-01850,1940-12-16,F,Cerrillos,85,False,False,False
+PK-01851,1990-03-03,F,San Joaquín,35,False,False,False
+PK-01852,1979-08-21,F,La Reina,46,False,False,False
+PK-01853,2021-12-21,M,Macul,4,False,False,False
+PK-01854,1943-07-05,M,Ñuñoa,82,False,False,False
+PK-01855,2005-01-03,M,La Reina,20,False,False,False
+PK-01856,1968-05-22,M,La Reina,57,False,False,False
+PK-01857,1966-05-23,M,San Joaquín,58,True,False,False
+PK-01858,1971-02-11,M,La Reina,53,False,False,False
+PK-01859,1979-08-27,M,La Reina,46,True,False,False
+PK-01860,1938-04-12,M,Pedro Aguirre Cerda,86,False,False,False
+PK-01861,2005-08-04,M,La Reina,,False,False,False
+PK-01862,1978-04-06,M,Cerrillos,47,True,True,False
+PK-01863,2009-02-18,F,Providencia,16,False,False,False
+PK-01864,1995-06-24,F,Cerrillos,30,True,False,False
+PK-01865,2014-02-01,F,San Joaquín,10,True,False,True
+PK-01866,1981-05-24,M,San Joaquín,44,False,False,False
+PK-01867,1972-04-22,F,Providencia,52,False,False,False
+PK-01868,1968-01-28,F,La Reina,56,False,False,False
+PK-01869,1964-01-21,F,Cerrillos,60,False,False,False
+PK-01870,2009-03-12,M,Providencia,15,False,False,False
+PK-01871,1961-09-19,F,San Joaquín,64,False,True,False
+PK-01872,1943-10-12,M,Providencia,81,False,False,False
+PK-01873,1982-10-18,M,Pedro Aguirre Cerda,42,False,False,False
+PK-01874,1976-03-07,M,San Joaquín,49,False,False,False
+PK-01875,1989-10-13,F,Pedro Aguirre Cerda,36,True,False,True
+PK-01876,1997-05-01,M,Ñuñoa,28,False,False,False
+PK-01877,2013-01-18,F,La Reina,11,False,False,False
+PK-01878,1966-02-27,M,Macul,59,False,False,False
+PK-01879,2008-03-08,F,Providencia,17,False,False,False
+PK-01880,1985-01-10,M,Ñuñoa,40 años,False,False,False
+PK-01881,1962-06-15,F,Macul,62,False,False,False
+PK-01882,1995-12-06,M,Ñuñoa,30,False,False,False
+PK-01883,2019-08-09,M,Cerrillos,6,False,True,False
+PK-01884,1963-05-05,M,Ñuñoa,62,False,False,False
+PK-01885,1968-06-12,F,San Joaquín,57,False,False,False
+PK-01886,2022-02-16,M,Macul,3,False,True,False
+PK-01887,1981-03-05,F,Pedro Aguirre Cerda,44,False,False,False
+PK-01888,1981-09-21,F,Cerrillos,44,False,False,False
+PK-01889,2006-03-20,F,San Joaquín,18,False,False,False
+PK-01890,2015-05-17,F,San Joaquín,9,False,True,True
+PK-01891,1964-07-07,F,Cerrillos,60,False,False,True
+PK-01892,2016-10-06,M,Cerrillos,9,True,False,False
+PK-01893,1953-10-04,F,La Reina,71,False,False,False
+PK-01894,1939-11-20,M,San Joaquín,85,True,True,False
+PK-01895,1983-03-21,M,San Joaquín,42,False,False,False
+PK-01896,1962-12-25,F,La Reina,62,False,False,False
+PK-01897,1964-02-11,F,Providencia,61,False,True,False
+PK-01898,1970-02-27,M,Pedro Aguirre Cerda,55,False,False,False
+PK-01899,1988-12-07,M,Macul,37,False,False,False
+PK-01900,2019-11-15,M,Macul,6,False,False,False
+PK-01901,2021-11-18,F,Ñuñoa,3,False,True,False
+PK-01902,2011-08-21,F,Cerrillos,14,True,False,False
+PK-01903,1979-10-19,F,San Joaquín,45,False,False,False
+PK-01904,2016-03-20,M,Pedro Aguirre Cerda,8,False,True,False
+PK-01905,1984-10-14,M,Pedro Aguirre Cerda,40,False,False,False
+PK-01906,2021-10-05,M,Cerrillos,4,False,False,False
+PK-01907,2015-04-12,F,Providencia,9,False,False,False
+PK-01908,1964-06-05,M,La Reina,60,False,False,False
+PK-01909,1980-09-17,F,Macul,45,False,False,False
+PK-01910,1990-10-24,M,La Reina,34,True,False,False
+PK-01911,2018-02-18,F,San Joaquín,,False,False,False
+PK-01912,1951-04-07,M,Cerrillos,73,True,False,False
+PK-01913,2000-11-27,M,Cerrillos,24,False,True,True
+PK-01914,1969-11-25,F,La Reina,55,False,False,False
+PK-01915,1991-12-06,M,Ñuñoa,34,False,False,False
+PK-01916,1991-06-16,F,La Reina,34,False,False,False
+PK-01917,1950-09-28,F,Cerrillos,75,False,False,False
+PK-01918,1973-01-13,F,Pedro Aguirre Cerda,51,False,True,False
+PK-01919,1992-03-06,F,Providencia,32,False,True,False
+PK-01920,2017-09-10,M,Pedro Aguirre Cerda,7,False,False,False
+PK-01921,2012-07-04,F,Pedro Aguirre Cerda,13,False,False,False
+PK-01922,2012-06-08,M,San Joaquín,12,False,False,False
+PK-01923,1982-09-25,F,Cerrillos,42,False,False,False
+PK-01924,1948-04-10,F,La Reina,76,True,False,False
+PK-01925,2020-06-24,F,Pedro Aguirre Cerda,4,True,False,False
+PK-01926,1966-03-25,M,Providencia,58,False,False,False
+PK-01927,2019-01-01,F,Pedro Aguirre Cerda,5,False,False,False
+PK-01928,1997-09-25,M,Ñuñoa,,False,False,False
+PK-01929,2006-01-25,M,Pedro Aguirre Cerda,18,False,False,True
+PK-01930,1965-09-02,F,Pedro Aguirre Cerda,59 años,False,False,False
+PK-01931,1986-06-27,F,Macul,39,False,False,False
+PK-01932,2007-10-08,F,Providencia,17,False,False,False
+PK-01933,1982-01-08,F,Nunoa,42,False,True,False
+PK-01934,1974-12-14,F,Macul,51,False,False,False
+PK-01935,1993-07-05,M,Pedro Aguirre Cerda,31,False,False,False
+PK-01936,1990-03-01,F,La Reina,35,False,False,False
+PK-01937,1961-12-17,F,Macul,64 años,False,False,False
+PK-01938,2022-02-24,F,San Joaquín,,False,False,False
+PK-01939,2009-12-07,M,San Joaquín,16,True,True,False
+PK-01940,2006-11-26,M,Ñuñoa,19,False,False,False
+PK-01941,1977-04-15,F,Macul,47,False,False,False
+PK-01942,1985-11-16,F,Cerrillos,40,False,False,False
+PK-01943,1983-02-11,F,Providencia,42,False,False,False
+PK-01944,1990-12-04,M,San Joaquín,35,False,False,False
+PK-01945,1967-09-27,M,Pedro Aguirre Cerda,58,True,False,False
+PK-01946,1972-07-19,F,Providencia,52,False,False,False
+PK-01947,2009-10-15,M,Cerrillos,15,False,False,True
+PK-01948,1959-01-06,F,Pedro Aguirre Cerda,65,False,False,False
+PK-01949,2001-09-26,F,Cerrillos,24,False,True,False
+PK-01950,1997-11-20,M,Providencia,27,False,False,False
+PK-01951,1990-04-09,F,La Reina,35,False,False,False
+PK-01952,1990-02-23,F,Macul,35,False,False,False
+PK-01953,1937-04-15,F,Macul,88,False,True,False
+PK-01954,2021-06-01,F,Macul,4,False,True,False
+PK-01955,2023-09-15,M,Macul,1,False,False,False
+PK-01956,1975-03-16,F,Pedro Aguirre Cerda,49,False,False,False
+PK-01957,2007-08-13,F,Ñuñoa,18,False,False,False
+PK-01958,1937-09-24,M,La Reina,88,True,False,False
+PK-01959,2012-12-24,M,Providencia,12,False,False,False
+PK-01960,1936-07-24,M,Pedro Aguirre Cerda,89,False,False,False
+PK-01961,2009-08-03,M,San Joaquín,16,False,False,False
+PK-01962,1947-08-18,M,Providencia,77,True,False,True
+PK-01963,1997-11-11,F,San Joaquín,28,False,False,False
+PK-01964,1969-03-09,M,Providencia,56,False,False,False
+PK-01965,1997-10-12,M,Cerrillos,27,True,True,False
+PK-01966,2018-06-23,F,Macul,6,False,False,False
+PK-01967,1984-11-25,M,Providencia,41,False,False,False
+PK-01968,1989-12-02,F,Macul,35,False,False,False
+PK-01969,1970-02-26,M,Pedro Aguirre Cerda,55,False,False,False
+PK-01970,1989-09-24,M,Cerrillos,35,False,False,False
+PK-01971,1971-08-02,F,Macul,53,False,False,False
+PK-01972,1969-10-01,F,Macul,55,False,False,False
+PK-01973,1990-10-02,M,Ñuñoa,35,False,False,False
+PK-01974,1985-11-07,F,Pedro Aguirre Cerda,39,False,False,False
+PK-01975,1992-01-04,F,San Joaquín,32,False,False,False
+PK-01976,2018-03-09,F,Cerrillos,7,False,False,False
+PK-01977,1947-04-17,F,Macul,77,True,False,False
+PK-01978,2022-09-08,F,Pedro Aguirre Cerda,3,False,True,False
+PK-01979,1982-10-17,M,La Reina,42,False,False,False
+PK-01980,1964-08-10,F,La Reina,60,False,False,False
+PK-01981,1989-05-10,M,Macul,35,False,False,False
+PK-01982,1994-01-15,F,Providencia,31,False,True,True
+PK-01983,1967-05-02,M,Ñuñoa,57,False,False,False
+PK-01984,1945-01-08,F,Macul,79,False,False,False
+PK-01985,1981-10-14,F,Cerrillos,44,False,False,False
+PK-01986,2012-09-22,F,Ñuñoa,13,True,False,False
+PK-01987,1964-06-25,F,Ñuñoa,61,False,False,False
+PK-01988,1952-05-10,M,Macul,72,False,False,False
+PK-01989,1990-04-06,M,La Reina,34,False,True,False
+PK-01990,1989-03-02,M,San Joaquín,35,False,False,False
+PK-01991,1964-02-23,F,La Reina,60,False,False,False
+PK-01992,1963-08-14,M,La Reina,61,False,False,False
+PK-01993,1996-10-10,F,Cerrillos,29,False,False,False
+PK-01994,1946-10-10,F,Macul,78,False,True,False
+PK-01995,1955-04-28,M,San Joaquín,69,False,False,False
+PK-01996,1960-11-07,F,Providencia,64,False,True,False
+PK-01997,1984-01-10,F,Providencia,40,False,True,False
+PK-01998,2025-02-15,M,Cerrillos,0,False,False,False
+PK-01999,1986-05-14,F,San Joaquín,38,False,False,False
+PK-02000,2011-10-20,F,Pedro Aguirre Cerda,13,False,False,False
+PK-02001,2002-08-24,F,Ñuñoa,22,False,False,False
+PK-02002,2018-01-19,M,Ñuñoa,6,False,False,False
+PK-02003,1963-11-08,F,Macul,62,False,True,False
+PK-02004,1935-12-27,M,Providencia,90,False,False,False
+PK-02005,2004-05-12,M,Macul,20,False,False,False
+PK-02006,1966-08-12,M,La Reina,59,False,False,False
+PK-02007,2006-07-07,F,Providencia,19,False,False,False
+PK-02008,2003-08-14,F,Macul,21,False,False,True
+PK-02009,2009-03-11,M,Macul,15,False,False,True
+PK-02010,2013-10-25,F,Macul,11,False,False,False
+PK-02011,1990-05-04,M,Macul,34,False,False,False
+PK-02012,1947-05-13,M,La Reina,77,False,False,False
+PK-02013,2012-11-08,M,Macul,13,False,False,False
+PK-02014,2009-01-19,F,Pedro Aguirre Cerda,16,True,False,False
+PK-02015,1955-05-19,F,Pedro Aguirre Cerda,69,False,False,False
+PK-02016,1997-09-09,M,San Joaquín,27,False,False,False
+PK-02017,1950-07-02,F,Cerrillos,74,True,False,False
+PK-02018,2004-04-14,F,Ñuñoa,20,False,False,False
+PK-02019,2007-01-18,F,Pedro Aguirre Cerda,18,False,False,False
+PK-02020,1987-11-26,M,La Reina,37,False,False,False
+PK-02021,2001-01-11,M,Macul,23,False,False,False
+PK-02022,1973-11-09,M,Pedro Aguirre Cerda,51,False,False,False
+PK-02023,1940-07-03,M,San Joaquín,84,False,True,False
+PK-02024,1983-09-17,F,Providencia,41,False,False,False
+PK-02025,1979-06-20,M,Macul,45,False,False,False
+PK-02026,1966-02-11,F,La Reina,59,False,False,False
+PK-02027,1968-07-19,M,La Reina,57,False,False,True
+PK-02028,1978-12-06,F,San Joaquín,46,True,False,False
+PK-02029,2020-03-04,M,Pedro Aguirre Cerda,5,False,False,False
+PK-02030,2002-12-12,M,San Joaquín,23,False,False,False
+PK-02031,1981-09-22,M,Ñuñoa,43,True,False,False
+PK-02032,2005-01-10,M,Cerrillos,19,True,False,False
+PK-02033,2014-12-12,F,Providencia,10,False,False,False
+PK-02034,1951-01-19,M,Providencia,74,False,False,False
+PK-02035,2002-12-01,M,Providencia,23,False,False,False
+PK-02036,1977-12-01,F,Providencia,47,False,False,True
+PK-02037,1968-04-25,F,Cerrillos,57,True,False,False
+PK-02038,1999-04-02,F,Pedro Aguirre Cerda,26,False,False,False
+PK-02039,1987-12-19,M,Nunoa,37,False,False,False
+PK-02040,2010-04-21,M,Providencia,14,False,False,False
+PK-02041,2011-10-16,F,Providencia,14,False,False,False
+PK-02042,2024-11-18,M,Cerrillos,1,False,False,False
+PK-02043,1987-12-01,M,Macul,37,False,False,False
+PK-02044,2006-12-20,F,Cerrillos,19,False,False,False
+PK-02045,1987-06-12,F,Pedro Aguirre Cerda,38,False,False,False
+PK-02046,1992-11-19,F,La Reina,32,False,False,False
+PK-02047,1944-04-19,M,La Reina,81,False,False,False
+PK-02048,1958-06-06,F,Cerrillos,67,False,False,False
+PK-02049,1942-05-04,M,La Reina,82,False,False,False
+PK-02050,1962-04-25,M,Pedro Aguirre Cerda,62,False,False,False
+PK-02051,1996-09-09,M,La Reina,28,False,True,False
+PK-02052,1970-07-01,M,Macul,54,True,False,False
+PK-02053,2019-04-25,F,Pedro Aguirre Cerda,5,False,False,False
+PK-02054,1976-04-26,M,Macul,49,False,False,False
+PK-02055,1988-01-22,F,La Reina,37,False,False,False
+PK-02056,1972-07-06,F,Pedro Aguirre Cerda,52,False,False,False
+PK-02057,1993-09-04,F,Macul,31,False,False,False
+PK-02058,1995-10-03,F,Ñuñoa,29,False,False,False
+PK-02059,1991-01-12,F,Cerrillos,33,False,False,True
+PK-02060,1954-05-17,F,La Reina,70,False,False,False
+PK-02061,2004-02-06,M,Cerrillos,20,True,False,False
+PK-02062,2004-03-03,M,La Reina,20,False,False,False
+PK-02063,1998-09-20,F,Macul,26,False,False,False
+PK-02064,1975-08-27,F,Macul,50,True,False,False
+PK-02065,2025-10-20,M,La Reina,0,False,False,False
+PK-02066,1998-02-08,M,Providencia,27,False,False,False
+PK-02067,2009-03-06,M,Cerrillos,15,False,False,False
+PK-02068,1991-09-06,F,La Reina,34,False,False,False
+PK-02069,1983-09-01,F,Ñuñoa,41,False,False,False
+PK-02070,2001-08-09,F,Pedro Aguirre Cerda,24,False,False,False
+PK-02071,1955-08-04,M,Pedro Aguirre Cerda,70,False,False,False
+PK-02072,2017-09-03,F,Macul,7,False,False,False
+PK-02073,2003-02-11,M,San Joaquín,21,False,False,False
+PK-02074,2000-12-14,F,San Joaquín,24,False,False,False
+PK-02075,1984-10-19,F,Ñuñoa,41,False,False,False
+PK-02076,2002-01-10,M,Ñuñoa,22,False,False,False
+PK-02077,1940-07-24,F,San Joaquín,84,False,False,False
+PK-02078,1946-07-27,F,La Reina,79,True,False,False
+PK-02079,1970-10-11,F,Cerrillos,54,False,False,False
+PK-02080,1976-12-21,F,Macul,49,False,False,False
+PK-02081,1956-04-06,F,La Reina,68,False,False,False
+PK-02082,2017-10-23,M,San Joaquín,8,False,True,False
+PK-02083,1954-01-06,F,Ñuñoa,70,False,False,False
+PK-02084,2021-08-05,F,Cerrillos,4,False,False,False
+PK-02085,1988-06-26,F,La Reina,36,False,False,False
+PK-02086,1978-06-19,F,Providencia,46,False,True,False
+PK-02087,1968-01-22,M,Providencia,56,False,False,False
+PK-02088,1965-06-27,M,Macul,59,False,True,False
+PK-02089,1944-12-02,F,Pedro Aguirre Cerda,80,False,False,False
+PK-02090,1944-05-21,M,La Reina,80,False,False,True
+PK-02091,1940-04-03,M,La Reina,84,False,True,False
+PK-02092,1999-01-15,M,Cerrillos,25,False,False,False
+PK-02093,1995-01-11,M,Cerrillos,30,False,True,False
+PK-02094,1990-05-04,F,San Joaquín,34,False,False,False
+PK-02095,1978-06-12,M,Pedro Aguirre Cerda,46,False,False,False
+PK-02096,1977-09-17,F,Ñuñoa,48,False,False,False
+PK-02097,1987-09-17,M,Providencia,38,True,False,False
+PK-02098,1989-01-04,F,Pedro Aguirre Cerda,35,False,False,False
+PK-02099,1986-09-09,F,Pedro Aguirre Cerda,39,False,False,False
+PK-02100,1983-08-15,F,La Reina,41,False,False,False
+PK-02101,2002-08-17,F,Pedro Aguirre Cerda,23,False,False,True
+PK-02102,1946-12-15,M,Ñuñoa,79,False,False,False
+PK-02103,1981-02-25,M,Pedro Aguirre Cerda,43,False,False,False
+PK-02104,1948-11-07,F,Macul,77 años,False,False,False
+PK-02105,2021-12-03,F,Cerrillos,3,False,False,False
+PK-02106,1964-10-01,M,San Joaquín,61,True,False,False
+PK-02107,1998-06-02,F,Macul,27,False,False,False
+PK-02108,1978-11-15,F,Cerrillos,47,False,False,False
+PK-02109,1987-02-02,M,La Reina,38,False,False,False
+PK-02110,1945-05-07,M,Providencia,80,False,False,False
+PK-02111,1972-12-05,M,San Joaquín,53,False,False,False
+PK-02112,1990-04-01,M,San Joaquín,35,True,False,False
+PK-02113,2009-09-21,M,Providencia,16,False,False,False
+PK-02114,2020-03-26,F,Providencia,4,False,False,False
+PK-02115,1961-02-11,M,Pedro Aguirre Cerda,64,False,False,False
+PK-02116,1948-03-16,F,Pedro Aguirre Cerda,77,False,True,False
+PK-02117,1940-07-01,M,Cerrillos,84,False,False,False
+PK-02118,1981-03-10,M,San Joaquín,43,False,False,False
+PK-02119,1985-05-01,M,Macul,39,True,True,True
+PK-02120,1994-02-11,M,San Joaquín,31,False,False,False
+PK-02121,1968-10-27,F,San Joaquín,57,False,False,False
+PK-02122,1994-11-05,M,Macul,31,False,False,True
+PK-02123,1978-09-02,F,Providencia,47,False,False,False
+PK-02124,1992-04-10,F,San Joaquín,32,False,False,False
+PK-02125,2020-03-01,M,Pedro Aguirre Cerda,4,False,False,True
+PK-02126,2019-06-20,M,Cerrillos,6,False,False,False
+PK-02127,2007-11-25,M,San Joaquín,18,True,False,False
+PK-02128,2008-01-02,M,Cerrillos,17,False,False,False
+PK-02129,1969-04-23,F,Macul,55,False,True,False
+PK-02130,1968-08-07,F,Providencia,56,False,False,False
+PK-02131,1973-06-20,M,La Reina,52,False,False,False
+PK-02132,1965-08-14,M,Macul,59 años,False,False,False
+PK-02133,1987-03-28,F,La Reina,37,False,False,False
+PK-02134,1935-04-27,F,San Joaquín,89,False,False,False
+PK-02135,1979-03-04,F,La Reina,45,False,False,False
+PK-02136,1958-01-03,M,Macul,67,True,False,False
+PK-02137,1978-01-17,M,Pedro Aguirre Cerda,47,False,False,False
+PK-02138,1967-05-28,M,Pedro Aguirre Cerda,57,False,False,False
+PK-02139,1966-04-14,F,Macul,59,False,False,False
+PK-02140,1984-10-16,M,Ñuñoa,41,False,False,False
+PK-02141,2007-01-18,M,Providencia,18,False,False,False
+PK-02142,1965-01-12,M,Ñuñoa,59,False,False,False
+PK-02143,2008-06-16,F,Providencia,16,False,False,False
+PK-02144,1964-05-10,M,Cerrillos,61,False,False,True
+PK-02145,1993-05-08,M,Macul,31,False,False,False
+PK-02146,1995-12-21,M,Macul,29,False,False,True
+PK-02147,1990-12-21,M,Pedro Aguirre Cerda,34,True,False,False
+PK-02148,1966-12-28,F,Macul,59,False,False,False
+PK-02149,1971-07-14,M,San Joaquín,53,True,False,True
+PK-02150,1998-03-19,M,nuñoa,26,False,False,False
+PK-02151,1996-10-13,F,Pedro Aguirre Cerda,28,False,False,True
+PK-02152,1974-10-18,F,Ñuñoa,51,False,False,False
+PK-02153,2024-03-06,M,San Joaquín,0,False,False,False
+PK-02154,1967-06-03,M,La Reina,57,False,False,False
+PK-02155,1993-05-04,F,Pedro Aguirre Cerda,31,False,False,False
+PK-02156,2000-05-01,M,Ñuñoa,,False,False,False
+PK-02157,2000-09-06,F,Macul,24,True,False,False
+PK-02158,1984-10-01,M,San Joaquín,41,False,False,False
+PK-02159,1996-09-25,M,Cerrillos,29,False,False,False
+PK-02160,1988-09-02,M,Ñuñoa,36,False,False,False
+PK-02161,1979-04-05,F,Macul,46,False,False,False
+PK-02162,1970-12-14,F,Pedro Aguirre Cerda,54,False,False,False
+PK-02163,1971-06-21,F,La Reina,54,False,False,False
+PK-02164,1983-06-27,F,Providencia,42,False,False,False
+PK-02165,1977-10-15,M,Cerrillos,"48,",True,False,True
+PK-02166,2005-04-19,F,Providencia,20,False,False,True
+PK-02167,1939-04-26,M,Macul,86,False,False,False
+PK-02168,1979-12-06,F,Cerrillos,45,False,False,False
+PK-02169,1973-09-18,F,Pedro Aguirre Cerda,51,False,False,False
+PK-02170,1956-07-03,F,San Joaquín,69,False,False,True
+PK-02171,1970-09-11,M,Providencia,55,False,False,False
+PK-02172,1943-02-15,F,Ñuñoa, 81 ,False,False,False
+PK-02173,2006-05-14,F,San Joaquín,19,False,True,False
+PK-02174,2003-01-08,M,Cerrillos,21,False,False,False
+PK-02175,1993-05-02,M,San Joaquín,31,False,False,False
+PK-02176,1990-07-26,M,Cerrillos,35,False,False,False
+PK-02177,1986-05-03,M,Providencia,38,False,False,False
+PK-02178,2001-09-16,M,Macul,24,False,False,False
+PK-02179,1993-01-16,F,Providencia,32,False,False,True
+PK-02180,1976-09-17,F,San Joaquín,49,False,False,True
+PK-02181,1981-06-04,F,Pedro Aguirre Cerda,44,True,False,True
+PK-02182,1986-11-08,F,Cerrillos,39,False,False,False
+PK-02183,2013-01-09,M,Providencia,12,False,False,False
+PK-02184,1966-05-07,M,Cerrillos,58,False,True,False
+PK-02185,2012-09-07,M,Macul,12,False,False,False
+PK-02186,2003-08-12,F,Providencia,21,False,True,False
+PK-02187,1975-10-12,F,Pedro Aguirre Cerda,50,False,False,False
+PK-02188,2021-09-18,M,San Joaquín,3,True,False,False
+PK-02189,1934-05-27,M,Pedro Aguirre Cerda,90,False,False,False
+PK-02190,1961-11-21,F,Cerrillos,64,False,False,False
+PK-02191,2003-04-25,M,Macul,21,False,False,True
+PK-02192,2018-05-03,M,Cerrillos,6,False,False,False
+PK-02193,1996-09-05,F,La Reina,29,False,False,False
+PK-02194,1996-07-14,M,Macul,28,False,True,False
+PK-02195,1981-05-25,M,Ñuñoa,44,True,False,False
+PK-02196,1973-02-06,F,Ñuñoa,51,False,False,False
+PK-02197,2009-02-16,M,Ñuñoa,15,False,False,False
+PK-02198,1997-08-27,F,Macul,27,True,False,False
+PK-02199,1976-03-08,M,La Reina,48,False,False,False
+PK-02200,1966-06-18,F,La Reina,58,True,False,True
+PK-02201,2008-06-04,M,San Joaquín,16,False,False,False
+PK-02202,1941-07-18,F,Cerrillos,84,False,False,False
+PK-02203,1970-07-06,M,San Joaquín,54,True,False,False
+PK-02204,2004-05-01,M,Nunoa,20,False,False,True
+PK-02205,1970-04-23,F,Macul,54,False,True,False
+PK-02206,1989-06-21,M,Providencia,36,False,False,False
+PK-02207,2004-01-06,F,Pedro Aguirre Cerda,21,False,False,False
+PK-02208,2003-08-23,M,Ñuñoa,22,True,False,False
+PK-02209,1992-07-02,F,Cerrillos,33,False,True,True
+PK-02210,2020-08-24,F,San Joaquín,5,False,False,False
+PK-02211,1955-02-09,M,Cerrillos,70 años,False,False,False
+PK-02212,2010-12-11,F,Macul,15,False,True,False
+PK-02213,1965-05-11,F,San Joaquín,60,False,False,False
+PK-02214,1971-07-19,F,San Joaquín,54,False,False,False
+PK-02215,1937-11-16,M,Pedro Aguirre Cerda,88,False,False,False
+PK-02216,2007-07-23,M,Macul,18,False,False,False
+PK-02217,2010-03-14,F,Ñuñoa,15,False,False,False
+PK-02218,2000-04-10,F,La Reina,24,False,False,False
+PK-02219,1965-10-22,F,Pedro Aguirre Cerda,59,False,False,False
+PK-02220,1976-09-09,M,La Reina,49,False,False,False
+PK-02221,1979-04-01,M,Providencia,45,False,False,False
+PK-02222,2020-05-23,F,Providencia,5,False,False,False
+PK-02223,1969-01-25,F,San Joaquín,55,False,False,False
+PK-02224,1973-03-20,M,San Joaquín,52,False,False,False
+PK-02225,1990-12-27,F,Providencia,34,False,False,False
+PK-02226,1993-01-09,M,Macul,32,False,False,False
+PK-02227,1936-07-16,F,Ñuñoa,88,False,False,False
+PK-02228,1944-03-13,M,San Joaquín,81,True,False,False
+PK-02229,2008-02-08,M,Cerrillos,17,True,False,False
+PK-02230,1974-05-28,F,San Joaquín,50,False,False,False
+PK-02231,1978-02-07,M,Macul,46,False,False,False
+PK-02232,1996-04-26,F,Providencia,28,False,False,False
+PK-02233,2004-12-04,F,Cerrillos,21,False,False,True
+PK-02234,1995-09-19,M,Pedro Aguirre Cerda,29,False,False,False
+PK-02235,2002-12-15,F,Providencia,22,False,False,False
+PK-02236,2003-05-17,M,Providencia,21,False,False,False
+PK-02237,1978-11-28,F,Ñuñoa,47,False,False,False
+PK-02238,1986-02-05,M,San Joaquín,38,True,False,True
+PK-02239,1937-12-02,F,Pedro Aguirre Cerda,88,False,False,False
+PK-02240,1976-08-24,M,Ñuñoa,48,True,False,False
+PK-02241,1979-12-27,M,Macul,46,False,False,False
+PK-02242,1983-09-02,F,Cerrillos,41,True,False,False
+PK-02243,1958-12-20,M,Ñuñoa,67,False,False,False
+PK-02244,1985-04-04,M,Cerrillos,39,True,False,False
+PK-02245,1954-09-24,F,Providencia,70,False,False,False
+PK-02246,1951-08-22,F,Providencia,73,False,True,False
+PK-02247,1992-09-15,M,La Reina,33,False,True,False
+PK-02248,1972-02-05,F,Providencia,53,False,False,False
+PK-02249,1990-05-08,M,San Joaquín,35,False,False,False
+PK-02250,1982-07-05,M,Pedro Aguirre Cerda,43,False,False,False
+PK-02251,1975-09-10,M,San Joaquín,49,True,False,False
+PK-02252,1991-11-11,M,Providencia,34,False,False,False
+PK-02253,1983-04-27,M,La Reina,42,True,False,False
+PK-02254,1997-10-01,F,San Joaquín,28,False,False,False
+PK-02255,1970-10-20,M,Providencia,55,False,False,False
+PK-02256,1979-02-06,F,Providencia,45,True,False,False
+PK-02257,1961-10-26,M,Ñuñoa,64,True,False,False
+PK-02258,1952-08-13,M,Providencia,72,False,False,False
+PK-02259,1973-08-10,F,Cerrillos,51,False,False,False
+PK-02260,1946-09-07,M,Cerrillos,78,False,False,False
+PK-02261,2020-10-05,F,Macul,,False,False,False
+PK-02262,1972-11-27,F,Ñuñoa,52,False,False,False
+PK-02263,1990-11-16,F,Macul,34,False,True,False
+PK-02264,2003-02-15,M,La Reina,22,False,False,False
+PK-02265,1983-12-17,F,San Joaquín,41,False,False,False
+PK-02266,1949-11-20,F,La Reina,75,False,False,False
+PK-02267,2008-07-15,F,La Reina,16,False,True,False
+PK-02268,1999-10-21,M,Providencia,25,False,False,False
+PK-02269,1974-06-01,F,La Reina,50,False,False,False
+PK-02270,2000-08-01,F,Ñuñoa,25,False,False,False
+PK-02271,1962-11-05,M,Cerrillos,63,False,False,False
+PK-02272,1954-04-27,F,Ñuñoa,70,False,False,False
+PK-02273,1965-10-06,F,La Reina,60,False,False,False
+PK-02274,1989-09-21,M,Providencia,36,False,False,False
+PK-02275,2019-07-12,F,Cerrillos,6,False,False,False
+PK-02276,1997-07-05,F,Macul,28,False,False,False
+PK-02277,1989-10-20,F,Ñuñoa,36,False,True,False
+PK-02278,1963-11-23,M,San Joaquín,62,False,False,False
+PK-02279,1978-04-14,M,Pedro Aguirre Cerda,46,False,False,False
+PK-02280,1982-03-23,M,Providencia,43,False,False,False
+PK-02281,1987-09-02,M,Macul,38,False,True,False
+PK-02282,1993-01-24,F,Cerrillos,31,False,False,False
+PK-02283,1971-09-21,M,Pedro Aguirre Cerda,54,False,False,False
+PK-02284,1942-07-24,F,La Reina,82,False,False,False
+PK-02285,2016-09-20,F,Cerrillos,9,False,False,False
+PK-02286,2021-05-23,F,Macul,3,False,False,True
+PK-02287,2004-09-02,F,Cerrillos,21,True,False,False
+PK-02288,2021-12-17,F,La Reina,4,False,False,False
+PK-02289,1997-02-09,M,San Joaquín,28,False,False,False
+PK-02290,1960-12-03,F,Macul,64,False,False,False
+PK-02291,1957-12-14,M,Providencia,,False,True,False
+PK-02292,1958-06-11,M,La Reina,67,True,False,False
+PK-02293,2002-09-26,F,Providencia,22,False,False,False
+PK-02294,2000-08-27,M,Macul,24,True,False,False
+PK-02295,1978-07-08,F,Ñuñoa,47,False,False,False
+PK-02296,1971-10-20,F,Providencia,54,True,False,False
+PK-02297,1975-05-05,F,Providencia,50,False,False,False
+PK-02298,1984-09-11,F,Macul,41,False,False,False
+PK-02299,1993-06-24,M,Pedro Aguirre Cerda,32,True,False,False
+PK-02300,2010-08-25,F,La Reina,15,False,False,False
+PK-02301,1988-05-13,F,San Joaquín,37,True,False,False
+PK-02302,2000-09-03,M,Macul,25,False,False,False
+PK-02303,2004-03-19,M,Ñuñoa,21,False,False,False
+PK-02304,2001-10-02,M,Cerrillos,24,False,False,False
+PK-02305,2006-08-20,M,Pedro Aguirre Cerda,18,False,False,False
+PK-02306,1956-04-24,F,Macul,68,False,False,False
+PK-02307,1985-12-17,M,Pedro Aguirre Cerda,40,False,False,False
+PK-02308,2007-10-04,F,San Joaquín,17,False,True,False
+PK-02309,1968-01-05,F,Cerrillos,56,False,False,False
+PK-02310,1938-05-22,M,San Joaquín,86,False,False,False
+PK-02311,1940-03-22,F,Providencia,85,False,False,False
+PK-02312,1964-01-11,M,San Joaquín,61,False,False,False
+PK-02313,1947-12-08,M,La Reina,77,False,False,False
+PK-02314,1987-08-26,F,Ñuñoa,38,False,False,False
+PK-02315,1989-04-17,M,Cerrillos,35,False,False,False
+PK-02316,1988-07-04,F,Ñuñoa,37,False,False,False
+PK-02317,2017-10-22,F,La Reina,8,False,True,False
+PK-02318,2016-07-08,F,Pedro Aguirre Cerda,8,False,False,False
+PK-02319,2001-09-27,F,Cerrillos,24,False,False,True
+PK-02320,2000-10-21,F,San Joaquín,25,False,False,False
+PK-02321,1960-10-20,F,Macul,64,False,True,False
+PK-02322,2008-10-22,F,Providencia,17,False,True,False
+PK-02323,1985-12-07,M,Cerrillos,39,False,False,False
+PK-02324,1977-02-13,F,Cerrillos,47,True,False,False
+PK-02325,1961-11-06,M,San Joaquín,64,False,False,False
+PK-02326,1992-06-11,M,Providencia,33,False,True,False
+PK-02327,1999-02-06,F,Cerrillos,25,False,False,False
+PK-02328,2018-11-03,M,San Joaquín,7,False,False,False
+PK-02329,2007-09-14,F,Providencia,17,True,False,False
+PK-02330,2002-07-05,F,La Reina,23,False,False,False
+PK-02331,1989-03-05,M,San Joaquín,35,False,False,False
+PK-02332,1978-12-13,F,Ñuñoa,46,False,False,False
+PK-02333,1998-09-21,M,San Joaquín, 26 ,True,False,False
+PK-02334,2019-03-04,F,Macul,6,False,False,False
+PK-02335,1975-04-13,M,Macul,50,False,False,False
+PK-02336,1938-01-14,M,Ñuñoa,87,False,False,False
+PK-02337,2018-10-11,F,La Reina,7,False,False,False
+PK-02338,1983-04-19,M,Macul,41,False,False,True
+PK-02339,1968-11-23,F,La Reina,57,True,False,False
+PK-02340,2020-10-12,M,San Joaquín,4,False,True,False
+PK-02341,2003-04-09,F,Pedro Aguirre Cerda,22,True,False,True
+PK-02342,1965-09-09,M,San Joaquín,59,False,False,False
+PK-02343,2018-08-27,M,La Reina,6,True,False,False
+PK-02344,2015-02-08,F,Pedro Aguirre Cerda,9,False,False,False
+PK-02345,2018-12-23,F,Providencia,6,False,True,False
+PK-02346,1943-04-23,M,Pedro Aguirre Cerda,82,False,False,False
+PK-02347,1969-08-25,M,Macul,56,False,False,False
+PK-02348,1973-12-11,F,Macul,52,False,False,False
+PK-02349,1979-04-16,M,Macul,45,False,False,False
+PK-02350,1988-04-26,F,Cerrillos,36,True,False,False
+PK-02351,1978-09-28,M,Macul,47,True,False,False
+PK-02352,1972-03-24,F,San Joaquín,53,False,False,False
+PK-02353,1938-09-02,F,La Reina,87,False,False,False
+PK-02354,1960-07-23,F,Macul,64,False,False,False
+PK-02355,1962-06-25,M,San Joaquín,62,False,False,False
+PK-02356,2005-01-09,F,San Joaquín,20,False,False,False
+PK-02357,1947-10-07,M,Cerrillos,77,False,False,False
+PK-02358,1979-12-06,M,Providencia,45,False,False,False
+PK-02359,1980-08-20,F,Macul,45,False,False,False
+PK-02360,2003-09-28,M,Cerrillos,21,False,False,False
+PK-02361,1972-04-09,F,La Reina,53,False,False,False
+PK-02362,1950-09-10,F,Pedro Aguirre Cerda,74,False,False,True
+PK-02363,2010-09-14,F,ÑUÑOA,14,True,False,False
+PK-02364,1987-02-11,F,Ñuñoa,38,False,False,False
+PK-02365,2014-06-10,M,La Reina,11,False,False,False
+PK-02366,1985-08-13,M,San Joaquín,40,False,False,False
+PK-02367,2002-06-24,M,Macul,22,False,False,False
+PK-02368,1946-05-16,F,Pedro Aguirre Cerda,78,False,False,False
+PK-02369,1937-04-06,M,Ñuñoa,87,False,False,False
+PK-02370,1971-08-11,F,San Joaquín,54,False,False,True
+PK-02371,1981-09-21,M,Cerrillos,43,False,False,False
+PK-02372,1935-12-07,M,San Joaquín,89,False,False,False
+PK-02373,2001-05-22,M,Ñuñoa,24,True,False,False
+PK-02374,1937-04-09,F,Cerrillos,88,False,False,False
+PK-02375,2010-05-17,M,Cerrillos,14,False,False,False
+PK-02376,1977-02-10,M,Pedro Aguirre Cerda,48,False,False,False
+PK-02377,2021-03-20,F,Pedro Aguirre Cerda,4,False,False,True
+PK-02378,1992-12-07,F,La Reina,32,False,False,True
+PK-02379,1939-05-08,M,Cerrillos,85,False,True,False
+PK-02380,2024-01-02,F,Pedro Aguirre Cerda,1,False,True,False
+PK-02381,1979-06-13,M,San Joaquín,45,True,False,False
+PK-02382,1967-02-27,F,Cerrillos,58,False,False,False
+PK-02383,1993-11-28,F,La Reina,32,False,False,False
+PK-02384,2011-04-22,M,Providencia,14,False,False,False
+PK-02385,2005-01-22,M,Ñuñoa,19,False,False,False
+PK-02386,1960-07-24,F,Macul,64,False,False,False
+PK-02387,1985-07-14,F,Ñuñoa,40,False,False,False
+PK-02388,1971-01-18,M,Cerrillos,53,False,False,False
+PK-02389,2005-04-18,M,Ñuñoa,20,False,False,False
+PK-02390,2024-08-16,F,Ñuñoa,0,False,False,False
+PK-02391,1987-02-08,M,San Joaquín,38,False,False,False
+PK-02392,1953-10-26,M,San Joaquín,72,False,False,False
+PK-02393,2014-08-22,M,Cerrillos,10,False,False,False
+PK-02394,2005-05-26,M,La Reina,20,False,False,False
+PK-02395,2013-08-23,F,Cerrillos,12,False,False,False
+PK-02396,1945-12-23,F,San Joaquín,80,False,False,False
+PK-02397,1975-12-05,M,Macul,49,False,False,False
+PK-02398,1993-04-08,F,Providencia,31,False,False,True
+PK-02399,2015-04-04,F,Providencia,10,False,False,False
+PK-02400,1973-08-13,M,Providencia,51,True,False,False
+PK-02401,1952-10-01,M,La Reina,72,False,True,False
+PK-02402,1983-09-05,M,San Joaquín,42,False,False,False
+PK-02403,1964-07-19,M,La Reina,61,False,False,False
+PK-02404,1977-05-03,F,La Reina,47,False,False,False
+PK-02405,1972-02-19,M,San Joaquín,53,False,False,False
+PK-02406,1976-11-01,M,San Joaquín,48,False,False,False
+PK-02407,1945-07-02,F,Cerrillos,79,True,False,False
+PK-02408,2003-01-12,M,Macul,21,False,False,False
+PK-02409,1991-03-23,F,Macul,33,False,True,False
+PK-02410,1963-02-05,F,Cerrillos,62,False,False,False
+PK-02411,2002-02-09,F,San Joaquín,22,False,False,False
+PK-02412,1970-07-26,F,La Reina,54,False,False,False
+PK-02413,1976-05-04,F,Macul,48,False,False,False
+PK-02414,1950-10-08,F,La Reina,75,False,False,False
+PK-02415,1981-01-05,F,Providencia,44,False,False,False
+PK-02416,2022-02-12,M,Ñuñoa,3,False,False,False
+PK-02417,1987-11-21,F,Macul,38,False,False,False
+PK-02418,1959-09-07,F,La Reina,65,False,False,False
+PK-02419,1946-09-06,M,Cerrillos,79,False,False,False
+PK-02420,1994-12-02,M,Cerrillos,31,False,False,True
+PK-02421,1979-06-25,F,Ñuñoa,45,False,False,False
+PK-02422,1991-09-12,F,Pedro Aguirre Cerda,33,True,False,False
+PK-02423,2004-08-13,M,Providencia,20,False,False,False
+PK-02424,1985-05-02,F,Ñuñoa,39,False,False,False
+PK-02425,1969-04-15,M,La Reina,55,False,False,False
+PK-02426,2000-01-16,M,Providencia,25,False,False,False
+PK-02427,1999-09-02,M,Providencia,25,False,False,False
+PK-02428,2024-02-19,F,Providencia,1,False,False,False
+PK-02429,1976-04-28,F,Providencia,49,True,False,False
+PK-02430,1980-01-11,F,Providencia,45,False,False,False
+PK-02431,1972-03-28,F,La Reina,52,False,False,False
+PK-02432,1986-10-25,F,Macul,39,False,False,False
+PK-02433,2004-04-03,M,La Reina,20,False,False,False
+PK-02434,1985-03-25,M,Providencia,39,False,False,False
+PK-02435,1985-07-08,F,La Reina,39,False,False,False
+PK-02436,2006-11-25,F,Providencia,19,False,False,False
+PK-02437,1994-06-27,F,Macul,30,True,False,False
+PK-02438,2014-01-08,F,La Reina,11,False,False,False
+PK-02439,2003-09-19,M,San Joaquín,21,False,True,False
+PK-02440,1992-12-10,F,Cerrillos,32,False,True,False
+PK-02441,1996-08-27,F,Providencia,29,False,True,False
+PK-02442,2004-09-20,M,Cerrillos,20,False,False,False
+PK-02443,1967-03-18,M,Ñuñoa,58,False,False,False
+PK-02444,2013-03-23,M,Pedro Aguirre Cerda,11,True,False,False
+PK-02445,1984-05-04,M,Ñuñoa,41,False,False,False
+PK-02446,1978-09-22,M,Macul,46,False,False,False
+PK-02447,1992-04-01,M,La Reina,33,False,False,False
+PK-02448,1992-03-21,F,Pedro Aguirre Cerda,32,False,False,False
+PK-02449,1972-12-22,F,La Reina,52,True,False,False
+PK-02450,1999-09-08,F,San Joaquín,26,False,True,False
+PK-02451,1997-08-13,M,Cerrillos,27,False,False,False
+PK-02452,1998-05-20,M,Providencia,27,False,False,False
+PK-02453,1995-02-20,F,Providencia,29,False,False,False
+PK-02454,2022-11-17,F,La Reina,2,False,False,False
+PK-02455,1979-09-09,F,Providencia,45,False,False,False
+PK-02456,1969-05-28,M,San Joaquín,55,False,False,False
+PK-02457,2012-03-23,M,Macul,13,False,False,False
+PK-02458,2024-06-23,M,Cerrillos,1,False,False,False
+PK-02459,2002-02-18,F,Pedro Aguirre Cerda,22,True,False,False
+PK-02460,1980-09-28,M,Providencia,44,True,False,True
+PK-02461,1988-08-06,M,Ñuñoa,36,True,False,False
+PK-02462,2006-06-28,M,Macul,18,False,False,False
+PK-02463,2001-05-13,F,San Joaquín,23,True,True,False
+PK-02464,1962-01-04,M,Pedro Aguirre Cerda,63,False,True,False
+PK-02465,2004-04-26,F,Providencia,21,False,False,False
+PK-02466,1972-02-20,F,San Joaquín,53,False,False,False
+PK-02467,1990-01-06,F,Ñuñoa,34,False,False,False
+PK-02468,1992-06-08,F,Providencia,33,False,False,False
+PK-02469,2018-07-13,M,Providencia,7,False,False,False
+PK-02470,1996-07-13,M,San Joaquín,29,False,False,False
+PK-02471,1973-05-12,F,La Reina,52,False,False,False
+PK-02472,1962-10-06,M,Providencia,62,False,False,False
+PK-02473,1977-05-06,F,Pedro Aguirre Cerda,47,False,False,False
+PK-02474,1969-06-13,F,Providencia,56,False,False,False
+PK-02475,2005-12-24,F,La Reina,20,False,False,False
+PK-02476,2002-06-18,M,Cerrillos,22,False,False,False
+PK-02477,1955-05-04,M,Macul,70,False,False,False
+PK-02478,2004-12-27,M,Pedro Aguirre Cerda,20,False,False,False
+PK-02479,1977-01-17,F,Cerrillos,48,False,False,False
+PK-02480,2024-03-07,F,Pedro Aguirre Cerda,0,False,False,False
+PK-02481,1984-07-19,M,Providencia,40,False,False,False
+PK-02482,1965-02-25,F,San Joaquín,59,False,False,False
+PK-02483,2009-08-06,M,Providencia,16,False,False,False
+PK-02484,1999-09-15,M,Cerrillos,25,False,False,False
+PK-02485,2005-08-04,M,San Joaquín,20,False,False,False
+PK-02486,1998-12-14,M,La Reina,27,False,True,False
+PK-02487,1988-02-13,F,Ñuñoa,36,True,False,False
+PK-02488,1972-01-26,F,La Reina,52,False,False,False
+PK-02489,1954-05-18,F,Providencia,70,False,False,False
+PK-02490,1971-12-14,F,Pedro Aguirre Cerda,54,False,False,False
+PK-02491,1986-02-17,M,San Joaquín,38,False,False,False
+PK-02492,1964-09-07,M,Cerrillos,61,False,False,False
+PK-02493,1969-02-02,M,Providencia,,False,False,False
+PK-02494,1970-06-27,M,Ñuñoa,54,False,True,False
+PK-02495,2010-07-01,M,Providencia,15,False,False,False
+PK-02496,1986-01-12,M,Ñuñoa,39,False,False,False
+PK-02497,2010-10-10,F,San Joaquín,15,True,False,False
+PK-02498,1974-01-10,M,Pedro Aguirre Cerda,51,True,False,False
+PK-02499,1965-11-14,M,Cerrillos,60,False,True,False
+PK-02500,2002-07-07,M,San Joaquín,23,False,False,False
+PK-02501,1975-01-01,F,La Reina,49,True,False,False
+PK-02502,1994-01-16,F,San Joaquín,31,True,False,False
+PK-02503,1980-07-02,M,Cerrillos,44,True,False,False
+PK-02504,1968-01-04,M,Cerrillos,56,False,False,False
+PK-02505,2003-11-22,M,nuñoa,22,True,False,False
+PK-02506,1968-06-15,M,San Joaquín,56,False,False,True
+PK-02507,1982-12-10,F,Providencia,43,False,False,False
+PK-02508,1975-01-12,F,Pedro Aguirre Cerda,49,True,True,False
+PK-02509,1978-02-04,M,San Joaquín,47,False,False,False
+PK-02510,2002-04-22,F,Ñuñoa,22,True,False,False
+PK-02511,1981-03-07,M,Pedro Aguirre Cerda,44,False,False,False
+PK-02512,1977-03-23,M,Pedro Aguirre Cerda,48,True,True,False
+PK-02513,1979-11-18,F,Providencia,46,True,True,False
+PK-02514,1992-09-25,F,Providencia,33,False,True,False
+PK-02515,1970-06-05,F,Macul,55,False,False,False
+PK-02516,2002-05-05,F,Ñuñoa,23,False,False,False
+PK-02517,1937-10-10,M,Macul,88,True,False,False
+PK-02518,2013-09-25,F,Pedro Aguirre Cerda,12 años,False,False,False
+PK-02519,1995-08-09,M,La Reina,29,False,False,False
+PK-02520,1978-03-05,F,La Reina,46,True,False,False
+PK-02521,1995-02-14,F,Pedro Aguirre Cerda,29,False,False,False
+PK-02522,1942-02-08,M,San Joaquín,82,False,False,False
+PK-02523,2012-02-10,F,San Joaquín,12,False,True,True
+PK-02524,2004-10-12,F,Cerrillos,20,False,True,False
+PK-02525,1984-02-12,F,Providencia,40,False,False,False
+PK-02526,1966-04-14,F,San Joaquín,58,False,False,False
+PK-02527,1953-10-22,M,Pedro Aguirre Cerda,72,False,False,False
+PK-02528,1969-03-24,F,Providencia,56,False,False,False
+PK-02529,1992-04-12,F,Providencia,33,False,False,False
+PK-02530,1994-05-28,F,La Reina,30,False,False,False
+PK-02531,1935-07-20,M,Pedro Aguirre Cerda,90,False,False,False
+PK-02532,1950-10-20,M,Cerrillos,74,False,False,False
+PK-02533,1982-01-17,F,Providencia,43,False,False,False
+PK-02534,2001-02-20,F,Pedro Aguirre Cerda,23,True,False,False
+PK-02535,1946-06-09,F,Pedro Aguirre Cerda,79,False,False,False
+PK-02536,1979-12-05,F,Macul,,False,False,False
+PK-02537,1993-03-04,M,Macul,32,False,False,False
+PK-02538,2024-04-08,M,San Joaquín,0,True,False,False
+PK-02539,1958-01-02,F,Pedro Aguirre Cerda,66,False,False,False
+PK-02540,1946-12-01,F,San Joaquín,78,False,False,False
+PK-02541,2004-09-02,F,Ñuñoa,20,False,False,False
+PK-02542,2014-01-13,F,Cerrillos,11,False,False,False
+PK-02543,1976-07-26,M,Providencia,49,False,False,False
+PK-02544,1948-09-01,F,La Reina,77,False,False,False
+PK-02545,1960-01-26,F,Pedro Aguirre Cerda,64,False,False,False
+PK-02546,1962-01-02,F,Ñuñoa,62,False,False,False
+PK-02547,1999-07-15,M,San Joaquín,26,False,True,False
+PK-02548,1992-06-25,M,Pedro Aguirre Cerda,33,False,False,False
+PK-02549,1971-06-03,F,Macul,53,False,False,False
+PK-02550,1995-03-02,F,Ñuñoa,,False,False,False
+PK-02551,1997-08-02,M,San Joaquín,,False,False,False
+PK-02552,1979-10-26,F,Macul,45,False,False,True
+PK-02553,1935-09-01,M,Macul,89,False,False,False
+PK-02554,1968-01-03,F,San Joaquín,57,False,False,False
+PK-02555,2012-10-20,F,Providencia,13,False,False,False
+PK-02556,1996-07-28,M,Macul,28,False,False,False
+PK-02557,1980-10-05,F,Macul,44,False,False,True
+PK-02558,1942-03-03,M,Macul,82,False,False,False
+PK-02559,1983-07-12,F,La Reina,42,False,False,False
+PK-02560,1974-10-26,M,ÑUÑOA,50,False,False,False
+PK-02561,2003-09-14,M,San Joaquín,22,False,False,False
+PK-02562,1998-11-02,M,Cerrillos,26,False,False,False
+PK-02563,2003-03-28,M,Ñuñoa,22,True,False,True
+PK-02564,1972-10-01,F,La Reina,52,True,False,False
+PK-02565,1995-03-04,M,Macul,29,False,False,True
+PK-02566,2016-09-28,M,Pedro Aguirre Cerda,8,False,False,False
+PK-02567,2000-12-08,M,Providencia,24,False,False,False
+PK-02568,1998-05-27,F,Ñuñoa,26,False,True,False
+PK-02569,2000-03-25,F,Cerrillos,24,False,False,False
+PK-02570,2003-11-12,F,Macul,21,False,False,False
+PK-02571,1992-10-18,F,Macul,33,False,True,False
+PK-02572,2001-09-22,F,Macul,23,True,False,False
+PK-02573,1982-05-06,M,Cerrillos,43,False,False,False
+PK-02574,1993-07-20,F,Ñuñoa,31,False,False,True
+PK-02575,2025-04-11,M,Macul,0,False,False,False
+PK-02576,1964-05-20,M,Pedro Aguirre Cerda,61,False,False,False
+PK-02577,1983-07-18,M,Pedro Aguirre Cerda,42,False,False,False
+PK-02578,1965-01-06,F,La Reina,59,False,False,False
+PK-02579,1998-01-19,F,Ñuñoa,27 años,True,False,False
+PK-02580,1979-07-15,F,San Joaquín,45,False,False,False
+PK-02581,1997-03-14,F,Ñuñoa,28,False,False,False
+PK-02582,2005-12-15,M,Cerrillos,20,False,False,False
+PK-02583,1975-10-17,F,Macul,50,False,False,False
+PK-02584,1972-11-23,F,Macul,53,True,False,False
+PK-02585,2009-10-17,F,Providencia,16,False,True,False
+PK-02586,1974-11-03,F,Providencia,50,True,False,False
+PK-02587,1970-12-21,M,Ñuñoa,55,True,False,False
+PK-02588,2009-10-09,F,Ñuñoa,16,True,False,False
+PK-02589,1947-01-08,F,Macul,78,False,True,False
+PK-02590,1984-05-08,M,San Joaquín,41,False,False,True
+PK-02591,1975-10-23,F,Ñuñoa,50,False,False,False
+PK-02592,1961-03-09,M,Pedro Aguirre Cerda,63,False,False,False
+PK-02593,1939-12-21,M,La Reina,86,False,False,False
+PK-02594,1998-10-17,F,Cerrillos,26,True,False,False
+PK-02595,2022-01-08,F,La Reina,2,False,False,False
+PK-02596,2004-01-10,F,Cerrillos,21,False,False,False
+PK-02597,2003-02-07,F,Ñuñoa,22,False,False,False
+PK-02598,2002-12-13,F,San Joaquín,22,False,False,False
+PK-02599,1949-03-03,F,La Reina,75,False,False,False
+PK-02600,1961-10-23,M,Pedro Aguirre Cerda,63,False,False,False
+PK-02601,1965-08-05,M,La Reina,59,True,False,False
+PK-02602,1955-12-17,F,La Reina,69,False,False,False
+PK-02603,1986-08-12,F,La Reina,39,False,False,False
+PK-02604,1957-09-24,M,Ñuñoa,68,False,False,False
+PK-02605,1997-05-12,F,Macul,28,False,False,False
+PK-02606,1963-12-22,M,Providencia,61,False,False,False
+PK-02607,2012-04-02,M,La Reina,13,False,False,False
+PK-02608,1986-04-12,M,Cerrillos,38,False,True,False
+PK-02609,1971-07-02,F,San Joaquín,54,False,False,False
+PK-02610,1969-09-25,F,San Joaquín,56,False,False,False
+PK-02611,1989-12-26,F,Macul,35,False,False,False
+PK-02612,1980-07-23,M,Pedro Aguirre Cerda,44,False,False,False
+PK-02613,1963-10-02,M,Macul,61,False,False,False
+PK-02614,1942-08-19,M,Providencia,83,True,True,False
+PK-02615,1981-07-20,F,La Reina,43,False,False,False
+PK-02616,2018-08-14,M,Ñuñoa,6,False,False,False
+PK-02617,2019-03-21,M,Ñuñoa,6,False,False,False
+PK-02618,1968-04-16,F,San Joaquín,56,True,False,False
+PK-02619,1950-12-23,F,Cerrillos,74,False,True,False
+PK-02620,1966-04-19,F,Providencia,58,True,False,False
+PK-02621,1985-04-04,F,Cerrillos,40,False,False,False
+PK-02622,1988-04-27,F,Pedro Aguirre Cerda,37,False,False,False
+PK-02623,1988-02-10,M,Macul,37,False,False,False
+PK-02624,2012-07-06,M,Ñuñoa,13,True,False,False
+PK-02625,2004-09-08,M,Macul,21,False,False,False
+PK-02626,1969-02-19,F,Macul,55,False,False,False
+PK-02627,1958-09-06,M,Pedro Aguirre Cerda,67,False,False,False
+PK-02628,2003-03-07,M,La Reina,22,False,False,True
+PK-02629,1993-09-14,M,Cerrillos,31,False,False,False
+PK-02630,1986-10-02,M,Cerrillos,39,False,False,False
+PK-02631,1987-10-15,M,Providencia,38,False,False,False
+PK-02632,2003-03-25,F,Cerrillos,22,False,False,False
+PK-02633,2017-11-06,M,Macul,7,False,False,False
+PK-02634,2000-05-06,M,Macul,24,False,False,False
+PK-02635,1951-11-14,M,Cerrillos,74,False,True,False
+PK-02636,1999-03-28,M,Pedro Aguirre Cerda,26,False,False,False
+PK-02637,1991-08-25,M,Pedro Aguirre Cerda,34,False,False,False
+PK-02638,1998-07-17,M,Pedro Aguirre Cerda,26,False,False,False
+PK-02639,1957-05-07,F,Providencia,68,False,False,False
+PK-02640,2022-04-10,F,La Reina,3,False,False,False
+PK-02641,1971-09-01,F,San Joaquín,53,False,False,False
+PK-02642,1996-12-02,F,Pedro Aguirre Cerda,28,False,False,False
+PK-02643,1937-04-13,F,Macul,88,False,False,False
+PK-02644,1996-05-20,M,Ñuñoa,28,False,False,False
+PK-02645,1991-07-10,F,Ñuñoa,34,False,False,False
+PK-02646,1943-01-10,F,Cerrillos,,False,False,False
+PK-02647,1997-04-27,F,Pedro Aguirre Cerda,27,False,False,False
+PK-02648,1961-04-13,M,San Joaquín,63,False,False,False
+PK-02649,2012-11-15,F,San Joaquín,13,False,False,False
+PK-02650,1992-02-02,F,Providencia,,False,False,False
+PK-02651,1999-06-07,F,San Joaquín,26,False,False,False
+PK-02652,1962-04-15,F,Pedro Aguirre Cerda,62,False,True,False
+PK-02653,1994-06-23,F,Ñuñoa,30,True,False,False
+PK-02654,2007-01-28,F,Macul,17,False,False,False
+PK-02655,1972-04-03,M,Pedro Aguirre Cerda,53,False,False,False
+PK-02656,2010-11-03,M,La Reina,15,False,False,False
+PK-02657,2022-01-13,M,Providencia,3,False,False,False
+PK-02658,2003-09-28,M,Ñuñoa,22,True,False,False
+PK-02659,1946-09-03,M,San Joaquín,79,False,False,False
+PK-02660,1966-01-25,M,Ñuñoa,58,False,False,False
+PK-02661,1958-07-20,M,San Joaquín,67,False,True,False
+PK-02662,1969-06-12,F,Providencia,56,False,False,False
+PK-02663,2018-06-11,F,Ñuñoa,6,False,True,False
+PK-02664,1941-05-07,M,La Reina,83,False,False,True
+PK-02665,2011-10-17,F,San Joaquín,14,True,True,False
+PK-02666,2005-01-19,M,Pedro Aguirre Cerda,19,False,False,False
+PK-02667,1948-06-02,M,Ñuñoa,77,False,False,False
+PK-02668,1975-01-09,F,Pedro Aguirre Cerda,49,False,False,True
+PK-02669,1993-02-17,F,Macul,32,False,False,False
+PK-02670,1965-05-19,M,Ñuñoa,60,False,False,False
+PK-02671,1989-09-05,F,Ñuñoa,"35,",False,False,False
+PK-02672,1955-01-13,M,Pedro Aguirre Cerda,70,False,False,False
+PK-02673,1986-03-16,F,La Reina,38,False,False,False
+PK-02674,2016-08-04,M,Macul,8,False,False,False
+PK-02675,2012-09-13,M,Cerrillos,13,False,False,False
+PK-02676,1963-03-20,M,La Reina,62,False,False,False
+PK-02677,1975-12-08,M,La Reina,49,True,False,False
+PK-02678,1957-05-23,F,nuñoa,68,True,False,True
+PK-02679,1964-08-08,M,San Joaquín,61,True,False,False
+PK-02680,2011-09-10,M,Macul,13,False,False,False
+PK-02681,1947-04-07,M,Ñuñoa,78,False,False,False
+PK-02682,1966-03-04,F,Providencia,58,False,False,False
+PK-02683,1999-05-07,M,Pedro Aguirre Cerda,,False,False,False
+PK-02684,1999-06-20,M,San Joaquín,25,False,False,False
+PK-02685,1960-04-10,M,San Joaquín,65,False,False,False
+PK-02686,1992-10-09,F,San Joaquín,32,False,False,False
+PK-02687,1994-10-07,F,Macul,31,False,False,False
+PK-02688,1994-08-11,M,Providencia,31,True,True,False
+PK-02689,2012-06-21,M,Providencia,12,False,False,False
+PK-02690,2024-05-26,M,Pedro Aguirre Cerda,0,False,False,False
+PK-02691,1985-07-20,F,Nunoa,40,False,False,False
+PK-02692,1982-05-10,M,Cerrillos,43,False,False,False
+PK-02693,1937-09-22,M,San Joaquín,87,False,False,False
+PK-02694,1938-07-05,F,Cerrillos,87,False,False,False
+PK-02695,2017-03-10,M,San Joaquín,8,False,False,False
+PK-02696,2014-10-14,M,Cerrillos,10,False,False,False
+PK-02697,2005-05-05,F,La Reina,20,False,False,False
+PK-02698,1964-03-27,F,Cerrillos,60,True,False,False
+PK-02699,1990-06-13,F,Macul,34,False,False,False
+PK-02700,2006-12-12,F,San Joaquín,19,True,False,False
+PK-02701,1966-07-19,F,Pedro Aguirre Cerda,58,False,False,False
+PK-02702,2009-02-26,F,La Reina,16,False,False,False
+PK-02703,2014-08-06,M,Ñuñoa,10,False,False,False
+PK-02704,1994-10-06,F,Cerrillos,31,False,False,False
+PK-02705,1965-05-14,M,Cerrillos,60,False,False,False
+PK-02706,1985-11-09,F,Ñuñoa,39,False,False,False
+PK-02707,2000-04-10,F,San Joaquín,25,False,False,False
+PK-02708,1992-07-18,F,Providencia,33,False,False,False
+PK-02709,1961-05-06,M,Pedro Aguirre Cerda,63,False,False,False
+PK-02710,2018-05-22,M,La Reina,7,False,False,False
+PK-02711,1996-04-18,M,San Joaquín,29,False,False,False
+PK-02712,1995-06-19,F,Macul,29,False,True,False
+PK-02713,2012-08-05,M,Providencia,12,True,False,False
+PK-02714,1998-07-10,M,Macul,27,False,True,False
+PK-02715,2007-03-22,M,San Joaquín,18,False,False,False
+PK-02716,1984-05-26,M,Ñuñoa,40,False,False,False
+PK-02717,1965-05-05,F,Pedro Aguirre Cerda,60,False,False,False
+PK-02718,1963-12-28,F,La Reina,61,False,False,False
+PK-02719,1996-04-26,M,San Joaquín,28,False,False,False
+PK-02720,1960-01-05,F,Macul,64,False,False,False
+PK-02721,1962-05-15,F,San Joaquín,62,False,True,False
+PK-02722,1936-11-27,M,Ñuñoa,88,False,False,False
+PK-02723,2001-10-18,M,Providencia,24,False,False,False
+PK-02724,1973-09-04,F,Providencia,52 años,False,False,False
+PK-02725,1981-11-08,M,Macul,43,False,False,False
+PK-02726,2015-03-26,M,Macul,10,False,False,False
+PK-02727,1965-05-04,F,Ñuñoa,60,False,False,False
+PK-02728,1997-10-27,F,Macul,27,True,False,False
+PK-02729,1992-02-16,M,Macul,33,False,False,False
+PK-02730,1957-06-27,M,Pedro Aguirre Cerda, 67 ,False,False,False
+PK-02731,1938-01-11,M,Pedro Aguirre Cerda,,False,False,False
+PK-02732,1974-02-01,M,Cerrillos,51,False,False,False
+PK-02733,2021-09-19,M,Cerrillos,3,False,False,False
+PK-02734,1958-06-10,F,Ñuñoa,66,True,False,False
+PK-02735,1965-07-07,F,Providencia,60,False,False,False
+PK-02736,2006-04-26,M,Pedro Aguirre Cerda,19,True,False,False
+PK-02737,2016-04-12,M,Macul,8,False,False,False
+PK-02738,2011-07-08,F,Pedro Aguirre Cerda,14,False,False,False
+PK-02739,2000-03-17,F,Macul,24,True,False,False
+PK-02740,1996-05-26,F,Cerrillos,28,False,True,False
+PK-02741,1945-09-04,F,San Joaquín,79,False,False,False
+PK-02742,1984-07-05,F,La Reina,40,True,False,False
+PK-02743,2020-06-25,M,Providencia,4,False,False,False
+PK-02744,1945-07-14,F,Providencia,80,False,True,False
+PK-02745,1974-03-09,M,Ñuñoa,50,False,False,False
+PK-02746,1953-12-17,M,Providencia,72,True,False,False
+PK-02747,1968-09-13,F,Ñuñoa,57,False,False,False
+PK-02748,2004-10-22,F,Cerrillos,21,False,False,False
+PK-02749,2011-05-07,F,Cerrillos,13,True,False,False
+PK-02750,1987-03-01,M,Ñuñoa,38,False,True,False
+PK-02751,2016-10-28,F,Pedro Aguirre Cerda,8,True,False,False
+PK-02752,2009-07-05,F,La Reina,15,False,False,False
+PK-02753,2006-12-08,F,Pedro Aguirre Cerda,18,False,False,False
+PK-02754,1982-07-22,F,La Reina,43,False,False,False
+PK-02755,2017-01-18,M,San Joaquín,7,False,True,False
+PK-02756,1976-03-19,F,Macul,48,False,False,False
+PK-02757,1948-01-17,F,Ñuñoa,77,False,False,False
+PK-02758,2014-11-13,F,Macul,11,True,False,False
+PK-02759,1965-02-22,M,La Reina,60,True,False,False
+PK-02760,1993-07-25,F,Providencia,32,False,False,False
+PK-02761,1966-05-17,F,Macul,58,False,False,False
+PK-02762,1992-01-28,M,San Joaquín,33,False,False,False
+PK-02763,1989-11-08,F,Providencia,36,False,False,False
+PK-02764,1977-11-27,M,La Reina,47,False,True,False
+PK-02765,1981-03-05,M,Macul,43,False,False,False
+PK-02766,1994-06-07,F,Cerrillos,31,True,False,False
+PK-02767,1979-11-18,F,Providencia,45,True,False,False
+PK-02768,2018-11-07,F,Cerrillos,7,False,False,False
+PK-02769,2000-11-02,F,Pedro Aguirre Cerda,25,False,False,False
+PK-02770,1970-08-20,F,Ñuñoa,54,False,False,False
+PK-02771,1964-02-18,F,Pedro Aguirre Cerda,60,False,False,False
+PK-02772,1994-01-06,M,La Reina,30,False,False,False
+PK-02773,2006-08-26,M,La Reina,19,False,False,True
+PK-02774,1989-09-05,M,ÑUÑOA,35,False,True,False
+PK-02775,1998-12-14,F,Macul,27,False,False,False
+PK-02776,1987-12-08,F,Pedro Aguirre Cerda,38,False,False,False
+PK-02777,2009-10-17,M,Cerrillos,16,True,False,False
+PK-02778,2007-06-21,F,Cerrillos,18,False,False,False
+PK-02779,1998-03-22,M,Providencia,26,False,False,False
+PK-02780,1977-09-22,M,Ñuñoa,47,False,False,False
+PK-02781,1968-01-28,M,Pedro Aguirre Cerda,57,False,False,False
+PK-02782,1978-12-01,F,Pedro Aguirre Cerda,47,False,False,False
+PK-02783,1997-08-17,F,Macul,27,False,False,True
+PK-02784,1976-03-02,F,Cerrillos,48,True,False,False
+PK-02785,1980-08-15,M,Macul,44,False,False,False
+PK-02786,1954-11-17,M,Cerrillos,70,True,False,False
+PK-02787,1998-08-15,F,Pedro Aguirre Cerda,27,False,False,False
+PK-02788,1987-01-24,M,Ñuñoa,37,False,False,False
+PK-02789,1989-01-15,M,Pedro Aguirre Cerda,35,True,False,False
+PK-02790,2021-09-16,F,La Reina,4,False,False,False
+PK-02791,2002-06-23,F,Providencia,22,False,False,False
+PK-02792,1990-09-27,F,San Joaquín,34,False,False,False
+PK-02793,1988-05-01,M,Providencia,36,True,False,False
+PK-02794,1947-10-04,F,La Reina,78,True,False,False
+PK-02795,1974-10-16,M,San Joaquín,50,False,False,False
+PK-02796,2006-02-27,F,Providencia,19,False,False,False
+PK-02797,2015-03-04,M,Cerrillos,9,False,False,False
+PK-02798,2021-10-27,M,Ñuñoa,4,False,False,False
+PK-02799,2009-10-06,M,Macul, 16 ,False,False,False
+PK-02800,1974-12-15,F,Ñuñoa,50,False,False,False
+PK-02801,1970-02-19,F,Cerrillos,55,False,False,False
+PK-02802,1992-06-27,M,Pedro Aguirre Cerda,33,False,False,False
+PK-02803,2024-03-14,F,Pedro Aguirre Cerda,0,False,False,False
+PK-02804,1970-01-23,F,Macul,54,False,False,False
+PK-02805,2017-10-20,F,San Joaquín,7,False,False,False
+PK-02806,1937-05-05,F,Ñuñoa,88,False,False,True
+PK-02807,1981-02-26,M,Pedro Aguirre Cerda,43,False,False,True
+PK-02808,2001-07-13,F,Pedro Aguirre Cerda,24,False,False,False
+PK-02809,2002-07-02,F,Cerrillos,22,False,False,False
+PK-02810,1947-09-16,M,San Joaquín,77,False,False,False
+PK-02811,1943-03-19,F,Pedro Aguirre Cerda,81,False,False,False
+PK-02812,1972-02-12,M,Cerrillos,52,True,False,False
+PK-02813,1979-01-28,M,Pedro Aguirre Cerda,45,False,False,False
+PK-02814,2021-07-20,M,La Reina,3,False,False,False
+PK-02815,1999-08-19,M,Cerrillos,25,False,False,False
+PK-02816,1996-02-07,M,Cerrillos,"28,",False,False,False
+PK-02817,2016-02-23,F,Pedro Aguirre Cerda,9,False,False,False
+PK-02818,1944-03-17,F,San Joaquín,81,True,False,False
+PK-02819,2001-01-11,F,San Joaquín,23,False,False,False
+PK-02820,1953-11-23,M,Pedro Aguirre Cerda,72,False,False,False
+PK-02821,1965-08-28,F,Macul,59,True,False,False
+PK-02822,2025-10-04,M,La Reina,0 años,False,False,False
+PK-02823,1961-09-11,F,Macul,63,False,False,False
+PK-02824,1977-06-18,M,Macul,47,False,False,False
+PK-02825,2010-06-02,F,La Reina, 15 ,False,False,False
+PK-02826,1997-01-04,F,Ñuñoa,28,True,False,False
+PK-02827,2005-06-10,M,Providencia,20,False,False,False
+PK-02828,2007-06-17,F,Cerrillos,18,False,False,False
+PK-02829,1958-02-14,M,Macul,67,False,False,False
+PK-02830,2020-01-06,M,Ñuñoa,5,False,False,False
+PK-02831,1966-03-06,F,Providencia,58,False,False,False
+PK-02832,2008-08-26,F,Ñuñoa,17,False,False,False
+PK-02833,1999-10-01,F,Providencia,25,False,False,False
+PK-02834,2014-02-22,M,ÑUÑOA,11,False,True,False
+PK-02835,1953-11-18,F,Providencia,72,True,False,True
+PK-02836,1947-08-01,F,Macul,78,False,False,False
+PK-02837,2005-08-28,M,Providencia,20,True,False,False
+PK-02838,1973-07-15,F,San Joaquín,51,False,False,False
+PK-02839,2005-02-11,M,San Joaquín,20,False,False,False
+PK-02840,1983-09-13,F,Macul,41,True,False,False
+PK-02841,1970-12-27,F,Providencia,54,False,False,False
+PK-02842,2013-05-03,M,Pedro Aguirre Cerda,11,False,False,False
+PK-02843,1993-08-17,F,Pedro Aguirre Cerda,32,True,False,False
+PK-02844,1986-08-27,F,Macul,38,False,False,False
+PK-02845,2008-05-28,M,San Joaquín,17,False,False,False
+PK-02846,2009-11-01,F,Macul,16,True,False,False
+PK-02847,1995-05-04,F,San Joaquín,30,False,False,False
+PK-02848,1961-08-09,F,Pedro Aguirre Cerda,64,False,False,False
+PK-02849,1964-01-26,F,Providencia,61,False,False,True
+PK-02850,1960-03-03,M,Cerrillos, 65 ,False,False,False
+PK-02851,2009-02-01,F,Cerrillos,15,False,False,True
+PK-02852,1993-11-14,F,Providencia,31,False,False,False
+PK-02853,1968-11-03,M,San Joaquín,57,False,False,False
+PK-02854,1944-08-06,F,Macul,81,True,False,False
+PK-02855,2009-12-17,M,Macul,16,False,False,False
+PK-02856,1964-10-08,F,Pedro Aguirre Cerda,,False,False,False
+PK-02857,1995-06-08,M,San Joaquín,29,False,False,False
+PK-02858,2007-01-06,M,Macul,17,False,False,False
+PK-02859,1984-09-21,F,Ñuñoa,40,False,False,False
+PK-02860,1956-07-17,F,Cerrillos,68,False,False,False
+PK-02861,1973-10-05,M,Ñuñoa,52,False,True,False
+PK-02862,1965-12-15,F,San Joaquín,59,False,False,False
+PK-02863,1981-11-17,F,Ñuñoa,44,False,True,False
+PK-02864,1983-11-15,F,Providencia,41,False,False,False
+PK-02865,1982-03-02,M,Providencia,43,True,False,False
+PK-02866,1992-07-13,M,Providencia,33,False,False,False
+PK-02867,2013-01-09,M,Macul,12,False,False,False
+PK-02868,1956-10-15,M,Cerrillos,69,False,False,False
+PK-02869,1975-06-20,M,Macul,50,False,False,False
+PK-02870,2007-05-26,M,Macul,18,False,True,False
+PK-02871,1996-01-24,F,Pedro Aguirre Cerda,29,False,False,False
+PK-02872,1994-08-19,M,Providencia,31,False,False,False
+PK-02873,1951-06-07,M,La Reina,73,False,False,False
+PK-02874,1948-11-22,F,San Joaquín,77,False,False,False
+PK-02875,1939-03-19,M,Providencia,85,False,False,False
+PK-02876,1974-11-13,M,San Joaquín,51,False,False,False
+PK-02877,1950-08-23,M,Ñuñoa,75,False,False,False
+PK-02878,1947-04-06,M,Providencia,78,False,False,False
+PK-02879,2003-07-10,F,Pedro Aguirre Cerda,,False,False,False
+PK-02880,2003-04-26,F,Cerrillos,21,False,False,False
+PK-02881,2018-04-08,F,Providencia,6,False,False,False
+PK-02882,2000-01-13,F,Providencia,25,False,False,False
+PK-02883,1938-10-18,M,Ñuñoa,87,False,False,False
+PK-02884,1986-12-28,F,Pedro Aguirre Cerda,39,False,False,True
+PK-02885,1963-07-25,F,La Reina,61,False,False,False
+PK-02886,1966-08-19,F,Macul,59,False,False,False
+PK-02887,1950-02-07,F,Cerrillos,,False,False,False
+PK-02888,1960-12-25,F,Pedro Aguirre Cerda,64,False,False,False
+PK-02889,1963-10-17,F,Macul,61,False,False,False
+PK-02890,1993-04-05,F,Macul,32,True,False,False
+PK-02891,1970-05-08,M,La Reina,55,False,False,False
+PK-02892,1978-04-22,M,Macul,47,False,False,False
+PK-02893,1982-11-26,F,Pedro Aguirre Cerda,43,True,False,False
+PK-02894,1979-06-15,F,Providencia,46,False,True,False
+PK-02895,1962-01-27,F,San Joaquín,63,False,False,False
+PK-02896,1992-04-06,M,La Reina,32,False,False,False
+PK-02897,1967-05-19,F,Providencia,58,False,True,False
+PK-02898,1970-11-04,M,Pedro Aguirre Cerda,55,False,False,False
+PK-02899,1991-03-09,F,Macul,33,False,True,False
+PK-02900,1985-03-07,F,Ñuñoa,39,False,False,False
+PK-02901,2002-12-26,F,Macul,23,False,False,False
+PK-02902,1965-05-13,F,Cerrillos,59,True,False,False
+PK-02903,1948-05-15,F,Ñuñoa,76,False,False,False
+PK-02904,1990-11-20,M,Ñuñoa,35,False,False,True
+PK-02905,1980-10-19,F,San Joaquín,45,False,False,False
+PK-02906,1961-05-07,M,San Joaquín,63,True,False,False
+PK-02907,1982-02-26,F,La Reina,42,True,False,False
+PK-02908,1977-02-06,M,La Reina,47,False,False,False
+PK-02909,1975-05-27,M,Cerrillos,49,False,False,False
+PK-02910,1972-03-06,M,San Joaquín,52,False,False,False
+PK-02911,1985-02-06,F,Providencia,40,False,False,False
+PK-02912,1984-08-20,F,Providencia,40 años,False,False,False
+PK-02913,1950-07-14,M,Cerrillos,74,False,False,False
+PK-02914,2010-07-18,M,Ñuñoa,14,False,False,False
+PK-02915,2023-09-21,F,Cerrillos,1,False,True,False
+PK-02916,1958-01-16,F,Macul,67,False,False,False
+PK-02917,2007-12-25,F,Cerrillos,17,False,False,True
+PK-02918,1969-05-13,F,La Reina,55,True,False,False
+PK-02919,2008-12-13,M,Macul,16,False,False,False
+PK-02920,1957-11-28,M,San Joaquín,67,False,False,False
+PK-02921,1996-11-12,M,Providencia,28,False,False,False
+PK-02922,1942-04-18,M,La Reina,82,False,False,False
+PK-02923,2001-11-20,M,Providencia,23,False,False,False
+PK-02924,2001-12-17,F,Macul,23,False,False,False
+PK-02925,2015-07-20,F,Cerrillos,10,True,False,False
+PK-02926,1987-12-15,M,Providencia,37,False,True,False
+PK-02927,1994-08-24,M,Pedro Aguirre Cerda,31,False,False,False
+PK-02928,2020-07-13,M,La Reina,4,False,False,False
+PK-02929,1973-02-20,M,Providencia,52,False,False,False
+PK-02930,1981-01-07,F,La Reina,43,False,False,False
+PK-02931,2019-10-14,F,Pedro Aguirre Cerda,5,False,False,False
+PK-02932,1973-12-13,M,Providencia,52,False,False,False
+PK-02933,1962-04-01,F,Ñuñoa,62,False,False,False
+PK-02934,2014-06-21,M,Macul,10,False,False,False
+PK-02935,1962-12-15,M,Macul,63,False,False,False
+PK-02936,2001-09-11,M,La Reina,24,False,False,False
+PK-02937,1977-12-16,M,Providencia,48,False,False,False
+PK-02938,1958-09-18,M,Providencia,67,True,False,False
+PK-02939,1985-06-03,F,Macul,39,False,False,False
+PK-02940,1999-10-21,M,Pedro Aguirre Cerda,26,False,False,False
+PK-02941,1943-06-22,F,Providencia,82,False,False,False
+PK-02942,1989-10-27,F,San Joaquín,35,False,True,False
+PK-02943,1968-06-04,M,Pedro Aguirre Cerda,57,False,False,False
+PK-02944,1959-06-16,F,Cerrillos,66,False,False,False
+PK-02945,1986-09-14,F,Ñuñoa,39,False,False,False
+PK-02946,2007-03-14,F,San Joaquín,17,False,False,False
+PK-02947,1965-02-25,F,Pedro Aguirre Cerda,59,False,False,False
+PK-02948,2005-12-18,M,Ñuñoa,19,False,False,False
+PK-02949,2000-04-02,M,Pedro Aguirre Cerda,25,False,False,False
+PK-02950,1971-11-13,M,Pedro Aguirre Cerda,53,False,False,False
+PK-02951,1981-12-21,F,Macul,44,False,False,False
+PK-02952,2018-09-04,M,Ñuñoa,,False,False,False
+PK-02953,2012-04-13,M,Providencia,13,False,False,False
+PK-02954,1984-11-03,F,Ñuñoa,41,False,False,False
+PK-02955,2009-05-08,M,Cerrillos,15,True,False,False
+PK-02956,1958-12-26,M,Providencia,67,False,False,False
+PK-02957,1941-10-19,F,La Reina,84,False,False,True
+PK-02958,1959-04-09,M,Ñuñoa,65,False,False,False
+PK-02959,1951-04-10,M,Ñuñoa,73,False,False,True
+PK-02960,2008-07-11,F,Macul,17,False,False,False
+PK-02961,1978-12-15,M,San Joaquín,47,False,False,True
+PK-02962,1935-04-14,M,Providencia,89,True,False,False
+PK-02963,2017-05-19,F,Macul,7,True,False,False
+PK-02964,1964-01-03,M,Providencia,60,False,False,False
+PK-02965,1998-05-17,M,Providencia,27,True,False,False
+PK-02966,2022-05-15,F,Pedro Aguirre Cerda,2,False,False,False
+PK-02967,1965-04-11,M,Cerrillos,59,True,False,False
+PK-02968,2022-08-23,F,La Reina,3,False,False,False
+PK-02969,2024-03-14,F,La Reina,1,False,False,False
+PK-02970,2005-01-20,M,San Joaquín,19,True,False,False
+PK-02971,1980-11-24,M,La Reina,44,False,True,False
+PK-02972,1997-08-07,M,Cerrillos,27,False,False,False
+PK-02973,1968-03-08,M,Pedro Aguirre Cerda,56,False,False,False
+PK-02974,1990-01-12,F,Macul,34,False,False,False
+PK-02975,1987-12-07,M,San Joaquín,37,False,False,False
+PK-02976,2004-10-26,F,Ñuñoa,21,True,False,False
+PK-02977,1951-03-12,F,La Reina, 74 ,False,False,False
+PK-02978,1949-02-09,F,Pedro Aguirre Cerda,76,True,False,False
+PK-02979,1956-04-14,F,Cerrillos,68,True,False,False
+PK-02980,2008-12-14,F,Providencia,16,False,False,False
+PK-02981,1946-12-22,M,Providencia,,False,False,False
+PK-02982,2015-01-16,F,Macul,10,True,False,False
+PK-02983,1962-03-15,F,San Joaquín,63,False,False,False
+PK-02984,1949-03-12,M,La Reina,76,True,False,False
+PK-02985,1989-08-05,M,La Reina,35,False,False,False
+PK-02986,2004-07-17,F,Nunoa,20,False,False,False
+PK-02987,2015-09-11,F,Pedro Aguirre Cerda,10,False,False,False
+PK-02988,1977-02-23,F,Ñuñoa,48,False,False,False
+PK-02989,1969-09-08,M,Ñuñoa,56,False,False,False
+PK-02990,1936-08-24,F,Cerrillos,89,False,False,False
+PK-02991,1983-06-12,M,Ñuñoa,41,False,False,False
+PK-02992,2009-11-19,F,San Joaquín,16,False,False,False
+PK-02993,1990-07-09,F,nuñoa,35,False,False,False
+PK-02994,1978-04-04,F,Cerrillos,47,False,False,True
+PK-02995,1984-11-23,M,Macul,41,False,False,False
+PK-02996,1954-05-11,F,San Joaquín,70,False,True,False
+PK-02997,1935-11-28,F,Macul,89,False,False,False
+PK-02998,1974-02-15,F,Cerrillos,51,False,False,False
+PK-02999,2011-10-04,F,Macul,13,False,True,False
+PK-03000,1971-09-09,F,Cerrillos,54,True,True,False
+PK-03001,1987-02-26,F,Ñuñoa,37,False,False,True
+PK-03002,2017-09-18,F,Ñuñoa,8,False,False,False
+PK-03003,2022-07-21,M,Ñuñoa,3,False,False,False
+PK-03004,2014-04-08,M,Pedro Aguirre Cerda,11,False,False,False
+PK-03005,1991-10-19,M,Providencia,33,False,False,False
+PK-03006,2002-10-04,M,La Reina,23,True,False,False
+PK-03007,1941-09-16,M,La Reina,,False,False,False
+PK-03008,1965-02-28,F,Pedro Aguirre Cerda,60,False,False,False
+PK-03009,1975-02-22,F,Pedro Aguirre Cerda,50,False,False,False
+PK-03010,2008-10-04,M,La Reina,16,False,False,False
+PK-03011,2017-04-27,F,La Reina,8,False,False,False
+PK-03012,1986-04-03,M,Cerrillos,39,False,False,False
+PK-03013,1956-10-20,F,Pedro Aguirre Cerda,69,False,False,False
+PK-03014,2023-03-24,M,Cerrillos,2,True,False,False
+PK-03015,1938-08-18,M,Cerrillos,86,True,False,True
+PK-03016,2001-10-09,F,Pedro Aguirre Cerda,23,True,False,False
+PK-03017,2020-07-21,M,Providencia,4,False,False,False
+PK-03018,2010-10-24,M,Pedro Aguirre Cerda,14,False,False,False
+PK-03019,1968-08-05,M,Pedro Aguirre Cerda,57,False,False,False
+PK-03020,2010-06-16,F,Nunoa,14,False,False,False
+PK-03021,1957-10-05,M,Providencia,67,False,False,False
+PK-03022,2012-12-06,M,Cerrillos,12,False,False,False
+PK-03023,2002-06-04,F,Macul,22,False,False,False
+PK-03024,1996-04-24,F,Pedro Aguirre Cerda,29,False,False,False
+PK-03025,1963-04-08,F,nuñoa,61,False,False,False
+PK-03026,1986-11-20,F,San Joaquín,38,False,True,False
+PK-03027,1962-05-09,M,San Joaquín,63,True,False,False
+PK-03028,2002-09-27,M,Ñuñoa,22,False,False,False
+PK-03029,1953-04-02,F,Macul,71,False,False,False
+PK-03030,1979-08-02,F,Cerrillos,46,False,False,False
+PK-03031,2016-05-16,F,Providencia,8,False,False,False
+PK-03032,2010-11-22,F,Cerrillos,15,False,False,False
+PK-03033,1943-08-16,F,Pedro Aguirre Cerda,81,False,False,False
+PK-03034,1961-04-20,M,Pedro Aguirre Cerda,63,False,False,False
+PK-03035,1959-08-17,M,San Joaquín,66,False,False,False
+PK-03036,1943-11-11,F,La Reina,81,True,False,False
+PK-03037,1951-07-17,M,Cerrillos,,False,False,False
+PK-03038,2021-02-20,M,San Joaquín,4,False,False,False
+PK-03039,1961-11-12,F,Macul,63,False,False,False
+PK-03040,1995-07-24,M,Pedro Aguirre Cerda,30,False,False,False
+PK-03041,1960-10-21,F,Pedro Aguirre Cerda,64,False,False,False
+PK-03042,1968-10-10,F,Providencia,57,False,True,False
+PK-03043,1969-08-03,M,San Joaquín,55,True,False,False
+PK-03044,1975-07-12,M,Ñuñoa,49,True,False,False
+PK-03045,2007-10-09,F,Cerrillos,17,False,False,False
+PK-03046,1953-06-20,F,Cerrillos,71,False,False,False
+PK-03047,2008-01-12,F,San Joaquín,17,False,False,False
+PK-03048,1993-03-24,F,Macul,31,True,False,False
+PK-03049,2021-10-20,F,La Reina,3,False,False,False
+PK-03050,2005-01-20,M,San Joaquín,20,False,False,False
+PK-03051,2000-03-24,M,Cerrillos,25,False,False,False
+PK-03052,2015-04-07,F,Cerrillos,10,False,False,False
+PK-03053,1966-12-24,M,Ñuñoa,58,True,False,False
+PK-03054,2018-08-22,M,Providencia,7,False,False,False
+PK-03055,1962-02-15,M,San Joaquín,62,True,False,False
+PK-03056,2008-09-25,F,Cerrillos,16,False,False,False
+PK-03057,1980-10-16,M,Providencia,44,False,False,False
+PK-03058,1994-03-05,M,Cerrillos,31,False,False,False
+PK-03059,1967-02-21,M,La Reina,57,False,False,False
+PK-03060,1957-10-11,F,La Reina,68,False,False,False
+PK-03061,2005-03-08,F,Pedro Aguirre Cerda,19,False,False,True
+PK-03062,1983-05-06,M,San Joaquín,42,False,False,False
+PK-03063,2013-06-26,F,Ñuñoa,12,False,False,False
+PK-03064,1963-05-19,F,Pedro Aguirre Cerda,61,False,False,False
+PK-03065,1977-10-07,F,Macul,48,False,False,False
+PK-03066,1981-01-24,M,La Reina,44,False,False,True
+PK-03067,1940-11-20,F,Providencia,84,False,False,False
+PK-03068,2001-08-08,M,La Reina,24,True,False,False
+PK-03069,1962-02-27,M,La Reina,63,False,False,False
+PK-03070,1992-07-27,F,San Joaquín,32,False,False,False
+PK-03071,1982-06-19,F,Cerrillos,"43,",False,False,False
+PK-03072,1987-02-07,F,San Joaquín,37,False,False,False
+PK-03073,2021-01-28,F,Pedro Aguirre Cerda,4,False,False,False
+PK-03074,1979-08-21,F,San Joaquín,45,False,False,False
+PK-03075,1990-12-14,F,Providencia,35,True,False,False
+PK-03076,2016-10-10,M,Macul,9,True,False,False
+PK-03077,2001-08-11,M,Ñuñoa,23,True,False,False
+PK-03078,1940-11-19,F,San Joaquín,85,False,False,False
+PK-03079,2021-06-05,M,San Joaquín,4,True,False,False
+PK-03080,1967-08-15,F,La Reina,57,False,False,False
+PK-03081,2023-06-11,M,Ñuñoa,1,False,False,True
+PK-03082,1979-05-03,F,Pedro Aguirre Cerda,46,False,False,False
+PK-03083,2002-12-20,F,Ñuñoa,23,False,False,False
+PK-03084,1992-11-13,M,Ñuñoa,33,False,False,False
+PK-03085,1944-09-07,F,Macul,80,False,True,False
+PK-03086,1999-05-14,M,Ñuñoa,26,False,False,False
+PK-03087,1974-12-14,F,Macul,50,False,False,False
+PK-03088,1972-01-16,M,Ñuñoa,53,False,False,False
+PK-03089,1967-01-05,F,La Reina,58,False,False,False
+PK-03090,1967-11-16,M,Macul,57,False,False,False
+PK-03091,2016-08-26,M,La Reina,8,True,False,False
+PK-03092,1940-12-07,M,La Reina,84 años,False,False,False
+PK-03093,2007-05-17,M,Ñuñoa,17,True,False,False
+PK-03094,1963-11-24,M,La Reina,61,False,False,False
+PK-03095,2010-05-27,M,Pedro Aguirre Cerda,14,False,False,False
+PK-03096,1989-02-13,F,Providencia,36,False,False,False
+PK-03097,1963-11-24,F,Macul,62,False,False,False
+PK-03098,2022-05-22,M,La Reina,2,False,True,False
+PK-03099,1993-09-27,M,San Joaquín,31,False,False,False
+PK-03100,1952-07-26,F,San Joaquín,73,False,False,False
+PK-03101,2005-06-03,M,Cerrillos,20,False,False,False
+PK-03102,2022-08-13,F,La Reina,2,True,False,False
+PK-03103,1966-08-11,M,Ñuñoa,58,True,False,False
+PK-03104,2014-09-20,F,Pedro Aguirre Cerda,11,False,False,False
+PK-03105,1983-04-13,F,Providencia,42,False,False,False
+PK-03106,1982-10-19,F,Pedro Aguirre Cerda,43,False,False,False
+PK-03107,1963-03-19,F,Cerrillos,62,True,False,False
+PK-03108,1937-01-16,M,Providencia,88,False,False,False
+PK-03109,1967-01-23,M,Pedro Aguirre Cerda,58,False,False,False
+PK-03110,1960-04-16,M,Pedro Aguirre Cerda,65,False,False,False
+PK-03111,1954-10-11,F,Cerrillos,70,True,False,False
+PK-03112,1969-02-20,M,Macul,55,True,False,False
+PK-03113,2019-11-12,F,Macul,6,False,False,False
+PK-03114,1993-05-11,M,San Joaquín,31,False,False,False
+PK-03115,1955-02-09,M,Macul,69,False,False,False
+PK-03116,2007-08-26,M,Macul,17,False,False,False
+PK-03117,2002-08-12,F,Cerrillos,22,False,False,False
+PK-03118,2017-05-18,F,Pedro Aguirre Cerda,8,False,False,False
+PK-03119,2007-12-01,F,Ñuñoa,17,True,False,False
+PK-03120,1966-12-25,F,Providencia,59,False,False,False
+PK-03121,1945-05-01,M,Pedro Aguirre Cerda,79,False,False,False
+PK-03122,1980-10-07,M,Providencia,45,True,False,False
+PK-03123,2010-03-04,F,San Joaquín,15,False,False,False
+PK-03124,1941-02-12,M,La Reina,83,False,False,False
+PK-03125,1969-06-18,M,Cerrillos,55,False,False,False
+PK-03126,2000-06-08,M,Macul,25,False,False,False
+PK-03127,2009-02-01,F,Providencia,16,True,False,False
+PK-03128,1978-12-14,F,Cerrillos,47,False,True,False
+PK-03129,1956-06-07,F,La Reina,68,False,False,False
+PK-03130,1975-01-03,M,Ñuñoa,50,False,False,False
+PK-03131,2023-11-09,F,Ñuñoa,2,False,False,False
+PK-03132,2009-03-25,M,Providencia,15,False,False,False
+PK-03133,1973-01-17,M,Ñuñoa,51,False,False,False
+PK-03134,1991-03-25,M,Pedro Aguirre Cerda,33,False,False,False
+PK-03135,1962-05-16,F,Cerrillos,63,False,False,False
+PK-03136,1981-11-24,F,Macul,44,False,False,False
+PK-03137,1971-08-10,F,Pedro Aguirre Cerda,53,False,False,False
+PK-03138,1945-08-25,M,Pedro Aguirre Cerda,80,False,False,False
+PK-03139,1950-04-07,M,San Joaquín,74,True,True,False
+PK-03140,1973-11-24,F,La Reina,52,False,False,False
+PK-03141,1994-02-01,F,Pedro Aguirre Cerda,30,True,False,False
+PK-03142,1982-01-13,M,Cerrillos,42,False,False,False
+PK-03143,2000-01-19,M,Cerrillos,25,False,False,False
+PK-03144,1961-08-08,M,Cerrillos,64,False,False,False
+PK-03145,1967-01-23,F,La Reina,58,False,False,False
+PK-03146,2009-11-01,F,Providencia,15,False,False,False
+PK-03147,2012-06-21,M,Cerrillos,12,True,False,False
+PK-03148,2009-09-22,M,La Reina,15,False,False,False
+PK-03149,2002-08-09,F,Macul,22,True,False,False
+PK-03150,2015-03-04,M,San Joaquín,9,False,False,False
+PK-03151,1981-05-26,F,Providencia,43,False,False,False
+PK-03152,1981-05-06,F,La Reina,44,False,False,False
+PK-03153,2024-05-21,M,Macul,0,False,False,False
+PK-03154,2024-05-22,F,Cerrillos,0,False,True,False
+PK-03155,1996-11-23,F,San Joaquín,28,False,False,False
+PK-03156,2002-10-28,M,San Joaquín,23,False,False,False
+PK-03157,1968-11-19,F,Macul,57,False,False,False
+PK-03158,1990-11-10,M,Cerrillos,34,True,True,False
+PK-03159,1967-06-21,M,Cerrillos,58,False,False,False
+PK-03160,1976-08-25,F,Macul,48,True,False,False
+PK-03161,1981-02-10,M,Cerrillos,44,True,True,False
+PK-03162,2015-09-21,M,Providencia,10,True,False,False
+PK-03163,1971-01-12,M,Cerrillos,53,False,False,False
+PK-03164,1975-06-21,F,Macul,49 años,True,False,False
+PK-03165,1973-02-16,F,Cerrillos,51,True,False,False
+PK-03166,1975-04-04,F,Ñuñoa,50,False,False,True
+PK-03167,1941-08-06,F,Providencia,84,True,False,False
+PK-03168,1989-01-18,M,La Reina,36,False,False,False
+PK-03169,1955-06-07,F,San Joaquín,69,False,False,False
+PK-03170,1993-03-28,F,Pedro Aguirre Cerda,32,False,False,False
+PK-03171,1948-06-24,M,Ñuñoa,77,False,False,False
+PK-03172,1988-11-04,F,Cerrillos,37,False,True,False
+PK-03173,2018-05-23,M,Ñuñoa,6,False,True,False
+PK-03174,1978-11-09,M,Pedro Aguirre Cerda,47,False,False,False
+PK-03175,1983-10-26,F,Cerrillos,42,False,False,False
+PK-03176,2004-01-02,F,Cerrillos,21,False,True,False
+PK-03177,2019-05-13,M,San Joaquín,6,False,False,False
+PK-03178,1994-09-26,F,Providencia,31,False,False,False
+PK-03179,1986-07-28,M,Macul,38,False,False,False
+PK-03180,1989-05-09,M,Cerrillos,36,False,False,True
+PK-03181,1974-04-11,F,San Joaquín,51,False,False,False
+PK-03182,1983-05-06,F,La Reina,42,True,False,False
+PK-03183,2023-01-12,M,Providencia,1,False,False,False
+PK-03184,2017-04-09,M,Ñuñoa,7,False,False,False
+PK-03185,2008-06-10,M,Pedro Aguirre Cerda,16,False,True,False
+PK-03186,1967-06-22,F,Cerrillos,57,False,True,False
+PK-03187,1989-03-20,F,La Reina,36,False,False,False
+PK-03188,2002-04-10,M,Macul,23,False,False,False
+PK-03189,1992-03-05,M,La Reina,33,False,True,False
+PK-03190,1937-01-04,F,Ñuñoa,88,True,False,False
+PK-03191,1983-02-21,M,Pedro Aguirre Cerda,42,False,True,False
+PK-03192,2017-12-15,F,Cerrillos,8,True,False,False
+PK-03193,1984-07-21,M,Macul,41,False,False,False
+PK-03194,1949-06-08,F,Providencia,75,False,False,True
+PK-03195,1974-10-03,M,Ñuñoa,51,False,False,False
+PK-03196,1957-03-05,M,La Reina,68,False,False,False
+PK-03197,2013-11-03,M,Cerrillos,11,True,False,False
+PK-03198,1988-11-14,M,Macul,37,False,True,False
+PK-03199,1991-01-25,M,Ñuñoa,34,False,False,False
+PK-03200,1951-02-10,F,Pedro Aguirre Cerda,74,False,False,True
