@@ -1,0 +1,201 @@
+fecha,region,vendedor,categoria,producto,cantidad,precio_unitario,total
+2026-01-02,Biobío,V. Castro,Hogar,Cafetera,8,79000,632000
+2026-01-04,Valparaíso,V. Castro,Hogar,Aspiradora,5,120000,600000
+2026-01-12,La Araucanía,J. Salas,Electrónica,Tablet,1,210000,210000
+2026-01-13,Valparaíso,P. Reyes,Hogar,Aspiradora,2,120000,240000
+2026-01-15,Metropolitana,J. Salas,Electrónica,Tablet,5,210000,1050000
+2026-01-15,La Araucanía,J. Salas,Electrónica,Smartphone,4,380000,1520000
+2026-01-17,Valparaíso,J. Salas,Oficina,Silla ergonómica,8,95000,760000
+2026-01-20,Metropolitana,A. Díaz,Hogar,Aspiradora,6,120000,720000
+2026-01-24,Valparaíso,J. Salas,Electrónica,Notebook,2,650000,1300000
+2026-01-24,Metropolitana,A. Díaz,Hogar,Cafetera,3,79000,237000
+2026-01-26,Maule,M. Torres,Electrónica,Smartphone,3,380000,1140000
+2026-01-30,Maule,C. Fuentes,Electrónica,Notebook,2,650000,1300000
+2026-02-05,Maule,V. Castro,Hogar,Licuadora,7,45000,315000
+2026-02-05,Biobío,P. Reyes,Hogar,Cafetera,5,79000,395000
+2026-02-06,Valparaíso,J. Salas,Oficina,Escritorio,4,140000,560000
+2026-02-07,Maule,M. Torres,Oficina,Silla ergonómica,3,95000,285000
+2026-02-07,Maule,V. Castro,Oficina,Impresora,3,185000,555000
+2026-02-08,La Araucanía,A. Díaz,Electrónica,Notebook,1,650000,650000
+2026-02-09,Biobío,M. Torres,Hogar,Aspiradora,6,120000,720000
+2026-02-13,La Araucanía,C. Fuentes,Oficina,Impresora,3,185000,555000
+2026-02-16,La Araucanía,J. Salas,Hogar,Aspiradora,6,120000,720000
+2026-02-17,Valparaíso,M. Torres,Hogar,Aspiradora,8,120000,960000
+2026-02-17,La Araucanía,J. Salas,Electrónica,Notebook,6,650000,3900000
+2026-02-17,Valparaíso,V. Castro,Hogar,Licuadora,4,45000,180000
+2026-02-19,Biobío,J. Salas,Oficina,Silla ergonómica,1,95000,95000
+2026-02-21,Valparaíso,J. Salas,Electrónica,Smartphone,3,380000,1140000
+2026-02-21,La Araucanía,C. Fuentes,Oficina,Silla ergonómica,1,95000,95000
+2026-02-23,Valparaíso,J. Salas,Hogar,Cafetera,8,79000,632000
+2026-02-24,La Araucanía,M. Torres,Electrónica,Tablet,8,210000,1680000
+2026-02-25,Valparaíso,M. Torres,Electrónica,Tablet,8,210000,1680000
+2026-03-01,Metropolitana,V. Castro,Oficina,Impresora,5,185000,925000
+2026-03-03,Valparaíso,J. Salas,Electrónica,Tablet,3,210000,630000
+2026-03-04,Metropolitana,V. Castro,Oficina,Impresora,3,185000,555000
+2026-03-05,Biobío,A. Díaz,Hogar,Cafetera,7,79000,553000
+2026-03-08,Biobío,M. Torres,Oficina,Silla ergonómica,7,95000,665000
+2026-03-12,Maule,P. Reyes,Electrónica,Notebook,2,650000,1300000
+2026-03-13,La Araucanía,M. Torres,Hogar,Aspiradora,4,120000,480000
+2026-03-15,La Araucanía,V. Castro,Electrónica,Notebook,8,650000,5200000
+2026-03-16,Valparaíso,A. Díaz,Hogar,Cafetera,3,79000,237000
+2026-03-17,Metropolitana,C. Fuentes,Electrónica,Smartphone,2,380000,760000
+2026-03-18,Maule,J. Salas,Electrónica,Notebook,2,650000,1300000
+2026-03-18,La Araucanía,A. Díaz,Hogar,Aspiradora,6,120000,720000
+2026-03-20,Valparaíso,V. Castro,Hogar,Cafetera,2,79000,158000
+2026-03-20,Biobío,M. Torres,Oficina,Escritorio,1,140000,140000
+2026-03-20,Valparaíso,C. Fuentes,Hogar,Aspiradora,6,120000,720000
+2026-03-20,La Araucanía,M. Torres,Oficina,Escritorio,5,140000,700000
+2026-03-21,Valparaíso,J. Salas,Electrónica,Notebook,7,650000,4550000
+2026-03-21,Valparaíso,J. Salas,Electrónica,Notebook,1,650000,650000
+2026-03-23,Metropolitana,P. Reyes,Electrónica,Smartphone,4,380000,1520000
+2026-03-25,Biobío,C. Fuentes,Oficina,Impresora,5,185000,925000
+2026-03-28,Metropolitana,J. Salas,Oficina,Escritorio,6,140000,840000
+2026-03-29,Valparaíso,C. Fuentes,Oficina,Silla ergonómica,4,95000,380000
+2026-04-09,La Araucanía,V. Castro,Hogar,Cafetera,3,79000,237000
+2026-04-09,Valparaíso,V. Castro,Hogar,Aspiradora,5,120000,600000
+2026-04-12,La Araucanía,P. Reyes,Electrónica,Notebook,7,650000,4550000
+2026-04-13,La Araucanía,J. Salas,Hogar,Licuadora,4,45000,180000
+2026-04-13,Metropolitana,A. Díaz,Electrónica,Notebook,3,650000,1950000
+2026-04-17,Valparaíso,J. Salas,Oficina,Impresora,3,185000,555000
+2026-04-19,La Araucanía,P. Reyes,Oficina,Silla ergonómica,3,95000,285000
+2026-04-19,Maule,V. Castro,Oficina,Impresora,5,185000,925000
+2026-04-20,La Araucanía,C. Fuentes,Electrónica,Smartphone,1,380000,380000
+2026-04-23,Valparaíso,A. Díaz,Hogar,Cafetera,3,79000,237000
+2026-04-24,La Araucanía,V. Castro,Electrónica,Smartphone,6,380000,2280000
+2026-04-25,Valparaíso,V. Castro,Electrónica,Tablet,2,210000,420000
+2026-04-25,Metropolitana,V. Castro,Electrónica,Notebook,4,650000,2600000
+2026-04-26,Metropolitana,P. Reyes,Electrónica,Tablet,3,210000,630000
+2026-04-27,Metropolitana,P. Reyes,Electrónica,Tablet,2,210000,420000
+2026-04-28,Metropolitana,C. Fuentes,Hogar,Licuadora,4,45000,180000
+2026-04-30,Maule,A. Díaz,Electrónica,Tablet,4,210000,840000
+2026-05-01,La Araucanía,C. Fuentes,Oficina,Impresora,1,185000,185000
+2026-05-02,Valparaíso,M. Torres,Hogar,Licuadora,3,45000,135000
+2026-05-03,Valparaíso,A. Díaz,Electrónica,Notebook,1,650000,650000
+2026-05-03,Maule,P. Reyes,Electrónica,Smartphone,1,380000,380000
+2026-05-05,La Araucanía,P. Reyes,Electrónica,Notebook,2,650000,1300000
+2026-05-07,Valparaíso,C. Fuentes,Hogar,Licuadora,4,45000,180000
+2026-05-10,La Araucanía,C. Fuentes,Electrónica,Smartphone,8,380000,3040000
+2026-05-11,Metropolitana,V. Castro,Hogar,Licuadora,4,45000,180000
+2026-05-14,Valparaíso,V. Castro,Oficina,Silla ergonómica,4,95000,380000
+2026-05-14,La Araucanía,J. Salas,Electrónica,Smartphone,6,380000,2280000
+2026-05-16,Valparaíso,M. Torres,Oficina,Escritorio,5,140000,700000
+2026-05-16,La Araucanía,M. Torres,Oficina,Escritorio,5,140000,700000
+2026-05-16,Biobío,A. Díaz,Oficina,Silla ergonómica,2,95000,190000
+2026-05-17,Valparaíso,C. Fuentes,Electrónica,Notebook,5,650000,3250000
+2026-05-17,Maule,M. Torres,Hogar,Aspiradora,8,120000,960000
+2026-05-18,Metropolitana,M. Torres,Oficina,Escritorio,6,140000,840000
+2026-05-18,Maule,C. Fuentes,Electrónica,Smartphone,8,380000,3040000
+2026-05-20,La Araucanía,P. Reyes,Electrónica,Smartphone,6,380000,2280000
+2026-05-23,La Araucanía,M. Torres,Oficina,Impresora,8,185000,1480000
+2026-05-23,Biobío,V. Castro,Oficina,Silla ergonómica,6,95000,570000
+2026-05-23,Valparaíso,A. Díaz,Hogar,Cafetera,8,79000,632000
+2026-05-25,Maule,M. Torres,Oficina,Silla ergonómica,4,95000,380000
+2026-05-28,La Araucanía,A. Díaz,Electrónica,Smartphone,2,380000,760000
+2026-06-04,Metropolitana,V. Castro,Oficina,Impresora,5,185000,925000
+2026-06-05,Biobío,M. Torres,Hogar,Cafetera,6,79000,474000
+2026-06-05,La Araucanía,J. Salas,Oficina,Escritorio,8,140000,1120000
+2026-06-06,Maule,A. Díaz,Electrónica,Tablet,2,210000,420000
+2026-06-07,Valparaíso,C. Fuentes,Electrónica,Tablet,2,210000,420000
+2026-06-09,Maule,C. Fuentes,Oficina,Silla ergonómica,2,95000,190000
+2026-06-10,Metropolitana,C. Fuentes,Oficina,Silla ergonómica,3,95000,285000
+2026-06-11,Biobío,J. Salas,Electrónica,Smartphone,1,380000,380000
+2026-06-12,La Araucanía,V. Castro,Hogar,Aspiradora,3,120000,360000
+2026-06-15,Valparaíso,C. Fuentes,Hogar,Aspiradora,4,120000,480000
+2026-06-16,Metropolitana,M. Torres,Electrónica,Smartphone,7,380000,2660000
+2026-06-16,Metropolitana,J. Salas,Hogar,Aspiradora,7,120000,840000
+2026-06-17,La Araucanía,V. Castro,Hogar,Cafetera,3,79000,237000
+2026-06-18,Maule,P. Reyes,Hogar,Cafetera,8,79000,632000
+2026-06-20,La Araucanía,V. Castro,Oficina,Impresora,5,185000,925000
+2026-06-22,La Araucanía,J. Salas,Hogar,Aspiradora,2,120000,240000
+2026-06-28,Metropolitana,M. Torres,Hogar,Aspiradora,3,120000,360000
+2026-06-30,La Araucanía,J. Salas,Hogar,Aspiradora,4,120000,480000
+2026-07-01,Maule,P. Reyes,Oficina,Escritorio,3,140000,420000
+2026-07-01,Biobío,J. Salas,Hogar,Cafetera,5,79000,395000
+2026-07-03,Valparaíso,V. Castro,Electrónica,Tablet,2,210000,420000
+2026-07-06,La Araucanía,C. Fuentes,Oficina,Silla ergonómica,6,95000,570000
+2026-07-08,Valparaíso,A. Díaz,Oficina,Escritorio,2,140000,280000
+2026-07-09,Biobío,M. Torres,Oficina,Silla ergonómica,2,95000,190000
+2026-07-14,Biobío,P. Reyes,Oficina,Silla ergonómica,3,95000,285000
+2026-07-16,Valparaíso,A. Díaz,Oficina,Escritorio,3,140000,420000
+2026-07-17,La Araucanía,A. Díaz,Hogar,Cafetera,5,79000,395000
+2026-07-19,Biobío,P. Reyes,Hogar,Aspiradora,8,120000,960000
+2026-07-19,Maule,V. Castro,Electrónica,Tablet,7,210000,1470000
+2026-07-21,Maule,A. Díaz,Oficina,Impresora,2,185000,370000
+2026-07-24,Biobío,P. Reyes,Oficina,Silla ergonómica,2,95000,190000
+2026-07-27,Valparaíso,P. Reyes,Electrónica,Tablet,1,210000,210000
+2026-07-28,La Araucanía,A. Díaz,Electrónica,Tablet,8,210000,1680000
+2026-07-29,La Araucanía,V. Castro,Oficina,Silla ergonómica,5,95000,475000
+2026-08-06,Metropolitana,A. Díaz,Electrónica,Tablet,3,210000,630000
+2026-08-09,Biobío,P. Reyes,Hogar,Aspiradora,1,120000,120000
+2026-08-09,Valparaíso,C. Fuentes,Hogar,Aspiradora,1,120000,120000
+2026-08-12,Maule,A. Díaz,Electrónica,Smartphone,4,380000,1520000
+2026-08-13,Maule,V. Castro,Hogar,Cafetera,1,79000,79000
+2026-08-13,Metropolitana,A. Díaz,Electrónica,Smartphone,6,380000,2280000
+2026-08-14,Metropolitana,A. Díaz,Hogar,Cafetera,3,79000,237000
+2026-08-16,Valparaíso,V. Castro,Hogar,Licuadora,1,45000,45000
+2026-08-21,Metropolitana,V. Castro,Oficina,Silla ergonómica,3,95000,285000
+2026-08-22,La Araucanía,V. Castro,Oficina,Impresora,7,185000,1295000
+2026-08-23,Biobío,C. Fuentes,Electrónica,Smartphone,2,380000,760000
+2026-08-24,Maule,C. Fuentes,Hogar,Licuadora,5,45000,225000
+2026-08-24,Biobío,V. Castro,Electrónica,Smartphone,5,380000,1900000
+2026-08-25,La Araucanía,J. Salas,Oficina,Escritorio,4,140000,560000
+2026-08-26,Maule,A. Díaz,Oficina,Silla ergonómica,8,95000,760000
+2026-08-26,Maule,A. Díaz,Oficina,Silla ergonómica,6,95000,570000
+2026-08-27,La Araucanía,P. Reyes,Oficina,Impresora,8,185000,1480000
+2026-08-29,Metropolitana,V. Castro,Oficina,Impresora,6,185000,1110000
+2026-08-29,La Araucanía,P. Reyes,Hogar,Licuadora,1,45000,45000
+2026-08-31,Metropolitana,A. Díaz,Electrónica,Smartphone,5,380000,1900000
+2026-08-31,Maule,A. Díaz,Hogar,Aspiradora,6,120000,720000
+2026-09-01,Maule,M. Torres,Hogar,Cafetera,7,79000,553000
+2026-09-01,La Araucanía,J. Salas,Electrónica,Tablet,5,210000,1050000
+2026-09-02,Metropolitana,J. Salas,Hogar,Aspiradora,7,120000,840000
+2026-09-05,La Araucanía,M. Torres,Hogar,Cafetera,3,79000,237000
+2026-09-08,Metropolitana,P. Reyes,Hogar,Cafetera,8,79000,632000
+2026-09-11,La Araucanía,M. Torres,Electrónica,Tablet,1,210000,210000
+2026-09-11,Metropolitana,M. Torres,Oficina,Escritorio,6,140000,840000
+2026-09-12,Maule,M. Torres,Electrónica,Smartphone,5,380000,1900000
+2026-09-13,Biobío,A. Díaz,Oficina,Silla ergonómica,7,95000,665000
+2026-09-17,Metropolitana,V. Castro,Hogar,Cafetera,4,79000,316000
+2026-09-24,La Araucanía,V. Castro,Electrónica,Smartphone,8,380000,3040000
+2026-09-25,La Araucanía,P. Reyes,Hogar,Aspiradora,7,120000,840000
+2026-10-03,Maule,A. Díaz,Electrónica,Smartphone,4,380000,1520000
+2026-10-04,Metropolitana,M. Torres,Electrónica,Notebook,7,650000,4550000
+2026-10-05,La Araucanía,P. Reyes,Electrónica,Notebook,7,650000,4550000
+2026-10-05,La Araucanía,P. Reyes,Electrónica,Notebook,6,650000,3900000
+2026-10-05,Metropolitana,A. Díaz,Electrónica,Notebook,5,650000,3250000
+2026-10-07,Metropolitana,J. Salas,Oficina,Escritorio,3,140000,420000
+2026-10-07,Valparaíso,C. Fuentes,Hogar,Aspiradora,5,120000,600000
+2026-10-10,Maule,P. Reyes,Hogar,Aspiradora,4,120000,480000
+2026-10-11,Metropolitana,V. Castro,Oficina,Impresora,5,185000,925000
+2026-10-11,Biobío,V. Castro,Electrónica,Notebook,5,650000,3250000
+2026-10-12,Metropolitana,A. Díaz,Electrónica,Notebook,4,650000,2600000
+2026-10-13,La Araucanía,A. Díaz,Oficina,Escritorio,4,140000,560000
+2026-10-15,Metropolitana,C. Fuentes,Electrónica,Tablet,3,210000,630000
+2026-10-17,Metropolitana,J. Salas,Oficina,Silla ergonómica,6,95000,570000
+2026-10-20,Biobío,A. Díaz,Hogar,Cafetera,5,79000,395000
+2026-10-22,La Araucanía,P. Reyes,Oficina,Impresora,2,185000,370000
+2026-10-27,La Araucanía,A. Díaz,Hogar,Aspiradora,4,120000,480000
+2026-10-29,Valparaíso,C. Fuentes,Electrónica,Tablet,1,210000,210000
+2026-10-30,La Araucanía,C. Fuentes,Electrónica,Notebook,4,650000,2600000
+2026-10-31,Valparaíso,C. Fuentes,Oficina,Silla ergonómica,2,95000,190000
+2026-11-01,Maule,J. Salas,Hogar,Licuadora,8,45000,360000
+2026-11-03,Biobío,P. Reyes,Electrónica,Notebook,6,650000,3900000
+2026-11-06,Biobío,C. Fuentes,Electrónica,Notebook,1,650000,650000
+2026-11-07,La Araucanía,J. Salas,Electrónica,Tablet,6,210000,1260000
+2026-11-08,Valparaíso,A. Díaz,Oficina,Impresora,3,185000,555000
+2026-11-10,Maule,P. Reyes,Oficina,Silla ergonómica,3,95000,285000
+2026-11-12,Maule,J. Salas,Hogar,Cafetera,1,79000,79000
+2026-11-12,Maule,P. Reyes,Hogar,Aspiradora,5,120000,600000
+2026-11-14,Metropolitana,P. Reyes,Oficina,Escritorio,6,140000,840000
+2026-11-15,La Araucanía,V. Castro,Hogar,Licuadora,4,45000,180000
+2026-11-18,Maule,J. Salas,Oficina,Impresora,2,185000,370000
+2026-11-18,Metropolitana,V. Castro,Oficina,Impresora,5,185000,925000
+2026-11-21,Biobío,A. Díaz,Hogar,Aspiradora,1,120000,120000
+2026-11-23,La Araucanía,C. Fuentes,Electrónica,Tablet,5,210000,1050000
+2026-11-24,Metropolitana,C. Fuentes,Oficina,Silla ergonómica,4,95000,380000
+2026-11-24,La Araucanía,V. Castro,Hogar,Aspiradora,5,120000,600000
+2026-11-25,Biobío,C. Fuentes,Hogar,Aspiradora,3,120000,360000
+2026-11-26,La Araucanía,M. Torres,Hogar,Licuadora,1,45000,45000
+2026-11-27,Metropolitana,C. Fuentes,Hogar,Cafetera,6,79000,474000
+2026-11-27,La Araucanía,P. Reyes,Electrónica,Notebook,5,650000,3250000
+2026-11-29,Maule,P. Reyes,Electrónica,Smartphone,5,380000,1900000
