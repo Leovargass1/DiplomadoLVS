@@ -1,0 +1,2 @@
+id_paciente,fecha_nacimiento,sexo,comuna,edad,hipertension,diabetes,asma,motivo_revision
+PK-00008,1885-10-19,F,Providencia,140.0,False,False,False,Edad fuera de rango clínico (> 110 años)

@@ -1,0 +1,8 @@
+Tabla,Problema,Acción,Justificación,Filas Afectadas
+atenciones,Registros duplicados,Eliminar con drop_duplicates(),Evitar doble conteo de citas,237
+atenciones,Especialidades mal escritas o abreviadas,Normalizar a minúsculas y reemplazar,Agrupar las 6 especialidades oficiales,1001
+atenciones,Valor centinela 999 en espera_min,Reemplazar 999 por nulo (NaN),999 es dato faltante y altera promedios,214
+atenciones,Fechas en texto con formatos mixtos,Convertir con pd.to_datetime(),Permitir análisis de fechas correcto,9500
+pacientes,"Edades nulas o con texto (""33 años"")",Limpiar texto e imputar nulos con fecha_nacimiento,Recuperar edad válida desde fecha de nacimiento,60
+pacientes,Edad fuera de rango clínico (140 años en PK-00008),Separar a tabla pacientes_revision y excluir de análisis,Criterio clínico: no imputar edades inverosímiles sin auditoría,1
+pacientes,Comunas con distinta escritura (Nunoa/ÑUÑOA),Aplicar .title() y corregir Ñuñoa,Evitar comunas separadas en gráficos,41
