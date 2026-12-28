@@ -30,8 +30,8 @@ Proyecto final del Diplomado en Ciencia de Datos (UCSC 2026). Se analiza la red 
 
 ## 2. Hallazgos Principales (Respuesta a P4)
 
-1. **Efecto del paciente atípico (`PK-03192`):** En el dataset existe un registro extremo (`PK-03192`, paciente de 8 años de Cerrillos con hipertensión) que acumula **8.972 atenciones (94,4 % del total)**. Por ello, el análisis y la aplicación incorporan un **análisis de sensibilidad** (con y sin `PK-03192`).
-2. **Distribución real sin el outlier:** Al excluir `PK-03192`, las **528 atenciones restantes** se distribuyen entre **25 pacientes activos** (de 3.200 inscritos), donde el **80 % de las atenciones** se concentra en **13 pacientes (52 % de los usuarios activos)**.
+1. **Efecto del paciente atípico (`PK-03192`):** En el dataset existe un registro extremo (`PK-03192`, paciente de 8 años de Cerrillos con hipertensión) que acumula **8.453 atenciones (89,0 % del total)**. Por ello, el análisis y la aplicación incorporan un **análisis de sensibilidad** (con y sin `PK-03192`).
+2. **Distribución real sin el outlier:** Al excluir `PK-03192`, las **1.047 atenciones restantes** se distribuyen entre **8 pacientes activos** (de 3.200 inscritos), donde el **80 % de las atenciones** se concentra en **13 pacientes (52 % de los usuarios activos)**.
 3. **Rol de las patologías crónicas (HTA, Diabetes, Asma):** Los pacientes con al menos una condición crónica presentan una mayor recurrencia promedio de consultas y predominan en controles de *Medicina General* y *Cardiovascular*, evidenciando la necesidad de seguimiento preventivo diferenciado.
 
 ---
