@@ -54,6 +54,7 @@ jupyter notebook notebooks/
 Ejecutar `H1_exploracion.ipynb` y luego `H2_analisis.ipynb` (*Restart & Run All*) para reproducir la limpieza, generar `data/procesada/datos_unificados.csv`, exportar los gráficos a `resultados/` y actualizar `backend/clinica.db`.
 
 ### Paso 3: Levantar el Backend (FastAPI)
+Ubicado dentro de la carpeta `EVALUACION FINAL`:
 ```bash
 cd backend
 uvicorn main:app --reload --port 8000
@@ -61,13 +62,14 @@ uvicorn main:app --reload --port 8000
 * Documentación interactiva disponible en: `http://localhost:8000/docs`
 
 ### Paso 4: Levantar el Frontend (React)
-En una segunda terminal, desde la raíz del proyecto:
+En una segunda terminal,también ubicado dentro de la carpeta `EVALUACION FINAL`:
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
 * Abrir en el navegador: `http://localhost:5173`
+* **Si se ejecuta en GitHub Codespaces:** En la pestaña inferior **PORTS**, cambiar la visibilidad de los puertos **8000** y **5173** a **Public** antes de abrir la página.
 
 ---
 
